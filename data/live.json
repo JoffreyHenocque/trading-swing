@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-01T07:19:54Z",
+ "generated_utc": "2026-12-02T14:10:48Z",
  "start": "2026-11-17",
  "monthly_eur": 75,
  "note": "Réglages gelés au 16/11/2026 : ne pas les changer, sinon le test en direct ne vaut plus rien.",
@@ -11,14 +11,14 @@
    "setting": "RSI sous 10, nb actions 2",
    "start": "2026-11-17",
    "status": "en cours",
-   "as_of": "2026-11-30",
-   "contributed": 75.0,
-   "value": 74.98,
+   "as_of": "2026-12-01",
+   "contributed": 150.0,
+   "value": 149.96,
    "gain_pct": -0.03,
-   "cash": 74.98,
+   "cash": 149.96,
    "holdings": {},
    "orders": 0,
-   "fees": 0.02,
+   "fees": 0.04,
    "taxes": 0.0,
    "max_drawdown_pct": 0.0,
    "trades": [],
@@ -67,6 +67,11 @@
      "d": "2026-11-30",
      "value": 74.98,
      "contributed": 75.0
+    },
+    {
+     "d": "2026-12-01",
+     "value": 149.96,
+     "contributed": 150.0
     }
    ]
   },
@@ -77,11 +82,11 @@
    "setting": "période (mois) 6",
    "start": "2026-11-17",
    "status": "en cours",
-   "as_of": "2026-11-27",
-   "contributed": 75.0,
-   "value": 75.0,
+   "as_of": "2026-12-02",
+   "contributed": 150.0,
+   "value": 150.0,
    "gain_pct": 0.0,
-   "cash": 75.0,
+   "cash": 150.0,
    "holdings": {},
    "orders": 0,
    "fees": 0.0,
@@ -133,6 +138,21 @@
      "d": "2026-11-27",
      "value": 75.0,
      "contributed": 75.0
+    },
+    {
+     "d": "2026-11-30",
+     "value": 75.0,
+     "contributed": 75.0
+    },
+    {
+     "d": "2026-12-01",
+     "value": 150.0,
+     "contributed": 150.0
+    },
+    {
+     "d": "2026-12-02",
+     "value": 150.0,
+     "contributed": 150.0
     }
    ]
   },
@@ -143,15 +163,15 @@
    "setting": "",
    "start": "2026-11-17",
    "status": "en cours",
-   "as_of": "2026-11-27",
-   "contributed": 75.0,
-   "value": 74.34,
-   "gain_pct": -0.87,
+   "as_of": "2026-12-02",
+   "contributed": 150.0,
+   "value": 152.05,
+   "gain_pct": 1.37,
    "cash": 0.0,
    "holdings": {
-    "CW8.PA": 0.1076
+    "CW8.PA": 0.2146
    },
-   "orders": 1,
+   "orders": 2,
    "fees": 0.0,
    "taxes": 0.0,
    "max_drawdown_pct": -4.64,
@@ -162,6 +182,16 @@
      "symbol": "CW8.PA",
      "qty": 0.1076,
      "price_eur": 697.3385,
+     "amount_eur": 75.0,
+     "fee_eur": 0.0,
+     "tax_eur": 0.0
+    },
+    {
+     "d": "2026-12-01",
+     "side": "achat",
+     "symbol": "CW8.PA",
+     "qty": 0.107,
+     "price_eur": 700.9303,
      "amount_eur": 75.0,
      "fee_eur": 0.0,
      "tax_eur": 0.0
@@ -212,6 +242,21 @@
      "d": "2026-11-27",
      "value": 74.34,
      "contributed": 75.0
+    },
+    {
+     "d": "2026-11-30",
+     "value": 75.21,
+     "contributed": 75.0
+    },
+    {
+     "d": "2026-12-01",
+     "value": 151.54,
+     "contributed": 150.0
+    },
+    {
+     "d": "2026-12-02",
+     "value": 152.05,
+     "contributed": 150.0
     }
    ]
   },
@@ -222,16 +267,16 @@
    "setting": "",
    "start": "2026-11-17",
    "status": "en cours",
-   "as_of": "2026-11-27",
-   "contributed": 75.0,
-   "value": 74.33,
-   "gain_pct": -0.9,
+   "as_of": "2026-12-02",
+   "contributed": 150.0,
+   "value": 152.11,
+   "gain_pct": 1.41,
    "cash": 0.0,
    "holdings": {
-    "CW8.PA": 0.0914,
-    "PAEEM.PA": 0.3382
+    "CW8.PA": 0.1824,
+    "PAEEM.PA": 0.6658
    },
-   "orders": 2,
+   "orders": 4,
    "fees": 0.0,
    "taxes": 0.0,
    "max_drawdown_pct": -5.02,
@@ -252,6 +297,26 @@
      "symbol": "PAEEM.PA",
      "qty": 0.3382,
      "price_eur": 33.2616,
+     "amount_eur": 11.25,
+     "fee_eur": 0.0,
+     "tax_eur": 0.0
+    },
+    {
+     "d": "2026-12-01",
+     "side": "achat",
+     "symbol": "CW8.PA",
+     "qty": 0.091,
+     "price_eur": 700.9303,
+     "amount_eur": 63.75,
+     "fee_eur": 0.0,
+     "tax_eur": 0.0
+    },
+    {
+     "d": "2026-12-01",
+     "side": "achat",
+     "symbol": "PAEEM.PA",
+     "qty": 0.3275,
+     "price_eur": 34.3472,
      "amount_eur": 11.25,
      "fee_eur": 0.0,
      "tax_eur": 0.0
@@ -302,6 +367,21 @@
      "d": "2026-11-27",
      "value": 74.33,
      "contributed": 75.0
+    },
+    {
+     "d": "2026-11-30",
+     "value": 75.47,
+     "contributed": 75.0
+    },
+    {
+     "d": "2026-12-01",
+     "value": 151.88,
+     "contributed": 150.0
+    },
+    {
+     "d": "2026-12-02",
+     "value": 152.11,
+     "contributed": 150.0
     }
    ]
   }
