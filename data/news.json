@@ -1,1160 +1,1201 @@
 {
- "generated_utc": "2026-12-02T14:10:48Z",
+ "generated_utc": "2026-12-03T18:31:09Z",
  "hours": 36,
  "headlines": [
   {
-   "ticker": "BRK-B",
-   "title": "'Keep investing' & 'buy American': A look at Warren Buffett's crisis-era wisdom",
-   "link": "https://finance.yahoo.com/video/keep-investing--buy-american-a-look-at-warren-buffetts-crisis-era-wisdom-140859572.html?.tsrc=rss",
-   "time_utc": "2026-12-02T14:08:59Z",
-   "tone": 0,
-   "tags": [],
-   "id": "60725ba0d546"
-  },
-  {
-   "ticker": "^GSPC",
-   "title": "Exchange-Traded Funds, Equity Futures Mixed Pre-Bell Wednesday as Investors Reassess AI Stocks",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-140305948.html?.tsrc=rss",
-   "time_utc": "2026-12-02T14:03:05Z",
-   "tone": 0,
-   "tags": [],
-   "id": "8260464e2d5a"
-  },
-  {
-   "ticker": "ORCL",
-   "title": "Baylor College of Medicine Signs Up for Oracle Health Data Intelligence Aiming to Accelerate Research",
-   "link": "https://finance.yahoo.com/healthcare/articles/baylor-college-medicine-signs-oracle-140100564.html?.tsrc=rss",
-   "time_utc": "2026-12-02T14:01:00Z",
-   "tone": 0,
-   "tags": [],
-   "id": "70a3a7ae6403"
-  },
-  {
-   "ticker": "MSFT",
-   "title": "AU10TIX Expands Microsoft Entra Integration to Workforce Onboarding and Step-Up Verification",
-   "link": "https://finance.yahoo.com/technology/ai/articles/au10tix-expands-microsoft-entra-integration-140000706.html?.tsrc=rss",
-   "time_utc": "2026-12-02T14:00:00Z",
-   "tone": -1,
-   "tags": [],
-   "id": "1a51f44de115"
-  },
-  {
-   "ticker": "MSFT",
-   "title": "Lunit FMS Now Available in the Microsoft Marketplace",
-   "link": "https://finance.yahoo.com/healthcare/articles/lunit-fms-now-available-microsoft-140000545.html?.tsrc=rss",
-   "time_utc": "2026-12-02T14:00:00Z",
-   "tone": 1,
-   "tags": [],
-   "id": "e0c9a7fbf875"
-  },
-  {
-   "ticker": "MSFT",
-   "title": "CyberFOX Names Andy Langsam Chief Executive Officer as Growth Accelerates Across MSPs and IT teams",
-   "link": "https://finance.yahoo.com/technology/ai/articles/cyberfox-names-andy-langsam-chief-140000779.html?.tsrc=rss",
-   "time_utc": "2026-12-02T14:00:00Z",
-   "tone": 1,
-   "tags": [],
-   "id": "6e9c7eaac05e"
-  },
-  {
-   "ticker": "MSFT",
-   "title": "LVT Strengthens Seattle-Area Footprint, Hiring Technology Talent to Accelerate Product Innovations in Physical AI",
-   "link": "https://finance.yahoo.com/technology/ai/articles/lvt-strengthens-seattle-area-footprint-140000385.html?.tsrc=rss",
-   "time_utc": "2026-12-02T14:00:00Z",
-   "tone": 0,
-   "tags": [],
-   "id": "80eb0113ffa8"
-  },
-  {
    "ticker": "NVDA",
-   "title": "Wherobots Joins NVIDIA GeoNeMo as an Early Launch Partner to Bring Planetary-Scale Geospatial Intelligence to AI Agents",
-   "link": "https://finance.yahoo.com/technology/ai/articles/wherobots-joins-nvidia-geonemo-early-140000640.html?.tsrc=rss",
-   "time_utc": "2026-12-02T14:00:00Z",
-   "tone": 0,
-   "tags": [],
-   "id": "591235ad5529"
-  },
-  {
-   "ticker": "NVDA",
-   "title": "Crusoe and Waabi partner, tapping AI-powered autonomous trucks to accelerate buildout of AI factories",
-   "link": "https://finance.yahoo.com/technology/ai/articles/crusoe-waabi-partner-tapping-ai-140000831.html?.tsrc=rss",
-   "time_utc": "2026-12-02T14:00:00Z",
+   "title": "Nvidia CEO Jensen Huang on why the US must win the AI race",
+   "link": "https://finance.yahoo.com/video/nvidia-ceo-jensen-huang-on-why-the-us-must-win-the-ai-race-182501781.html?.tsrc=rss",
+   "time_utc": "2026-12-03T18:25:01Z",
    "tone": 1,
    "tags": [],
-   "id": "328a800d97e6"
-  },
-  {
-   "ticker": "NVDA",
-   "title": "Groq Names Sachin Gupta as CEO",
-   "link": "https://finance.yahoo.com/technology/ai/articles/groq-names-sachin-gupta-ceo-140000371.html?.tsrc=rss",
-   "time_utc": "2026-12-02T14:00:00Z",
-   "tone": 0,
-   "tags": [],
-   "id": "6a10840b4a38"
-  },
-  {
-   "ticker": "AMZN",
-   "title": "Potomac CEO Manish Khatta Shares Lessons on Business Ownership and Growth in New Book, \"Burn the Lifeboats\"",
-   "link": "https://finance.yahoo.com/small-business/articles/potomac-ceo-manish-khatta-shares-140000028.html?.tsrc=rss",
-   "time_utc": "2026-12-02T14:00:00Z",
-   "tone": 1,
-   "tags": [],
-   "id": "0219577b91cc"
-  },
-  {
-   "ticker": "AMZN",
-   "title": "Netskope Expands Longtime Collaboration with AWS to Deliver Security Service Edge Across AWS Cloud WAN",
-   "link": "https://finance.yahoo.com/technology/ai/articles/netskope-expands-longtime-collaboration-aws-140000917.html?.tsrc=rss",
-   "time_utc": "2026-12-02T14:00:00Z",
-   "tone": 0,
-   "tags": [],
-   "id": "9f9e5c0ed855"
-  },
-  {
-   "ticker": "CSCO",
-   "title": "Cloudastructure Shortlisted in Five Categories of the 2026/27 Cloud Awards",
-   "link": "https://finance.yahoo.com/technology/ai/articles/cloudastructure-shortlisted-five-categories-2026-140000804.html?.tsrc=rss",
-   "time_utc": "2026-12-02T14:00:00Z",
-   "tone": 0,
-   "tags": [],
-   "id": "36645621e28f"
-  },
-  {
-   "ticker": "AAPL",
-   "title": "Apple Wins UK Supreme Court Appeal Over $502M Patent Fee, Fresh Royalty Review Ordered",
-   "link": "https://stocktwits.com/news-articles/markets/equity/apple-wins-uk-supreme-court-appeal-over-502-m-patent-fee-fresh-royalty-review-ordered/cN5Tko4R9pl?.tsrc=rss",
-   "time_utc": "2026-12-02T13:59:23Z",
-   "tone": 1,
-   "tags": [],
-   "id": "8c8c2bd8d66b"
-  },
-  {
-   "ticker": "WMT",
-   "title": "Roth cuts Target to Sell, says tariff refunds overstate earnings",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/roth-cuts-target-sell-says-135743428.html?.tsrc=rss",
-   "time_utc": "2026-12-02T13:57:43Z",
-   "tone": -1,
-   "tags": [
-    "résultats",
-    "analyste",
-    "macro"
-   ],
-   "id": "c25dc0933677"
-  },
-  {
-   "ticker": "NVDA",
-   "title": "Update: US Equity Futures Mixed Pre-Bell as Traders Assess Lawmakers' Scrutiny on Nvidia",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-mixed-pre-135721891.html?.tsrc=rss",
-   "time_utc": "2026-12-02T13:57:21Z",
-   "tone": 0,
-   "tags": [],
-   "id": "ad8ee6f5cf9e"
-  },
-  {
-   "ticker": "AAPL",
-   "title": "Wall Street remembers Warren Buffett, whose influence went beyond investing",
-   "link": "https://finance.yahoo.com/video/wall-street-remembers-warren-buffett-whose-influence-went-beyond-investing-135658042.html?.tsrc=rss",
-   "time_utc": "2026-12-02T13:56:58Z",
-   "tone": 0,
-   "tags": [],
-   "id": "933c779add8c"
-  },
-  {
-   "ticker": "NVDA",
-   "title": "Stock Market Today: Dow Jones Rises, Nasdaq Falls As Lawmakers Criticize Nvidia CEO Huang (Live Coverage)",
-   "link": "https://finance.yahoo.com/m/d067d4ee-72f9-3b9e-ae66-71dfd0b6b0c8/stock-market-today%3A-dow-jones.html?.tsrc=rss",
-   "time_utc": "2026-12-02T13:56:20Z",
-   "tone": 0,
-   "tags": [
-    "résultats"
-   ],
-   "id": "c87381c1a3d4"
-  },
-  {
-   "ticker": "AMZN",
-   "title": "Celsius vs. Monster Beverage: Which Energy Drink Stock Is a Better Buy for 2027?",
-   "link": "https://www.fool.com/coverage/better-buy/2026/12/02/celsius-vs-monster-beverage-which-energy-drink-stock-is-a-better-buy-for-2027/?.tsrc=rss",
-   "time_utc": "2026-12-02T13:55:46Z",
-   "tone": 1,
-   "tags": [],
-   "id": "dd45624b11e3"
-  },
-  {
-   "ticker": "BRK-B",
-   "title": "NYSE Remembers Investing Icon Warren Buffett: NYSE Content Update",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/nyse-remembers-investing-icon-warren-135500428.html?.tsrc=rss",
-   "time_utc": "2026-12-02T13:55:00Z",
-   "tone": 0,
-   "tags": [],
-   "id": "590c56416c70"
-  },
-  {
-   "ticker": "NVDA",
-   "title": "Huang acknowledges AI chips have been diverted to China in congressional hearing",
-   "link": "https://finance.yahoo.com/markets/article/huang-acknowledges-ai-chips-have-been-diverted-to-china-in-congressional-hearing-135351716.html?.tsrc=rss",
-   "time_utc": "2026-12-02T13:53:51Z",
-   "tone": 0,
-   "tags": [],
-   "id": "fdb8dc2a5e49"
-  },
-  {
-   "ticker": "JPM",
-   "title": "AeroSafe Global Secures $80 Million Committed Credit Facility to Support Next Phase of Growth",
-   "link": "https://finance.yahoo.com/healthcare/articles/aerosafe-global-secures-80-million-135300911.html?.tsrc=rss",
-   "time_utc": "2026-12-02T13:53:00Z",
-   "tone": 1,
-   "tags": [],
-   "id": "ea589e4e2d5c"
-  },
-  {
-   "ticker": "^GSPC",
-   "title": "ADP Jobs Report Is Solid As Fed, Oil Worries Test S&P 500 Rally",
-   "link": "https://finance.yahoo.com/m/f67eed72-f83d-372c-a193-126e61903ce1/adp-jobs-report-is-solid-as.html?.tsrc=rss",
-   "time_utc": "2026-12-02T13:50:54Z",
-   "tone": 1,
-   "tags": [
-    "macro"
-   ],
-   "id": "bd77b5cdb48e"
-  },
-  {
-   "ticker": "^GSPC",
-   "title": "Is Caterpillar Stock Paying You Enough For The Swings?",
-   "link": "https://www.trefis.com/stock/cat/articles/630418/is-caterpillar-stock-paying-you-enough-for-the-swings/2026-12-02?.tsrc=rss",
-   "time_utc": "2026-12-02T13:50:50Z",
-   "tone": 0,
-   "tags": [],
-   "id": "28a854814780"
-  },
-  {
-   "ticker": "MSFT",
-   "title": "Intel Stock Could Surprise Investors With a Stronger Comeback in 2027",
-   "link": "https://247wallst.com/investing/2026/12/02/intel-stock-could-surprise-investors-with-a-stronger-comeback-in-2027/?.tsrc=rss",
-   "time_utc": "2026-12-02T13:47:56Z",
-   "tone": 1,
-   "tags": [],
-   "id": "57bce4fffcf4"
-  },
-  {
-   "ticker": "NVDA",
-   "title": "Use Nvidia’s Bounce to Exit Above $170—Why $157 Still Carries Too Much Regulatory Risk",
-   "link": "https://247wallst.com/investing/2026/12/02/use-nvidias-bounce-to-exit-above-170-why-157-still-carries-too-much-regulatory-risk/?.tsrc=rss",
-   "time_utc": "2026-12-02T13:45:58Z",
-   "tone": 1,
-   "tags": [
-    "résultats"
-   ],
-   "id": "e08b0576f9bb"
-  },
-  {
-   "ticker": "JPM",
-   "title": "The Real AI Bottleneck Isn’t New Fabs—It’s ASML Slots Priced Into 2030",
-   "link": "https://247wallst.com/investing/2026/12/02/the-real-ai-bottleneck-isnt-new-fabs-its-asml-slots-priced-into-2030/?.tsrc=rss",
-   "time_utc": "2026-12-02T13:45:34Z",
-   "tone": 0,
-   "tags": [],
-   "id": "b67a86af03fd"
-  },
-  {
-   "ticker": "JPM",
-   "title": "Jamie Dimon Urges More Caution On Risk Amid 'Very Complex Environment' Of Wars, Oil, Deficits",
-   "link": "https://stocktwits.com/news-articles/markets/equity/jamie-dimon-urges-more-caution-on-risk-amid-very-complex-environment-of-wars-oil-deficits/cN5TkOOR9pk?.tsrc=rss",
-   "time_utc": "2026-12-02T13:45:05Z",
-   "tone": 0,
-   "tags": [],
-   "id": "fde897acee4d"
-  },
-  {
-   "ticker": "^GSPC",
-   "title": "Is Rocket Lab Stock Increasing Your Market Risk?",
-   "link": "https://www.trefis.com/stock/rklb/articles/630415/is-rocket-lab-stock-increasing-your-market-risk-2/2026-12-02?.tsrc=rss",
-   "time_utc": "2026-12-02T13:44:24Z",
-   "tone": 0,
-   "tags": [],
-   "id": "d08241d6902a"
-  },
-  {
-   "ticker": "JNJ",
-   "title": "Why JNJ's Forecast Cut Doesn't Touch Its Dividend Cash",
-   "link": "https://www.trefis.com/stock/jnj/articles/630414/why-jnj-s-forecast-cut-doesn-t-touch-its-dividend-cash/2026-12-02?.tsrc=rss",
-   "time_utc": "2026-12-02T13:42:18Z",
-   "tone": -1,
-   "tags": [
-    "résultats",
-    "opération",
-    "prévisions"
-   ],
-   "id": "d0171fd9033f"
-  },
-  {
-   "ticker": "XOM",
-   "title": "Own Occidental? Watch Whether Oil Keeps Its Jump",
-   "link": "https://www.trefis.com/stock/oxy/articles/630419/own-occidental-watch-whether-oil-keeps-its-jump/2026-12-02?.tsrc=rss",
-   "time_utc": "2026-12-02T13:40:13Z",
-   "tone": 1,
-   "tags": [],
-   "id": "8b4783e9f574"
-  },
-  {
-   "ticker": "MSFT",
-   "title": "Markel rolls out AI agent to speed up marine war breach underwriting",
-   "link": "https://www.lifeinsuranceinternational.com/news/markel-marine-ai-agent/?.tsrc=rss",
-   "time_utc": "2026-12-02T13:37:30Z",
-   "tone": 0,
-   "tags": [],
-   "id": "cd9dc5367ad9"
-  },
-  {
-   "ticker": "NVDA",
-   "title": "Why Treasury yields and the copper/gold ratio are diverging",
-   "link": "https://finance.yahoo.com/markets/commodities/articles/why-treasury-yields-copper-gold-133620076.html?.tsrc=rss",
-   "time_utc": "2026-12-02T13:36:20Z",
-   "tone": 1,
-   "tags": [],
-   "id": "108af8473a9c"
-  },
-  {
-   "ticker": "NVDA",
-   "title": "Can You Wait Years For Nvidia To Recover?",
-   "link": "https://www.trefis.com/stock/nvda/articles/630387/can-you-wait-years-for-nvidia-to-recover/2026-12-02?.tsrc=rss",
-   "time_utc": "2026-12-02T13:33:54Z",
-   "tone": 1,
-   "tags": [],
-   "id": "6a361ca75ab5"
-  },
-  {
-   "ticker": "PEP",
-   "title": "The Strategy Behind Coca-Cola’s Planned 8% Revenue Drop in 2027",
-   "link": "https://247wallst.com/investing/2026/12/02/the-strategy-behind-coca-colas-planned-8-revenue-drop-in-2027/?.tsrc=rss",
-   "time_utc": "2026-12-02T13:33:54Z",
-   "tone": -1,
-   "tags": [
-    "résultats"
-   ],
-   "id": "e326c6b0388b"
-  },
-  {
-   "ticker": "PG",
-   "title": "You Probably Paid These 3 Companies This Week. Their Dividends Pay You Back",
-   "link": "https://247wallst.com/investing/2026/12/02/you-probably-paid-these-3-companies-this-week-their-dividends-pay-you-back/?.tsrc=rss",
-   "time_utc": "2026-12-02T13:32:46Z",
-   "tone": 1,
-   "tags": [],
-   "id": "7996178ce00a"
-  },
-  {
-   "ticker": "JNJ",
-   "title": "Social Security Will Pay Her $2,400 a Month. Here’s What a 66-Year-Old Will Need Invested to Reach $7,000",
-   "link": "https://247wallst.com/personal-finance/2026/12/02/social-security-will-pay-her-2400-a-month-heres-what-a-66-year-old-will-need-invested-to-reach-7000/?.tsrc=rss",
-   "time_utc": "2026-12-02T13:31:53Z",
-   "tone": 0,
-   "tags": [],
-   "id": "5a66d7cd99ac"
-  },
-  {
-   "ticker": "NVDA",
-   "title": "This ETF Pays You 12 Times a Year. Here's What a $25,000 Investment Gets You Each Month.",
-   "link": "https://www.fool.com/investing/2026/12/02/this-etf-pays-you-12-times-a-year-here-s-what-a-usd25-000-investment-gets-you-each-month/?.tsrc=rss",
-   "time_utc": "2026-12-02T13:31:02Z",
-   "tone": 0,
-   "tags": [],
-   "id": "c15573e447ac"
-  },
-  {
-   "ticker": "AAPL",
-   "title": "Skillful Craftsman Education Prepares Approximately 250 Casual Games for International Release Through URAY",
-   "link": "https://finance.yahoo.com/technology/ai/articles/skillful-craftsman-education-prepares-approximately-133000597.html?.tsrc=rss",
-   "time_utc": "2026-12-02T13:30:00Z",
-   "tone": 0,
-   "tags": [
-    "résultats"
-   ],
-   "id": "df6849c621e2"
-  },
-  {
-   "ticker": "NVDA",
-   "title": "How Nvidia and Amazon are chasing China's open-source AI lead",
-   "link": "https://finance.yahoo.com/video/nvidia-amazon-chasing-chinas-open-133000021.html?.tsrc=rss",
-   "time_utc": "2026-12-02T13:30:00Z",
-   "tone": 0,
-   "tags": [],
-   "id": "3bb9557ca660"
-  },
-  {
-   "ticker": "NVDA",
-   "title": "Axe Compute's 2,304-GPU NVIDIA B300 AI Factory in Georgia Is Live and Generating Revenue Under $352.6 Million Five-Year Contract",
-   "link": "https://finance.yahoo.com/technology/ai/articles/axe-computes-2-304-gpu-133000534.html?.tsrc=rss",
-   "time_utc": "2026-12-02T13:30:00Z",
-   "tone": 1,
-   "tags": [
-    "résultats"
-   ],
-   "id": "b4b7977875be"
-  },
-  {
-   "ticker": "NVDA",
-   "title": "Sequels, Superheroes, and Sandworms: Can AMC Stock Keep Its Winning Streak Going?",
-   "link": "https://www.fool.com/investing/2026/12/02/sequels-superheroes-and-sandworms-can-amc-stock-keep-its-winning-streak-going/?.tsrc=rss",
-   "time_utc": "2026-12-02T13:27:02Z",
-   "tone": 0,
-   "tags": [],
-   "id": "97efc5308f98"
-  },
-  {
-   "ticker": "AAPL",
-   "title": "The deals that shaped Warren Buffett’s legacy",
-   "link": "https://uk.finance.yahoo.com/news/deals-shaped-warren-buffett-legacy-132541985.html?.tsrc=rss",
-   "time_utc": "2026-12-02T13:25:41Z",
-   "tone": 0,
-   "tags": [],
-   "id": "61798606117a"
-  },
-  {
-   "ticker": "ADBE",
-   "title": "Adobe Holders Have Mostly Lost On Report Days",
-   "link": "https://www.trefis.com/stock/adbe/articles/630383/adobe-holders-have-mostly-lost-on-report-days/2026-12-02?.tsrc=rss",
-   "time_utc": "2026-12-02T13:25:22Z",
-   "tone": -1,
-   "tags": [],
-   "id": "be085343c801"
-  },
-  {
-   "ticker": "GOOGL",
-   "title": "Alphabet Stock Looks Cheap Until You Count The Cash",
-   "link": "https://www.trefis.com/stock/goog/articles/630382/alphabet-stock-looks-cheap-until-you-count-the-cash/2026-12-02?.tsrc=rss",
-   "time_utc": "2026-12-02T13:23:17Z",
-   "tone": 1,
-   "tags": [
-    "résultats"
-   ],
-   "id": "ceef15248268"
-  },
-  {
-   "ticker": "NVDA",
-   "title": "Is Constellation Energy Stock Now An Nvidia Bet?",
-   "link": "https://www.trefis.com/stock/ceg/articles/630411/is-constellation-energy-stock-now-an-nvidia-bet/2026-12-02?.tsrc=rss",
-   "time_utc": "2026-12-02T13:21:12Z",
-   "tone": 0,
-   "tags": [],
-   "id": "7c959726879d"
-  },
-  {
-   "ticker": "NVDA",
-   "title": "Fools on Why Buffett's Lessons Keep Compounding",
-   "link": "https://www.fool.com/investing/2026/12/02/fools-on-why-buffett-s-lessons-keep-compounding/?.tsrc=rss",
-   "time_utc": "2026-12-02T13:20:02Z",
-   "tone": 0,
-   "tags": [],
-   "id": "d2724d8622e5"
-  },
-  {
-   "ticker": "NVDA",
-   "title": "Should You Buy Nvidia Stock Before Jensen Huang's Dec. 3 Senate Hearing? Here's What I'm Doing.",
-   "link": "https://www.fool.com/investing/2026/12/02/should-you-buy-nvidia-stock-before-jensen-huang-s-dec-3-senate-hearing-here-s-what-i-m-doing/?.tsrc=rss",
-   "time_utc": "2026-12-02T13:19:02Z",
-   "tone": 1,
-   "tags": [
-    "résultats"
-   ],
-   "id": "5adfd07e5d53"
-  },
-  {
-   "ticker": "ABBV",
-   "title": "Pfizer Yields 6%, but AbbVie Has the Edge in Dividend Growth and Coverage",
-   "link": "https://247wallst.com/investing/2026/12/02/pfizer-yields-6-but-abbvie-has-the-edge-in-dividend-growth-and-coverage/?.tsrc=rss",
-   "time_utc": "2026-12-02T13:17:54Z",
-   "tone": 1,
-   "tags": [],
-   "id": "d6ca18f9d70a"
-  },
-  {
-   "ticker": "NVDA",
-   "title": "Nasdaq Futures Weaken as Investors Parse Nvidia CEO’s Testimony",
-   "link": "https://www.wsj.com/finance/stocks/nasdaq-futures-weaken-as-investors-parse-nvidia-ceos-testimony-7acfdcf5?.tsrc=rss",
-   "time_utc": "2026-12-02T13:17:00Z",
-   "tone": -1,
-   "tags": [],
-   "id": "7235299f429f"
-  },
-  {
-   "ticker": "BRK-B",
-   "title": "Dow Jones Futures Rise, Techs Fall As Lawmakers Rip Nvidia CEO Jensen Huang; Warren Buffett Dies At 96",
-   "link": "https://finance.yahoo.com/m/df13f027-81bb-32fa-b436-f6b13b69925c/dow-jones-futures-rise%2C-techs.html?.tsrc=rss",
-   "time_utc": "2026-12-02T13:15:06Z",
-   "tone": 1,
-   "tags": [
-    "résultats"
-   ],
-   "id": "687665ac9ff7"
-  },
-  {
-   "ticker": "^GSPC",
-   "title": "These 5 Tech Stocks Were November's Biggest Losers",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/5-tech-stocks-were-novembers-131336096.html?.tsrc=rss",
-   "time_utc": "2026-12-02T13:13:36Z",
-   "tone": 0,
-   "tags": [],
-   "id": "7aa5c870cb05"
-  },
-  {
-   "ticker": "BRK-B",
-   "title": "What happens to Warren Buffett’s $157 billion Berkshire Hathaway stake?",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/happens-warren-buffett-157-billion-131215367.html?.tsrc=rss",
-   "time_utc": "2026-12-02T13:12:15Z",
-   "tone": 0,
-   "tags": [],
-   "id": "4044ac9a66fc"
-  },
-  {
-   "ticker": "BRK-B",
-   "title": "Warren Buffett turned $10,000 into $700 million — here's how he stacked up with other Wall Street legends",
-   "link": "https://finance.yahoo.com/markets/article/warren-buffett-turned-10000-into-700-million--heres-how-he-stacked-up-with-other-wall-street-legends-131205194.html?.tsrc=rss",
-   "time_utc": "2026-12-02T13:12:05Z",
-   "tone": 0,
-   "tags": [],
-   "id": "dea26e3f7204"
-  },
-  {
-   "ticker": "CRM",
-   "title": "Salesforce (CRM) Stock Fair Value Edges Lower As Analysts Split On AI And Braze",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/salesforce-crm-stock-fair-value-131200804.html?.tsrc=rss",
-   "time_utc": "2026-12-02T13:12:00Z",
-   "tone": 0,
-   "tags": [
-    "résultats",
-    "analyste",
-    "opération"
-   ],
-   "id": "42a3fe49ce7a"
-  },
-  {
-   "ticker": "BRK-B",
-   "title": "US Equity Futures Mixed Pre-Bell as Traders Assess Lawmakers' Scrutiny on Nvidia",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-mixed-pre-131150249.html?.tsrc=rss",
-   "time_utc": "2026-12-02T13:11:50Z",
-   "tone": 0,
-   "tags": [],
-   "id": "b21db97f5ea3"
-  },
-  {
-   "ticker": "BRK-B",
-   "title": "Which ETFs Hold Coca Cola As Buffett’s Berkshire Era Ends?",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/etfs-hold-coca-cola-buffett-131130992.html?.tsrc=rss",
-   "time_utc": "2026-12-02T13:11:30Z",
-   "tone": 0,
-   "tags": [],
-   "id": "05fc8c7019a0"
-  },
-  {
-   "ticker": "MSFT",
-   "title": "3 High-Yield Dividend Stocks Built to Pay You Through Rising Interest Rates.",
-   "link": "https://247wallst.com/investing/2026/12/02/3-high-yield-dividend-stocks-built-to-pay-you-through-rising-interest-rates/?.tsrc=rss",
-   "time_utc": "2026-12-02T13:08:05Z",
-   "tone": 0,
-   "tags": [
-    "macro"
-   ],
-   "id": "98a26a3c75b0"
-  },
-  {
-   "ticker": "AAPL",
-   "title": "JEPQ Pays Like a Dividend Fund. Here’s What You Actually Own.",
-   "link": "https://247wallst.com/investing/etf/2026/12/02/jepq-pays-like-a-dividend-fund-heres-what-you-actually-own/?.tsrc=rss",
-   "time_utc": "2026-12-02T13:06:11Z",
-   "tone": 1,
-   "tags": [],
-   "id": "30816703dcf7"
-  },
-  {
-   "ticker": "BRK-B",
-   "title": "Berkshire Hathaway Wants to Own the Whole Home-Buying Chain. Here's Why That Works.",
-   "link": "https://www.fool.com/investing/2026/12/02/berkshire-hathaway-wants-to-own-the-whole-home-buying-chain-here-s-why-that-works/?.tsrc=rss",
-   "time_utc": "2026-12-02T13:05:01Z",
-   "tone": 0,
-   "tags": [],
-   "id": "0ad8fe122b11"
-  },
-  {
-   "ticker": "GOOGL",
-   "title": "Ora Raises $75M to Adapt the Internet for Its Most Important New User: The AI Agent",
-   "link": "https://finance.yahoo.com/technology/ai/articles/ora-raises-75m-adapt-internet-130500461.html?.tsrc=rss",
-   "time_utc": "2026-12-02T13:05:00Z",
-   "tone": 1,
-   "tags": [],
-   "id": "99a247501a0b"
-  },
-  {
-   "ticker": "AAPL",
-   "title": "Berkshire Hathaway Draws Global Tributes Following Warren Buffett's Death",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/berkshire-hathaway-draws-global-tributes-130434347.html?.tsrc=rss",
-   "time_utc": "2026-12-02T13:04:34Z",
-   "tone": 0,
-   "tags": [],
-   "id": "c26b348e8244"
-  },
-  {
-   "ticker": "GOOGL",
-   "title": "How Much Would You Need to Invest in Alphabet to Generate $1,000 a Month?",
-   "link": "https://247wallst.com/investing/2026/12/02/how-much-would-you-need-to-invest-in-alphabet-to-generate-1000-a-month/?.tsrc=rss",
-   "time_utc": "2026-12-02T13:03:37Z",
-   "tone": 0,
-   "tags": [],
-   "id": "abe2e174785c"
-  },
-  {
-   "ticker": "JNJ",
-   "title": "A 65-Year-Old With $1 Million Can Build a 2027 Paycheck From These 5 Dividend Stocks",
-   "link": "https://247wallst.com/investing/2026/12/02/a-65-year-old-with-1-million-can-build-a-2027-paycheck-from-these-5-dividend-stocks/?.tsrc=rss",
-   "time_utc": "2026-12-02T13:03:22Z",
-   "tone": 0,
-   "tags": [],
-   "id": "3558ca9e34f8"
-  },
-  {
-   "ticker": "BAC",
-   "title": "Credit Card Issuers Enhance Mobile Acquisition Experience and Virtual Assistant Capabilities for Cardholders",
-   "link": "https://finance.yahoo.com/small-business/articles/credit-card-issuers-enhance-mobile-130300729.html?.tsrc=rss",
-   "time_utc": "2026-12-02T13:03:00Z",
-   "tone": 0,
-   "tags": [
-    "résultats",
-    "opération"
-   ],
-   "id": "730b47714530"
-  },
-  {
-   "ticker": "^GSPC",
-   "title": "Pinterest, Inc. (PINS) Is a Trending Stock: Facts to Know Before Betting on It",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/pinterest-inc-pins-trending-stock-130005420.html?.tsrc=rss",
-   "time_utc": "2026-12-02T13:00:05Z",
-   "tone": 0,
-   "tags": [],
-   "id": "bfc61c95aa19"
-  },
-  {
-   "ticker": "^GSPC",
-   "title": "ASML Holding N.V. (ASML) Is a Trending Stock: Facts to Know Before Betting on It",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/asml-holding-n-v-asml-130005353.html?.tsrc=rss",
-   "time_utc": "2026-12-02T13:00:05Z",
-   "tone": 0,
-   "tags": [],
-   "id": "018112b9465e"
-  },
-  {
-   "ticker": "^GSPC",
-   "title": "Abercrombie & Fitch Company (ANF) is Attracting Investor Attention: Here is What You Should Know",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/abercrombie-fitch-company-anf-attracting-130005624.html?.tsrc=rss",
-   "time_utc": "2026-12-02T13:00:05Z",
-   "tone": 0,
-   "tags": [],
-   "id": "453e5829dca2"
-  },
-  {
-   "ticker": "KO",
-   "title": "CocaCola Company (The) (KO) is Attracting Investor Attention: Here is What You Should Know",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/cocacola-company-ko-attracting-investor-130004785.html?.tsrc=rss",
-   "time_utc": "2026-12-02T13:00:04Z",
-   "tone": 0,
-   "tags": [],
-   "id": "f220759f23c8"
-  },
-  {
-   "ticker": "^GSPC",
-   "title": "First Solar, Inc. (FSLR) is Attracting Investor Attention: Here is What You Should Know",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/first-solar-inc-fslr-attracting-130004774.html?.tsrc=rss",
-   "time_utc": "2026-12-02T13:00:04Z",
-   "tone": 0,
-   "tags": [],
-   "id": "1d52a0d1784b"
-  },
-  {
-   "ticker": "^GSPC",
-   "title": "Wells Fargo & Company (WFC) Is a Trending Stock: Facts to Know Before Betting on It",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/wells-fargo-company-wfc-trending-130004914.html?.tsrc=rss",
-   "time_utc": "2026-12-02T13:00:04Z",
-   "tone": 0,
-   "tags": [],
-   "id": "6eae835b2164"
-  },
-  {
-   "ticker": "^GSPC",
-   "title": "Freeport-McMoRan Inc. (FCX) is Attracting Investor Attention: Here is What You Should Know",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/freeport-mcmoran-inc-fcx-attracting-130004569.html?.tsrc=rss",
-   "time_utc": "2026-12-02T13:00:04Z",
-   "tone": 0,
-   "tags": [],
-   "id": "f1dab8da854e"
-  },
-  {
-   "ticker": "^GSPC",
-   "title": "Is Most-Watched Stock Zoom Communications, Inc. (ZM) Worth Betting on Now?",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/most-watched-stock-zoom-communications-130004135.html?.tsrc=rss",
-   "time_utc": "2026-12-02T13:00:04Z",
-   "tone": 0,
-   "tags": [],
-   "id": "fa44ef282105"
-  },
-  {
-   "ticker": "^GSPC",
-   "title": "Investors Heavily Search GE Vernova Inc. (GEV): Here is What You Need to Know",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/investors-heavily-search-ge-vernova-130003065.html?.tsrc=rss",
-   "time_utc": "2026-12-02T13:00:03Z",
-   "tone": 0,
-   "tags": [],
-   "id": "a9d8927c4025"
-  },
-  {
-   "ticker": "^GSPC",
-   "title": "Kinder Morgan, Inc. (KMI) Is a Trending Stock: Facts to Know Before Betting on It",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/kinder-morgan-inc-kmi-trending-130003521.html?.tsrc=rss",
-   "time_utc": "2026-12-02T13:00:03Z",
-   "tone": 0,
-   "tags": [],
-   "id": "18d347077ce4"
-  },
-  {
-   "ticker": "AAPL",
-   "title": "Invest Like Warren Buffett With These Stocks & ETFs",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/invest-warren-buffett-stocks-etfs-130000650.html?.tsrc=rss",
-   "time_utc": "2026-12-02T13:00:00Z",
-   "tone": 0,
-   "tags": [],
-   "id": "bfa161e074d0"
-  },
-  {
-   "ticker": "MSFT",
-   "title": "Blunom Raises $2M Pre-Seed to Help Enterprises Take Back Control of AI",
-   "link": "https://finance.yahoo.com/technology/ai/articles/blunom-raises-2m-pre-seed-130000144.html?.tsrc=rss",
-   "time_utc": "2026-12-02T13:00:00Z",
-   "tone": 1,
-   "tags": [],
-   "id": "204a0cd58b84"
-  },
-  {
-   "ticker": "GOOGL",
-   "title": "Why this CEO says communities are right to question data centers",
-   "link": "https://finance.yahoo.com/video/why-ceo-says-communities-data-130000952.html?.tsrc=rss",
-   "time_utc": "2026-12-02T13:00:00Z",
-   "tone": 0,
-   "tags": [],
-   "id": "f4d0206e9500"
-  },
-  {
-   "ticker": "GOOGL",
-   "title": "Biopharma funding surge lifts outlook for drug research suppliers, says RBC",
-   "link": "https://www.proactiveinvestors.com/companies/news/1102815/biopharma-funding-surge-lifts-outlook-for-drug-research-suppliers-says-rbc-1102815.html?.tsrc=rss",
-   "time_utc": "2026-12-02T13:00:00Z",
-   "tone": 1,
-   "tags": [
-    "prévisions"
-   ],
-   "id": "a42306d20e2c"
-  },
-  {
-   "ticker": "JNJ",
-   "title": "Inaugural TIME + Johnson & Johnson Healthcare Champion of the Year Announced",
-   "link": "https://finance.yahoo.com/healthcare/articles/inaugural-time-johnson-johnson-healthcare-130000178.html?.tsrc=rss",
-   "time_utc": "2026-12-02T13:00:00Z",
-   "tone": 0,
-   "tags": [],
-   "id": "9cfcf3e51e72"
-  },
-  {
-   "ticker": "BAC",
-   "title": "Bank of America Enhances CashPro® with New Features to Simplify Account Administration",
-   "link": "https://finance.yahoo.com/technology/articles/bank-america-enhances-cashpro-features-130000387.html?.tsrc=rss",
-   "time_utc": "2026-12-02T13:00:00Z",
-   "tone": 0,
-   "tags": [],
-   "id": "0610733facb3"
-  },
-  {
-   "ticker": "GOOGL",
-   "title": "Broadcom Stock Is Down 29% From Its Record. Buy Before Earnings?",
-   "link": "https://247wallst.com/investing/2026/12/02/broadcom-stock-is-down-29-from-its-record-buy-before-earnings/?.tsrc=rss",
-   "time_utc": "2026-12-02T12:57:11Z",
-   "tone": 1,
-   "tags": [
-    "résultats",
-    "juridique"
-   ],
-   "id": "90fb24f3dd38"
-  },
-  {
-   "ticker": "BRK-B",
-   "title": "Premarket movers: Nvidia slides, GitLab jumps, MongoDB sinks",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-nvidia-slides-gitlab-125701589.html?.tsrc=rss",
-   "time_utc": "2026-12-02T12:57:01Z",
-   "tone": 0,
-   "tags": [],
-   "id": "fd3a53490aea"
-  },
-  {
-   "ticker": "BRK-B",
-   "title": "\"Father Time Always Wins\": Warren Buffett's Final Word of Advice and His Greatest Investing Lesson",
-   "link": "https://www.fool.com/investing/2026/12/02/father-time-always-wins-warren-buffett-s-final-word-of-advice-and-his-greatest-investing-lesson/?.tsrc=rss",
-   "time_utc": "2026-12-02T12:50:02Z",
-   "tone": 1,
-   "tags": [],
-   "id": "c18c7b2fd018"
-  },
-  {
-   "ticker": "BRK-B",
-   "title": "Buffett Legacy Will Last 'Hundreds of Years': Mike Wilson of Morgan Stanley",
-   "link": "https://finance.yahoo.com/video/buffett-legacy-last-hundreds-years-124516155.html?.tsrc=rss",
-   "time_utc": "2026-12-02T12:45:16Z",
-   "tone": 0,
-   "tags": [],
-   "id": "6fe3ee1d3ea2"
-  },
-  {
-   "ticker": "AAPL",
-   "title": "Stock Futures Mostly Lower as Wall Street Reflects on Warren Buffett's Legacy",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/stock-futures-mostly-lower-wall-124420934.html?.tsrc=rss",
-   "time_utc": "2026-12-02T12:44:20Z",
-   "tone": -1,
-   "tags": [],
-   "id": "607767b1fe77"
-  },
-  {
-   "ticker": "AAPL",
-   "title": "Apple scores major victory in $502 million legal battle",
-   "link": "https://finance.yahoo.com/technology/articles/apple-scores-major-victory-502-123745355.html?.tsrc=rss",
-   "time_utc": "2026-12-02T12:37:45Z",
-   "tone": 0,
-   "tags": [],
-   "id": "ff7412fba19b"
-  },
-  {
-   "ticker": "MA",
-   "title": "Mastercard Research Finds Africa’s SMEs Are Ready to Grow, With Nine in 10 Seeing Value in Support to Turn Ambition Into Progress",
-   "link": "https://finance.yahoo.com/small-business/articles/mastercard-research-finds-africa-smes-123700731.html?.tsrc=rss",
-   "time_utc": "2026-12-02T12:37:00Z",
-   "tone": 0,
-   "tags": [],
-   "id": "7612a99788fd"
-  },
-  {
-   "ticker": "AMZN",
-   "title": "ServiceNow expands AWS partnership for AI agent governance",
-   "link": "https://www.verdict.co.uk/servicenow-expands-aws-partnership/?.tsrc=rss",
-   "time_utc": "2026-12-02T12:34:56Z",
-   "tone": 1,
-   "tags": [],
-   "id": "a1b2d7b20e35"
-  },
-  {
-   "ticker": "AAPL",
-   "title": "Tech Stocks Have Staged a Big Comeback. Here’s What December Has Historically Delivered.",
-   "link": "https://247wallst.com/investing/2026/12/02/tech-stocks-have-staged-a-big-comeback-heres-what-december-has-historically-delivered/?.tsrc=rss",
-   "time_utc": "2026-12-02T12:34:28Z",
-   "tone": 1,
-   "tags": [],
-   "id": "54f62981c2c8"
-  },
-  {
-   "ticker": "BAC",
-   "title": "Eikon Therapeutics to Participate in KOL Event on the Current Non-Small Cell Lung Cancer Therapeutic Landscape Hosted by Bank of America",
-   "link": "https://finance.yahoo.com/healthcare/articles/eikon-therapeutics-participate-kol-event-123000357.html?.tsrc=rss",
-   "time_utc": "2026-12-02T12:30:00Z",
-   "tone": 0,
-   "tags": [],
-   "id": "6eaec7599329"
-  },
-  {
-   "ticker": "JNJ",
-   "title": "Inlexzo, Icotyde and Imaavy: J&J's Next Major Growth Drivers?",
-   "link": "https://finance.yahoo.com/healthcare/articles/inlexzo-icotyde-imaavy-j-js-122700410.html?.tsrc=rss",
-   "time_utc": "2026-12-02T12:27:00Z",
-   "tone": 1,
-   "tags": [],
-   "id": "f12473edaf71"
-  },
-  {
-   "ticker": "LLY",
-   "title": "AMGN Stock Jumps 38% in 6 Months: Time to Buy or Book Profits?",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/amgn-stock-jumps-38-6-122700518.html?.tsrc=rss",
-   "time_utc": "2026-12-02T12:27:00Z",
-   "tone": 1,
-   "tags": [],
-   "id": "53de8f4d252f"
-  },
-  {
-   "ticker": "AAPL",
-   "title": "Ranking the \"Magnificent Seven\" From Most to Least Attractive, Based on Future Cash Flow",
-   "link": "https://www.fool.com/investing/2026/12/02/ranking-the-magnificent-seven-from-most-to-least-attractive-based-on-future-cash-flow/?.tsrc=rss",
-   "time_utc": "2026-12-02T12:26:02Z",
-   "tone": 0,
-   "tags": [],
-   "id": "17f84f47656b"
-  },
-  {
-   "ticker": "V",
-   "title": "barq and Visa Expand Their Collaboration to Advance Digital Payments in Saudi Arabia",
-   "link": "https://finance.yahoo.com/technology/articles/barq-visa-expand-collaboration-advance-122500861.html?.tsrc=rss",
-   "time_utc": "2026-12-02T12:25:00Z",
-   "tone": -1,
-   "tags": [],
-   "id": "99d1c73e17bb"
-  },
-  {
-   "ticker": "MSFT",
-   "title": "Can Qureight Deal Boost CRWV's Position in the AI Healthcare Market?",
-   "link": "https://finance.yahoo.com/healthcare/articles/qureight-deal-boost-crwvs-position-122300273.html?.tsrc=rss",
-   "time_utc": "2026-12-02T12:23:00Z",
-   "tone": 1,
-   "tags": [
-    "opération"
-   ],
-   "id": "f5bea52d6334"
-  },
-  {
-   "ticker": "JNJ",
-   "title": "J&J taps California, Puerto Rico for $850m medtech manufacturing sites",
-   "link": "https://www.medicaldevice-network.com/news/jandj-medtech-us-manufactruing-expansion-califonia-puerto-rico/?.tsrc=rss",
-   "time_utc": "2026-12-02T12:21:21Z",
-   "tone": 1,
-   "tags": [],
-   "id": "8e706cc6b302"
-  },
-  {
-   "ticker": "PG",
-   "title": "I'd Put $5,000 Into Each of These 3 Dividend Stocks Before the Ball Drops on 2027",
-   "link": "https://www.fool.com/investing/2026/12/02/id-put-5000-into-each-of-these-3-dividend-stocks-before-the-ball-drops-on-2027/?.tsrc=rss",
-   "time_utc": "2026-12-02T12:20:02Z",
-   "tone": -1,
-   "tags": [],
-   "id": "2ed07c85727d"
+   "id": "3dc499fe93e2"
   },
   {
    "ticker": "META",
-   "title": "If You Invest $1,000 in Meta Today, Here’s What It Could Be Worth by 2029",
-   "link": "https://247wallst.com/investing/2026/12/02/if-you-invest-1000-in-meta-today-heres-what-it-could-be-worth-by-2029/?.tsrc=rss",
-   "time_utc": "2026-12-02T12:17:44Z",
+   "title": "Destination XL joins Meta’s Muse as shoppers shift to AI",
+   "link": "https://www.retaildive.com/news/destination-xl-joins-metas-muse-ai-shopping/875782/?.tsrc=rss",
+   "time_utc": "2026-12-03T18:23:00Z",
    "tone": 0,
    "tags": [],
-   "id": "24c0cabf63e5"
+   "id": "378c1a625300"
   },
   {
-   "ticker": "GOOGL",
-   "title": "Zoom Just Declared Its First-Ever Dividend and Joins 3 Other Tech Dividend Newcomers",
-   "link": "https://247wallst.com/investing/2026/12/02/zoom-just-declared-its-first-ever-dividend-and-joins-3-other-tech-dividend-newcomers/?.tsrc=rss",
-   "time_utc": "2026-12-02T12:17:43Z",
-   "tone": 1,
-   "tags": [],
-   "id": "e8df46b315df"
-  },
-  {
-   "ticker": "AVGO",
-   "title": "Broadcom Is Building OpenAI’s Secret Answer to Nvidia So I Can’t Stop Buying",
-   "link": "https://247wallst.com/investing/2026/12/02/broadcom-is-building-openais-secret-answer-to-nvidia-so-i-cant-stop-buying/?.tsrc=rss",
-   "time_utc": "2026-12-02T12:15:40Z",
-   "tone": 1,
-   "tags": [],
-   "id": "baea137183a3"
-  },
-  {
-   "ticker": "AMZN",
-   "title": "This Tech Company Is Quietly Growing Its AI Business. And No, It’s Not Alphabet or Amazon.",
-   "link": "https://www.fool.com/investing/2026/12/02/this-tech-company-is-quietly-growing-its-ai-business-and-no-it-s-not-alphabet-or-amazon/?.tsrc=rss",
-   "time_utc": "2026-12-02T12:15:02Z",
+   "ticker": "ADBE",
+   "title": "Adobe Needs to Show Product Adoption Can Drive Revenue Acceleration, Oppenheimer Says",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/adobe-needs-show-product-adoption-182235774.html?.tsrc=rss",
+   "time_utc": "2026-12-03T18:22:35Z",
    "tone": 0,
-   "tags": [],
-   "id": "f46bbd55cda5"
-  },
-  {
-   "ticker": "V",
-   "title": "Mastercard Boosts Shareholder Returns With Dividend Hike, $16B Buyback",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/mastercard-boosts-shareholder-returns-dividend-121200524.html?.tsrc=rss",
-   "time_utc": "2026-12-02T12:12:00Z",
-   "tone": 1,
    "tags": [
     "résultats"
    ],
-   "id": "e76932b80b34"
+   "id": "8904fd407bf3"
+  },
+  {
+   "ticker": "PG",
+   "title": "Here's What $1,000 a Month From SCHD Costs Now",
+   "link": "https://www.fool.com/investing/2026/12/03/what-usd1000-month-from-schd-etf-costs-now/?.tsrc=rss",
+   "time_utc": "2026-12-03T18:16:49Z",
+   "tone": 1,
+   "tags": [],
+   "id": "8ab094dcf01b"
+  },
+  {
+   "ticker": "NVDA",
+   "title": "Exchange-Traded Funds, US Equities Mixed After Midday",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-us-equities-181419206.html?.tsrc=rss",
+   "time_utc": "2026-12-03T18:14:19Z",
+   "tone": 0,
+   "tags": [],
+   "id": "d7f42d7fe6df"
+  },
+  {
+   "ticker": "NVDA",
+   "title": "Nvidia's Jensen Huang vows to be a 'better' CEO and partner to the US",
+   "link": "https://finance.yahoo.com/video/nvidias-jensen-huang-vows-to-be-a-better-ceo-and-partner-to-the-us-181332230.html?.tsrc=rss",
+   "time_utc": "2026-12-03T18:13:32Z",
+   "tone": 0,
+   "tags": [],
+   "id": "f243fd66ebfe"
+  },
+  {
+   "ticker": "CSCO",
+   "title": "A Few Tech Stocks Are Winning in the Encryption Warning Aftermath",
+   "link": "https://finance.yahoo.com/m/b0fe184e-ce39-3578-80fb-5f33532c96af/a-few-tech-stocks-are-winning.html?.tsrc=rss",
+   "time_utc": "2026-12-03T18:12:50Z",
+   "tone": -1,
+   "tags": [],
+   "id": "e80d47638127"
+  },
+  {
+   "ticker": "NVDA",
+   "title": "Broadcom vs. NVIDIA: One AI Giant May Offer Investors a Better Opportunity Heading Into 2027",
+   "link": "https://www.fool.com/coverage/better-buy/2026/12/03/broadcom-vs-nvidia-one-ai-giant-may-offer-investors-a-better-opportunity-heading-into-2027/?.tsrc=rss",
+   "time_utc": "2026-12-03T18:12:17Z",
+   "tone": 0,
+   "tags": [],
+   "id": "89e381e519ff"
   },
   {
    "ticker": "AMZN",
-   "title": "Astera Labs Soars 18% in a Week. Is Amazon Selling Trainium to Outsiders Really That Good?",
-   "link": "https://www.tikr.com/blog/astera-labs-soars-18-in-a-week-is-amazon-selling-trainium-to-outsiders-really-that-good?ref=yahoofinance&tlnk=yf-261202-f38mj4w6&.tsrc=rss",
-   "time_utc": "2026-12-02T12:06:17Z",
-   "tone": 1,
-   "tags": [],
-   "id": "cb9eb449d4d6"
-  },
-  {
-   "ticker": "JNJ",
-   "title": "J&J’s Icotyde shows potential past psoriasis on mid-stage Crohn’s win",
-   "link": "https://www.clinicaltrialsarena.com/news/jandj-icotyde-crohns-disease-phase-iib/?.tsrc=rss",
-   "time_utc": "2026-12-02T12:06:06Z",
-   "tone": 1,
-   "tags": [],
-   "id": "dd94bd6dcd00"
-  },
-  {
-   "ticker": "AAPL",
-   "title": "Business Leaders Pay Tributes to Warren Buffett Following Billionaire Investor's Death",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/business-leaders-pay-tributes-warren-120540965.html?.tsrc=rss",
-   "time_utc": "2026-12-02T12:05:40Z",
+   "title": "Amazon.com (AMZN) Backs Faster US Adoption Of Post Quantum Cybersecurity",
+   "link": "https://finance.yahoo.com/technology/ai/articles/amazon-com-amzn-backs-faster-181216391.html?.tsrc=rss",
+   "time_utc": "2026-12-03T18:12:16Z",
    "tone": 0,
    "tags": [],
-   "id": "6920941bfc38"
-  },
-  {
-   "ticker": "AVGO",
-   "title": "Broadcom Could Lift Its AI Revenue Guide to “$120 Billion,” Says Stephanie Link. Its Next Report Is the Test",
-   "link": "https://www.tikr.com/blog/broadcom-could-lift-its-ai-revenue-guide-to-120-billion-says-stephanie-link-its-next-report-is-the-test?ref=yahoofinance&tlnk=yf-261202-jc7gjxm2&.tsrc=rss",
-   "time_utc": "2026-12-02T12:05:33Z",
-   "tone": 0,
-   "tags": [
-    "résultats",
-    "prévisions"
-   ],
-   "id": "207715f8deb9"
-  },
-  {
-   "ticker": "GOOGL",
-   "title": "How Google went from an AI slump to number two",
-   "link": "https://finance.yahoo.com/video/google-went-ai-slump-number-120000112.html?.tsrc=rss",
-   "time_utc": "2026-12-02T12:00:00Z",
-   "tone": -1,
-   "tags": [],
-   "id": "d32b98fbc0f1"
-  },
-  {
-   "ticker": "JPM",
-   "title": "JP Morgan stays 'overweight' on European banks but says investors must be selective",
-   "link": "https://www.proactiveinvestors.com/companies/news/1102813/jp-morgan-stays-overweight-on-european-banks-but-says-investors-must-be-selective-1102813.html?.tsrc=rss",
-   "time_utc": "2026-12-02T12:00:00Z",
-   "tone": 0,
-   "tags": [
-    "résultats",
-    "analyste"
-   ],
-   "id": "dc8bd7f454d1"
-  },
-  {
-   "ticker": "CRM",
-   "title": "Brands and Retailers on BigCommerce Achieve 8% Growth in Cyber Week Same-Store Sales, with a 196% Jump in AI Visits That Included an Order",
-   "link": "https://finance.yahoo.com/technology/ai/articles/brands-retailers-bigcommerce-achieve-8-120000174.html?.tsrc=rss",
-   "time_utc": "2026-12-02T12:00:00Z",
-   "tone": 1,
-   "tags": [
-    "résultats"
-   ],
-   "id": "1cd4f51b9afb"
-  },
-  {
-   "ticker": "FGR.PA",
-   "title": "Des usagers dénoncent le tarif des péages autoroutiers devant le Conseil d'État",
-   "link": "https://fr.finance.yahoo.com/actualites/usagers-d%C3%A9noncent-tarif-p%C3%A9ages-autoroutiers-115931285.html?.tsrc=rss",
-   "time_utc": "2026-12-02T11:59:31Z",
-   "tone": 1,
-   "tags": [],
-   "id": "4edd405e332b"
-  },
-  {
-   "ticker": "AAPL",
-   "title": "YieldMax® ETFs Announces Weekly Distributions for Group 2 ETFs",
-   "link": "https://finance.yahoo.com/news/yieldmax-etfs-announces-weekly-distributions-115500889.html?.tsrc=rss",
-   "time_utc": "2026-12-02T11:55:00Z",
-   "tone": 1,
-   "tags": [],
-   "id": "121d51838d32"
-  },
-  {
-   "ticker": "GOOGL",
-   "title": "Cathie Wood Just Bought $6.1 Million of This Tumbling Crypto Stock",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-just-bought-6-115010767.html?.tsrc=rss",
-   "time_utc": "2026-12-02T11:50:10Z",
-   "tone": 0,
-   "tags": [],
-   "id": "bfdc719d39bc"
-  },
-  {
-   "ticker": "AAPL",
-   "title": "Michael Burry calls shorting 'a nasty habit' like gambling and cigarettes — and opens shorts on Apple and 'safe' stocks",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-calls-shorting-nasty-114500164.html?.tsrc=rss",
-   "time_utc": "2026-12-02T11:45:00Z",
-   "tone": -1,
-   "tags": [],
-   "id": "3746e2bd0df3"
+   "id": "a4ea5a801818"
   },
   {
    "ticker": "MRK",
-   "title": "Merck to Present New Data at ASH 2026 Annual Meeting Highlighting Broad Hematology Pipeline",
-   "link": "https://finance.yahoo.com/healthcare/articles/merck-present-data-ash-2026-114500147.html?.tsrc=rss",
-   "time_utc": "2026-12-02T11:45:00Z",
-   "tone": 0,
-   "tags": [],
-   "id": "984f452b0eab"
+   "title": "Moderna Sinks 6% as Deutsche Bank Cuts to Sell, Sees No “Realistic Scenario” for Upside",
+   "link": "https://www.tikr.com/blog/moderna-sinks-6-as-deutsche-bank-cuts-to-sell-sees-no-realistic-scenario-for-upside?ref=yahoofinance&tlnk=yf-261203-h935c4hj&.tsrc=rss",
+   "time_utc": "2026-12-03T18:11:26Z",
+   "tone": -1,
+   "tags": [
+    "résultats"
+   ],
+   "id": "515911f9ea0c"
   },
   {
-   "ticker": "LLY",
-   "title": "Lilly showcases growing hematology portfolio with new results for Jaypirca (pirtobrutinib) across CLL settings and updated data for first-in-class type II JAK2 inhibitor at 2026 ASH Annual Meeting",
-   "link": "https://finance.yahoo.com/healthcare/articles/lilly-showcases-growing-hematology-portfolio-114500046.html?.tsrc=rss",
-   "time_utc": "2026-12-02T11:45:00Z",
+   "ticker": "GOOGL",
+   "title": "Waymo Opens Its Robotaxi App to More Teens as Tesla, Zoox Race to Scale",
+   "link": "https://www.benzinga.com/markets/private-markets/26/12/63846767/waymo-opens-its-robotaxi-app-to-more-teens-as-tesla-zoox-race-to-scale?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
+   "time_utc": "2026-12-03T18:06:35Z",
+   "tone": 0,
+   "tags": [],
+   "id": "2350239bf626"
+  },
+  {
+   "ticker": "NVDA",
+   "title": "Jensen Huang Denies He and Alice Huang Were in Love",
+   "link": "https://finance.yahoo.com/video/jensen-huang-denies-alice-huang-180600480.html?.tsrc=rss",
+   "time_utc": "2026-12-03T18:06:00Z",
+   "tone": 0,
+   "tags": [],
+   "id": "6acccb88c944"
+  },
+  {
+   "ticker": "NVDA",
+   "title": "CoreWeave Soars 7% as $4.3 Billion Meta-Backed Chip Loan Draws Over $8 Billion in Orders",
+   "link": "https://www.tikr.com/blog/coreweave-soars-7-as-4-3-billion-meta-backed-chip-loan-draws-over-8-billion-in-orders?ref=yahoofinance&tlnk=yf-261203-xwqvm724&.tsrc=rss",
+   "time_utc": "2026-12-03T18:05:11Z",
+   "tone": 1,
+   "tags": [],
+   "id": "697bfda39e79"
+  },
+  {
+   "ticker": "^GSPC",
+   "title": "I'm Not Worried About a Bear Market in 2027. Here's Why.",
+   "link": "https://www.fool.com/investing/2026/12/03/im-not-worried-about-a-bear-market-in-2027-heres-why/?.tsrc=rss",
+   "time_utc": "2026-12-03T18:05:02Z",
+   "tone": -1,
+   "tags": [
+    "juridique"
+   ],
+   "id": "86d61f401dc3"
+  },
+  {
+   "ticker": "JNJ",
+   "title": "Johnson & Johnson Moves Closer to New Cancer Treatment",
+   "link": "https://finance.yahoo.com/healthcare/articles/johnson-johnson-moves-closer-cancer-180252752.html?.tsrc=rss",
+   "time_utc": "2026-12-03T18:02:52Z",
+   "tone": 0,
+   "tags": [],
+   "id": "a14040c50065"
+  },
+  {
+   "ticker": "MSFT",
+   "title": "Microsoft faces a critical December 9 deadline",
+   "link": "https://finance.yahoo.com/technology/ai/articles/microsoft-faces-critical-december-9-180219477.html?.tsrc=rss",
+   "time_utc": "2026-12-03T18:02:19Z",
+   "tone": 0,
+   "tags": [],
+   "id": "939ccf31680d"
+  },
+  {
+   "ticker": "BRK-B",
+   "title": "Warren Buffett's net worth was $157 billion —here's where his fortune goes now",
+   "link": "https://finance.yahoo.com/markets/article/warren-buffetts-net-worth-was-157-billion-heres-where-his-fortune-goes-now-180108781.html?.tsrc=rss",
+   "time_utc": "2026-12-03T18:01:08Z",
+   "tone": 0,
+   "tags": [],
+   "id": "8696f5174ee2"
+  },
+  {
+   "ticker": "ADBE",
+   "title": "Adobe Systems vs. Axon Enterprise: Which Stock Is a Better Buy for 2027?",
+   "link": "https://www.fool.com/coverage/better-buy/2026/12/03/adobe-systems-vs-axon-enterprise-which-stock-is-a-better-buy-for-2027/?.tsrc=rss",
+   "time_utc": "2026-12-03T18:01:01Z",
+   "tone": 1,
+   "tags": [
+    "résultats"
+   ],
+   "id": "16d1bc2f5f2a"
+  },
+  {
+   "ticker": "AAPL",
+   "title": "Wall Street Adds Crypto Risks to Fed and Tech Angst. The December Rally Is at Risk.",
+   "link": "https://finance.yahoo.com/m/818b7662-3762-3ef7-b38e-8267510cf42d/wall-street-adds-crypto-risks.html?.tsrc=rss",
+   "time_utc": "2026-12-03T18:01:00Z",
+   "tone": 1,
+   "tags": [
+    "macro"
+   ],
+   "id": "af8860561950"
+  },
+  {
+   "ticker": "NVDA",
+   "title": "Why C3.ai Stock Is Down Today",
+   "link": "https://www.fool.com/investing/2026/12/03/why-c3-ai-stock-is-down-today/?.tsrc=rss",
+   "time_utc": "2026-12-03T18:00:02Z",
+   "tone": 0,
+   "tags": [
+    "prévisions"
+   ],
+   "id": "5bf3490c9f12"
+  },
+  {
+   "ticker": "ORA.PA",
+   "title": "Nombre d'actions et de droits de vote au 30 novembre 2026",
+   "link": "https://fr.finance.yahoo.com/actualites/nombre-dactions-droits-vote-au-180000321.html?.tsrc=rss",
+   "time_utc": "2026-12-03T18:00:00Z",
+   "tone": 0,
+   "tags": [
+    "juridique"
+   ],
+   "id": "36090dc94cb0"
+  },
+  {
+   "ticker": "AAPL",
+   "title": "Apple's HomeView Could Lift Shrinking Wearables, Evercore Says",
+   "link": "https://finance.yahoo.com/technology/articles/apples-homeview-could-lift-shrinking-175934782.html?.tsrc=rss",
+   "time_utc": "2026-12-03T17:59:34Z",
    "tone": 0,
    "tags": [
     "résultats"
    ],
-   "id": "c284c00407a3"
+   "id": "f0146e1bc3d8"
   },
   {
-   "ticker": "V",
-   "title": "Visa Ramps Up Fraud Defense: Time for You to Go on the Offensive?",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/visa-ramps-fraud-defense-time-113900556.html?.tsrc=rss",
-   "time_utc": "2026-12-02T11:39:00Z",
-   "tone": -1,
+   "ticker": "NVDA",
+   "title": "Prediction: Micron Technology Stock Will Go Parabolic After Dec. 17",
+   "link": "https://www.fool.com/investing/2026/12/03/prediction-micron-technology-stock-will-go-parabolic-after-dec-17/?.tsrc=rss",
+   "time_utc": "2026-12-03T17:59:01Z",
+   "tone": 1,
+   "tags": [
+    "résultats",
+    "prévisions"
+   ],
+   "id": "70d922e64e2f"
+  },
+  {
+   "ticker": "AAPL",
+   "title": "Thrive Security Advisory: Emerging Threats to Cryptographic Security",
+   "link": "https://finance.yahoo.com/technology/ai/articles/thrive-security-advisory-emerging-threats-175900127.html?.tsrc=rss",
+   "time_utc": "2026-12-03T17:59:00Z",
+   "tone": 0,
+   "tags": [
+    "prévisions"
+   ],
+   "id": "05f6db113ec2"
+  },
+  {
+   "ticker": "AAPL",
+   "title": "Why SpaceX Stockholders Won’t Like a Tesla Merger",
+   "link": "https://finance.yahoo.com/m/2f3df9a1-5246-3530-aef8-106605ca0329/why-spacex-stockholders-won%E2%80%99t.html?.tsrc=rss",
+   "time_utc": "2026-12-03T17:59:00Z",
+   "tone": 0,
+   "tags": [
+    "opération"
+   ],
+   "id": "c471013b9158"
+  },
+  {
+   "ticker": "NVDA",
+   "title": "Jensen Huang Says His Chinese Government Contacts Have Been Limited",
+   "link": "https://finance.yahoo.com/video/jensen-huang-says-chinese-government-175900279.html?.tsrc=rss",
+   "time_utc": "2026-12-03T17:59:00Z",
+   "tone": 0,
    "tags": [],
-   "id": "ca0d82451a5a"
+   "id": "8af8d111de2d"
+  },
+  {
+   "ticker": "CSCO",
+   "title": "Bitcoin Dives, Cybersecurity Stocks Jump As AI Sparks Rush To Encryption Upgrades",
+   "link": "https://finance.yahoo.com/m/81456489-61b7-3ae6-ac05-bc3288a04514/bitcoin-dives%2C-cybersecurity.html?.tsrc=rss",
+   "time_utc": "2026-12-03T17:57:42Z",
+   "tone": 1,
+   "tags": [],
+   "id": "226ab546e69f"
+  },
+  {
+   "ticker": "NVDA",
+   "title": "Update: US Equity Indexes Trade Mixed as Technology Helps Offset Sectoral Retreat While Huang Testifies to Senate",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-trade-mixed-175559180.html?.tsrc=rss",
+   "time_utc": "2026-12-03T17:55:59Z",
+   "tone": 0,
+   "tags": [],
+   "id": "36662ae35419"
+  },
+  {
+   "ticker": "NVDA",
+   "title": "California’s AG Bonta Bets “NO” on Kalshi in Latest Lawsuit",
+   "link": "https://app.moby.co/home/news/news-californias-ag-bonta-bets-no-on-kalshi-in-latest-lawsuit?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
+   "time_utc": "2026-12-03T17:55:25Z",
+   "tone": -1,
+   "tags": [
+    "juridique"
+   ],
+   "id": "d179eeea6de4"
+  },
+  {
+   "ticker": "NVDA",
+   "title": "Tariff Refunds 'Flatter' U.S. Earnings Growth. But Just How Much?",
+   "link": "https://finance.yahoo.com/m/5f9335ab-1905-3a72-8a73-f02a87ec6fa8/tariff-refunds-%27flatter%27-u.s..html?.tsrc=rss",
+   "time_utc": "2026-12-03T17:55:14Z",
+   "tone": -1,
+   "tags": [
+    "résultats",
+    "macro"
+   ],
+   "id": "c80c43829fe2"
+  },
+  {
+   "ticker": "NVDA",
+   "title": "Tired of U.S. AI Volatility? Look Abroad for Cheaper Ways to Play the Boom",
+   "link": "https://finance.yahoo.com/m/1e86326b-6f27-39c4-88b6-c36e3a359984/tired-of-u.s.-ai-volatility%3F.html?.tsrc=rss",
+   "time_utc": "2026-12-03T17:55:00Z",
+   "tone": 0,
+   "tags": [],
+   "id": "d2f4cb01a491"
+  },
+  {
+   "ticker": "NVDA",
+   "title": "Rocket Lab Rises 5%, AST SpaceMobile Advances 4% as Space Stocks Extend a Weeklong Rally; SpaceX Dips",
+   "link": "https://247wallst.com/investing/2026/12/03/rocket-lab-and-ast-spacemobile-advance-4-as-space-stocks-extend-a-weeklong-rally-spacex-dips/?.tsrc=rss",
+   "time_utc": "2026-12-03T17:54:26Z",
+   "tone": 1,
+   "tags": [],
+   "id": "5bbb663662b3"
+  },
+  {
+   "ticker": "NVDA",
+   "title": "Chip Controls Are Almost Sure To Pass",
+   "link": "https://finance.yahoo.com/m/6ac35769-cdb0-3a14-9c50-15af3349c0c4/chip-controls-are-almost-sure.html?.tsrc=rss",
+   "time_utc": "2026-12-03T17:52:23Z",
+   "tone": 0,
+   "tags": [],
+   "id": "68a7f68adc75"
+  },
+  {
+   "ticker": "^GSPC",
+   "title": "A Tesla-SpaceX Merger Looks That Much Closer",
+   "link": "https://finance.yahoo.com/m/94a8eb50-85eb-371c-9804-cd3d481357e2/a-tesla-spacex-merger-looks.html?.tsrc=rss",
+   "time_utc": "2026-12-03T17:52:00Z",
+   "tone": 0,
+   "tags": [
+    "opération"
+   ],
+   "id": "eb4a2d7ce5b3"
+  },
+  {
+   "ticker": "AAPL",
+   "title": "ANT Stock Surges Over 9% To Fresh Record High, Up 47% From IPO Price",
+   "link": "https://stocktwits.com/news-articles/markets/equity/ant-stock-surges-over-9-to-fresh-record-high-up-47-from-ipo-price/cN55xbZR9AS?.tsrc=rss",
+   "time_utc": "2026-12-03T17:51:30Z",
+   "tone": 1,
+   "tags": [],
+   "id": "c29175b906f8"
+  },
+  {
+   "ticker": "NVDA",
+   "title": "RGC Resources, Inc. Q4 2026 Earnings Call Summary",
+   "link": "https://app.moby.co/home/research/tools/earningsCalendar/earnings-rgc-resources-inc-q4-2026-earnings-call-summary?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
+   "time_utc": "2026-12-03T17:49:37Z",
+   "tone": 0,
+   "tags": [
+    "résultats"
+   ],
+   "id": "59b3eeacfd0f"
+  },
+  {
+   "ticker": "META",
+   "title": "Strong Ad Revenue Acceleration Reaffirms AI Monetization Strategy for Meta Platforms (META)",
+   "link": "https://finance.yahoo.com/technology/articles/strong-ad-revenue-acceleration-reaffirms-174854576.html?.tsrc=rss",
+   "time_utc": "2026-12-03T17:48:54Z",
+   "tone": 1,
+   "tags": [
+    "résultats"
+   ],
+   "id": "11e45d46c6c2"
+  },
+  {
+   "ticker": "MRK",
+   "title": "Merck's $30 Billion-Plus Franchise Is Under Threat. Here's What Investors Need to Know",
+   "link": "https://www.fool.com/investing/2026/12/03/merck-s-usd30-billion-plus-franchise-is-under-threat-here-s-what-investors-need-to-know/?.tsrc=rss",
+   "time_utc": "2026-12-03T17:46:02Z",
+   "tone": 0,
+   "tags": [
+    "résultats"
+   ],
+   "id": "fb98f95d9ced"
+  },
+  {
+   "ticker": "META",
+   "title": "Meta rethinks 2030 net-zero goal as data center carbon footprint climbs",
+   "link": "https://www.esgdive.com/news/meta-rethinks-2030-net-zero-goal-as-data-center-carbon-footprint-climbs/876305/?.tsrc=rss",
+   "time_utc": "2026-12-03T17:46:00Z",
+   "tone": 0,
+   "tags": [],
+   "id": "cc0417ec3a66"
+  },
+  {
+   "ticker": "VIE.PA",
+   "title": "Veolia Environnement : Information relative au nombre total de droits de vote et d’actions composant le capital social",
+   "link": "https://fr.finance.yahoo.com/actualites/veolia-environnement-information-relative-au-174300658.html?.tsrc=rss",
+   "time_utc": "2026-12-03T17:43:00Z",
+   "tone": 0,
+   "tags": [],
+   "id": "be3ccfa1a83d"
   },
   {
    "ticker": "CRM",
-   "title": "Salesforce Is “Way Too Low,” Says Jim Cramer. Its December 2 Guidance Has to Prove It",
-   "link": "https://www.tikr.com/blog/salesforce-earnings-preview-jim-cramer-way-too-low?ref=yahoofinance&tlnk=yf-261202-fpfrrcrm&.tsrc=rss",
-   "time_utc": "2026-12-02T11:38:23Z",
+   "title": "Stock Market Today, Dec. 3: Wall Street's AI Trade Takes a Turn as Cybersecurity Stocks Surge and Nvidia CEO Faces Congress",
+   "link": "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-wall-street-s-ai-trade-takes-a-turn-as-cybersecurity-stocks-surge-and-nvidia-ceo-faces-congress/?.tsrc=rss",
+   "time_utc": "2026-12-03T17:42:31Z",
+   "tone": 1,
+   "tags": [],
+   "id": "f8e118268ab5"
+  },
+  {
+   "ticker": "MSFT",
+   "title": "Morgan Stanley 'Bullish' On 2027 AI Enterprise Spending, Names These Stocks Winners",
+   "link": "https://finance.yahoo.com/m/31ccdbfa-df34-3510-aaef-199017dbb31e/morgan-stanley-%27bullish%27-on.html?.tsrc=rss",
+   "time_utc": "2026-12-03T17:41:09Z",
+   "tone": 1,
+   "tags": [],
+   "id": "daf657863d93"
+  },
+  {
+   "ticker": "^GSPC",
+   "title": "Why Micron Stock Is Up Today",
+   "link": "https://www.fool.com/investing/2026/12/03/why-micron-stock-is-up-today/?.tsrc=rss",
+   "time_utc": "2026-12-03T17:40:02Z",
+   "tone": 0,
+   "tags": [
+    "analyste"
+   ],
+   "id": "f63974ccd552"
+  },
+  {
+   "ticker": "CRM",
+   "title": "Nvidia, Palo Alto, Strategy, Quantinuum, Salesforce, Anthropic, and More Stocks That Explain Today’s Market",
+   "link": "https://finance.yahoo.com/m/152bfac6-7cfb-3377-8d7c-dae287979aeb/nvidia%2C-palo-alto%2C-strategy%2C.html?.tsrc=rss",
+   "time_utc": "2026-12-03T17:40:00Z",
+   "tone": 0,
+   "tags": [],
+   "id": "806f4b5a4415"
+  },
+  {
+   "ticker": "AAPL",
+   "title": "Apple Is Now the Only $5 Trillion Company. But Is It a Buy?",
+   "link": "https://www.fool.com/investing/2026/12/03/apple-is-now-the-only-5-trillion-company-but-is-it-a-buy/?.tsrc=rss",
+   "time_utc": "2026-12-03T17:35:03Z",
+   "tone": 1,
+   "tags": [],
+   "id": "ab5b84643d40"
+  },
+  {
+   "ticker": "AAPL",
+   "title": "Will Greg Abel Keep Berkshire Hathaway’s Stakes in Apple, American Express, Coca-Cola, and Alphabet After Warren Buffett?",
+   "link": "https://www.fool.com/investing/2026/12/03/will-greg-abel-keep-berkshire-hathaway-s-stakes-in-apple-american-express-coca-cola-and-alphabet-after-warren-buffett/?.tsrc=rss",
+   "time_utc": "2026-12-03T17:35:02Z",
+   "tone": 0,
+   "tags": [],
+   "id": "9838b99fcffb"
+  },
+  {
+   "ticker": "^FCHI",
+   "title": "La Bourse de Paris termine prudemment",
+   "link": "https://fr.finance.yahoo.com/actualites/bourse-paris-termine-prudemment-173102114.html?.tsrc=rss",
+   "time_utc": "2026-12-03T17:31:02Z",
+   "tone": 1,
+   "tags": [],
+   "id": "b57457e607bb"
+  },
+  {
+   "ticker": "HD",
+   "title": "Home Depot or Rollins: The One Dividend Stock I’d Hold for the Next 10 Years",
+   "link": "https://www.tikr.com/blog/home-depot-or-rollins-the-one-dividend-stock-id-hold-for-the-next-10-years?ref=yahoofinancedividend&tlnk=yf-261203-fq4x39r5&.tsrc=rss",
+   "time_utc": "2026-12-03T17:28:58Z",
+   "tone": 1,
+   "tags": [],
+   "id": "ae37652ed3b0"
+  },
+  {
+   "ticker": "CVX",
+   "title": "Air Products and Chemicals or Chevron: The One Dividend Stock I’d Hold for the Next 20 Years",
+   "link": "https://www.tikr.com/blog/air-products-and-chemicals-or-chevron-the-one-dividend-stock-id-hold-for-the-next-20-years?ref=yahoofinancedividend&tlnk=yf-261203-57q3c6jg&.tsrc=rss",
+   "time_utc": "2026-12-03T17:28:53Z",
+   "tone": 0,
+   "tags": [],
+   "id": "582ecee58b8c"
+  },
+  {
+   "ticker": "WMT",
+   "title": "Taco Bell parent Yum Brands hires a chief AI officer",
+   "link": "https://www.nrn.com/quick-service/taco-bell-parent-yum-brands-hires-a-chief-ai-officer?.tsrc=rss",
+   "time_utc": "2026-12-03T17:25:54Z",
+   "tone": 0,
+   "tags": [],
+   "id": "364af9a17206"
+  },
+  {
+   "ticker": "LLY",
+   "title": "Novo Nordisk Stock Is 72% Below Its Record. Does the New Ozempic Pill Make It a Buy?",
+   "link": "https://247wallst.com/investing/2026/12/03/novo-nordisk-stock-is-72-below-its-record-does-the-new-ozempic-pill-make-it-a-buy/?.tsrc=rss",
+   "time_utc": "2026-12-03T17:22:40Z",
+   "tone": 1,
+   "tags": [],
+   "id": "209210ec733d"
+  },
+  {
+   "ticker": "GOOGL",
+   "title": "Alphabet (GOOGL): Initiating 6.25% Convertible Preferred for Yield and Equity Upside",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/alphabet-googl-initiating-6-25-171914918.html?.tsrc=rss",
+   "time_utc": "2026-12-03T17:19:14Z",
+   "tone": 1,
+   "tags": [
+    "résultats",
+    "macro"
+   ],
+   "id": "10d0db748a3a"
+  },
+  {
+   "ticker": "COST",
+   "title": "A new crypto winter: bitcoin plunges on AI encryption fears",
+   "link": "https://finance.yahoo.com/video/a-new-crypto-winter-bitcoin-plunges-on-ai-encryption-fears-171731597.html?.tsrc=rss",
+   "time_utc": "2026-12-03T17:17:31Z",
+   "tone": -1,
+   "tags": [],
+   "id": "8dccd5a38d72"
+  },
+  {
+   "ticker": "BRK-B",
+   "title": "Warren Buffett’s Investing Legacy Lives On in These 4 Energy and Materials Dividend Stocks",
+   "link": "https://247wallst.com/investing/2026/12/03/warren-buffetts-investing-legacy-lives-on-in-these-4-energy-and-materials-dividend-stocks/?.tsrc=rss",
+   "time_utc": "2026-12-03T17:17:06Z",
+   "tone": -1,
+   "tags": [
+    "macro"
+   ],
+   "id": "68e09dc269e6"
+  },
+  {
+   "ticker": "CSCO",
+   "title": "Snowflake Sees AI Fueling Faster Migrations After 45% Product Revenue Growth",
+   "link": "https://www.marketbeat.com/instant-alerts/event-snowflake-sees-ai-fueling-faster-migrations-after-45-product-revenue-growth-2026-12-03/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+   "time_utc": "2026-12-03T17:15:56Z",
+   "tone": 1,
+   "tags": [
+    "résultats"
+   ],
+   "id": "675ddf5ef40b"
+  },
+  {
+   "ticker": "CRM",
+   "title": "Stock Market Today: Dow, Nasdaq Diverge; Bitcoin Slides; Huang Faces Senate (Live Coverage)",
+   "link": "https://finance.yahoo.com/m/a8b17762-be21-3a91-8e30-eb7651528f27/stock-market-today%3A-dow%2C.html?.tsrc=rss",
+   "time_utc": "2026-12-03T17:14:32Z",
+   "tone": 0,
+   "tags": [],
+   "id": "4709e5bc9a20"
+  },
+  {
+   "ticker": "GOOGL",
+   "title": "Encryption Panic Proves Quantum Isn’t Just Theory—and Lights a Fire Under the Stocks",
+   "link": "https://finance.yahoo.com/m/45804982-52f3-39db-abe4-72f9f25b495d/encryption-panic-proves.html?.tsrc=rss",
+   "time_utc": "2026-12-03T17:13:00Z",
+   "tone": 1,
+   "tags": [],
+   "id": "c811fb6eb1f5"
+  },
+  {
+   "ticker": "WMT",
+   "title": "Walmart (WMT) Adds Four Texas Clubs As Mexico AI Store Rollout Expands",
+   "link": "https://finance.yahoo.com/technology/ai/articles/walmart-wmt-adds-four-texas-171249418.html?.tsrc=rss",
+   "time_utc": "2026-12-03T17:12:49Z",
+   "tone": 0,
+   "tags": [],
+   "id": "44484f97b168"
+  },
+  {
+   "ticker": "COST",
+   "title": "Costco's November Sales Surge as Its Value Strategy Pays Off",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/costcos-november-sales-surge-value-171200603.html?.tsrc=rss",
+   "time_utc": "2026-12-03T17:12:00Z",
+   "tone": 1,
+   "tags": [],
+   "id": "af1ab5ecc8dd"
+  },
+  {
+   "ticker": "V",
+   "title": "Can Visa Turn AI-Powered Fraud Protection Into Revenue Growth?",
+   "link": "https://finance.yahoo.com/technology/ai/articles/visa-turn-ai-powered-fraud-171100433.html?.tsrc=rss",
+   "time_utc": "2026-12-03T17:11:00Z",
+   "tone": 1,
+   "tags": [
+    "résultats"
+   ],
+   "id": "ba9d73947e61"
+  },
+  {
+   "ticker": "^GSPC",
+   "title": "Reasons to Add Globus Medical Stock to Your Portfolio Now",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/reasons-add-globus-medical-stock-171100313.html?.tsrc=rss",
+   "time_utc": "2026-12-03T17:11:00Z",
+   "tone": 1,
+   "tags": [],
+   "id": "086280177981"
+  },
+  {
+   "ticker": "AAPL",
+   "title": "3 Funds With Software Exposure As Post Quantum Encryption Looms",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/3-funds-software-exposure-post-171057868.html?.tsrc=rss",
+   "time_utc": "2026-12-03T17:10:57Z",
+   "tone": 0,
+   "tags": [],
+   "id": "da70a689dff7"
+  },
+  {
+   "ticker": "AMZN",
+   "title": "Why Oil Stocks Will Be the Anti-Tech Trade in 2027",
+   "link": "https://finance.yahoo.com/m/13f77699-4855-3f58-9eb5-4a6c8608a0e2/why-oil-stocks-will-be-the.html?.tsrc=rss",
+   "time_utc": "2026-12-03T17:07:00Z",
+   "tone": 1,
+   "tags": [],
+   "id": "3e97cbdcabd6"
+  },
+  {
+   "ticker": "^GSPC",
+   "title": "DexCom’s Proposed Medicare Expansion Looks Like a Win—Until You Read the Fine Print",
+   "link": "https://finance.yahoo.com/m/fab7e44c-0d56-36ad-966d-ed38c6959624/dexcom%E2%80%99s-proposed-medicare.html?.tsrc=rss",
+   "time_utc": "2026-12-03T17:02:00Z",
+   "tone": 0,
+   "tags": [
+    "juridique"
+   ],
+   "id": "51c926f7202b"
+  },
+  {
+   "ticker": "MSFT",
+   "title": "ADL and JLens Welcome ISS and Glass Lewis Recommendations That Microsoft Shareholders Vote AGAINST Two Israel-Related Human Rights Reporting Proposals at Annual Meeting",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/adl-jlens-welcome-iss-glass-170000260.html?.tsrc=rss",
+   "time_utc": "2026-12-03T17:00:00Z",
+   "tone": 0,
+   "tags": [],
+   "id": "c77a44bed282"
+  },
+  {
+   "ticker": "V",
+   "title": "Bruno Mars Takes Pinky Ring on Tour: Visa Infinite Cardholders Have a Way in",
+   "link": "https://finance.yahoo.com/media-advertising/articles/bruno-mars-takes-pinky-ring-170000105.html?.tsrc=rss",
+   "time_utc": "2026-12-03T17:00:00Z",
+   "tone": 1,
+   "tags": [],
+   "id": "076d814e2fd1"
+  },
+  {
+   "ticker": "^GSPC",
+   "title": "What Could $10,000 in the S&P 500 Be Worth in 10 Years?",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/could-10-000-p-500-165757691.html?.tsrc=rss",
+   "time_utc": "2026-12-03T16:57:57Z",
+   "tone": 0,
+   "tags": [
+    "résultats"
+   ],
+   "id": "f1b94c818583"
+  },
+  {
+   "ticker": "GOOGL",
+   "title": "Google’s $17B Georgia Data Center Meets a Moratorium Push",
+   "link": "https://www.credaily.com/briefs/googles-17b-georgia-data-center-meets-a-moratorium-push/?.tsrc=rss",
+   "time_utc": "2026-12-03T16:57:50Z",
+   "tone": -1,
+   "tags": [],
+   "id": "5049003ab028"
+  },
+  {
+   "ticker": "MSFT",
+   "title": "Nebius Surges 10%, CoreWeave Gains 6% After Dylan Patel Says They’ve ‘Struck Gold’; IREN Rises 3%",
+   "link": "https://247wallst.com/investing/2026/12/03/nebius-surges-10-coreweave-gains-6-after-dylan-patel-says-theyve-struck-gold-iren-rises-3/?.tsrc=rss",
+   "time_utc": "2026-12-03T16:57:06Z",
+   "tone": 1,
+   "tags": [
+    "analyste"
+   ],
+   "id": "62908c1cc95b"
+  },
+  {
+   "ticker": "AAPL",
+   "title": "Why Anthropic Stock is Climbing Today",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/why-anthropic-stock-climbing-today-165459870.html?.tsrc=rss",
+   "time_utc": "2026-12-03T16:54:59Z",
+   "tone": 1,
+   "tags": [],
+   "id": "bc944155ff28"
+  },
+  {
+   "ticker": "AAPL",
+   "title": "Top Midday Stories: Major Tech Firms Back US Push for Post-Quantum Cybersecurity; Meta Faces EU Scrutiny Over Failure to Address Scam Ads",
+   "link": "https://finance.yahoo.com/technology/articles/top-midday-stories-major-tech-165453238.html?.tsrc=rss",
+   "time_utc": "2026-12-03T16:54:53Z",
+   "tone": 0,
+   "tags": [],
+   "id": "3785b316ebeb"
+  },
+  {
+   "ticker": "AAPL",
+   "title": "Bitcoin dips to lowest level in two years after encryption warnings stoke fear",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-dips-lowest-level-two-165227174.html?.tsrc=rss",
+   "time_utc": "2026-12-03T16:52:27Z",
+   "tone": 0,
+   "tags": [],
+   "id": "3348936cbb34"
+  },
+  {
+   "ticker": "^GSPC",
+   "title": "Prediction: Disney Will Beat the Nasdaq, S&P 500, and Dow for the First Time Since 2018",
+   "link": "https://www.fool.com/investing/2026/12/03/prediction-disney-will-beat-the-nasdaq-s-and-p-500-and-dow-for-the-first-time-since-2018/?.tsrc=rss",
+   "time_utc": "2026-12-03T16:50:02Z",
+   "tone": 1,
+   "tags": [
+    "résultats"
+   ],
+   "id": "641f48ee4678"
+  },
+  {
+   "ticker": "CSCO",
+   "title": "The Strategy Trimmed Cisco Systems (CSCO) on Strength",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/strategy-trimmed-cisco-systems-csco-164717205.html?.tsrc=rss",
+   "time_utc": "2026-12-03T16:47:17Z",
+   "tone": 1,
+   "tags": [
+    "résultats",
+    "macro"
+   ],
+   "id": "08acd3eb1f2e"
+  },
+  {
+   "ticker": "BRK-B",
+   "title": "Berkshire Hathaway in 2027: A Strong Economy Meets a Machine Built for It",
+   "link": "https://www.fool.com/investing/2026/12/03/berkshire-hathaway-in-2027-a-strong-economy-meets-a-machine-built-for-it/?.tsrc=rss",
+   "time_utc": "2026-12-03T16:47:01Z",
+   "tone": 1,
+   "tags": [],
+   "id": "11a2c26a7ede"
+  },
+  {
+   "ticker": "^GSPC",
+   "title": "Palantir Is Down 13% From Its High. Here's the Price at Which I'd Buy",
+   "link": "https://www.fool.com/investing/2026/12/03/palantir-is-down-13-from-its-high-here-s-the-price-at-which-i-d-buy/?.tsrc=rss",
+   "time_utc": "2026-12-03T16:45:01Z",
+   "tone": 1,
+   "tags": [],
+   "id": "0fdcd619d480"
+  },
+  {
+   "ticker": "UNH",
+   "title": "The Dow Is Up 6.5% in 7 Days While Nvidia Drags Tech Down",
+   "link": "https://247wallst.com/investing/2026/12/03/the-dow-is-up-6-5-in-7-days-while-nvidia-drags-tech-down/?.tsrc=rss",
+   "time_utc": "2026-12-03T16:43:26Z",
+   "tone": 0,
+   "tags": [
+    "macro"
+   ],
+   "id": "4e1e66b672e9"
+  },
+  {
+   "ticker": "ADBE",
+   "title": "Adobe Q4 Results Seen Matching Consensus as Investors Focus on 2027 Outlook, RBC Says",
+   "link": "https://finance.yahoo.com/technology/ai/articles/adobe-q4-results-seen-matching-164237085.html?.tsrc=rss",
+   "time_utc": "2026-12-03T16:42:37Z",
    "tone": 0,
    "tags": [
     "résultats",
     "prévisions"
    ],
-   "id": "f9ff02e9a7fa"
+   "id": "4c73e4f8e103"
   },
   {
-   "ticker": "AVGO",
-   "title": "AI Chips Today - AI-Driven Market Boom Expected in Data Center Growth",
-   "link": "https://finance.yahoo.com/technology/ai/articles/ai-chips-today-ai-driven-113727590.html?.tsrc=rss",
-   "time_utc": "2026-12-02T11:37:27Z",
+   "ticker": "JPM",
+   "title": "JPMorgan Signals Qualtrics Loan to Stay ‘Hung’ After Low Bids",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-signals-qualtrics-loan-stay-164146813.html?.tsrc=rss",
+   "time_utc": "2026-12-03T16:41:46Z",
    "tone": 1,
-   "tags": [],
-   "id": "63da4aecf89b"
+   "tags": [
+    "opération"
+   ],
+   "id": "de213fe5e81f"
   },
   {
    "ticker": "MSFT",
-   "title": "Jim Cramer: “Anthropic Is Very Much the Key, Not Nvidia.” Its Stock Is Back Above $100",
-   "link": "https://www.tikr.com/blog/jim-cramer-anthropic-is-very-much-the-key-not-nvidia-its-stock-is-back-above-100?ref=yahoofinance&tlnk=yf-261202-ccm293qq&.tsrc=rss",
-   "time_utc": "2026-12-02T11:36:27Z",
+   "title": "Mimecast Named a Leader in the 2026 Gartner® Magic Quadrant™ for Email Security",
+   "link": "https://finance.yahoo.com/technology/ai/articles/mimecast-named-leader-2026-gartner-164000537.html?.tsrc=rss",
+   "time_utc": "2026-12-03T16:40:00Z",
+   "tone": 0,
+   "tags": [],
+   "id": "1adba166a5d1"
+  },
+  {
+   "ticker": "CVX",
+   "title": "Here’s What Lifted Chevron Corporation (CVX) in Q3",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/lifted-chevron-corporation-cvx-q3-163819439.html?.tsrc=rss",
+   "time_utc": "2026-12-03T16:38:19Z",
+   "tone": 1,
+   "tags": [
+    "résultats",
+    "macro"
+   ],
+   "id": "8f39066895d8"
+  },
+  {
+   "ticker": "CVX",
+   "title": "Trump Is “Not Looking for an Agreement” With Iran. Oil Jumped 11% in a Week, and Exxon Wins",
+   "link": "https://www.tikr.com/blog/trump-is-not-looking-for-an-agreement-with-iran-oil-jumped-11-in-a-week-and-exxon-wins?ref=yahoofinance&tlnk=yf-261203-m4286m98&.tsrc=rss",
+   "time_utc": "2026-12-03T16:36:57Z",
    "tone": 1,
    "tags": [],
-   "id": "a724199215a5"
+   "id": "f0acc245eb06"
+  },
+  {
+   "ticker": "ORCL",
+   "title": "North America Clinical Data Analytics Solutions Market Forecast to Reach $3.25 Billion by 2032 as the US Holds 80.2% Share, Profiling Oracle, IQVIA, SAS, IBM, Veeva & Other Key Players",
+   "link": "https://finance.yahoo.com/healthcare/articles/north-america-clinical-data-analytics-163600820.html?.tsrc=rss",
+   "time_utc": "2026-12-03T16:36:00Z",
+   "tone": 1,
+   "tags": [
+    "prévisions"
+   ],
+   "id": "185a85cb192a"
+  },
+  {
+   "ticker": "MSFT",
+   "title": "Microsoft vs. Oracle: Which Technology Stock Is a Better Buy for 2027?",
+   "link": "https://www.fool.com/coverage/better-buy/2026/12/03/microsoft-vs-oracle-which-technology-stock-is-a-better-buy-for-2027/?.tsrc=rss",
+   "time_utc": "2026-12-03T16:33:24Z",
+   "tone": 1,
+   "tags": [],
+   "id": "2b3e3b214cf9"
+  },
+  {
+   "ticker": "AAPL",
+   "title": "Jensen faces the Senate as an AI encryption scare rocks bitcoin",
+   "link": "https://finance.yahoo.com/video/jensen-faces-the-senate-as-an-ai-encryption-scare-rocks-bitcoin-163317883.html?.tsrc=rss",
+   "time_utc": "2026-12-03T16:33:17Z",
+   "tone": -1,
+   "tags": [],
+   "id": "a1115810ca27"
+  },
+  {
+   "ticker": "AAPL",
+   "title": "Michael Burry Is Betting Against Warren Buffett’s Favorite Stocks. It’s No Longer Just the AI Bubble He’s Targeting.",
+   "link": "https://247wallst.com/investing/2026/12/03/michael-burry-is-betting-against-warren-buffetts-favorite-stocks-its-no-longer-just-the-ai-bubble-hes-targeting/?.tsrc=rss",
+   "time_utc": "2026-12-03T16:32:18Z",
+   "tone": 0,
+   "tags": [],
+   "id": "38e4ac3fe501"
+  },
+  {
+   "ticker": "AMZN",
+   "title": "Marvell’s CEO Says There’s “No Longer a Market for Dedicated UAL Switches.” That’s a Warning for Astera Labs",
+   "link": "https://www.tikr.com/blog/marvells-ceo-says-theres-no-longer-a-market-for-dedicated-ual-switches-thats-a-warning-for-astera-labs?ref=yahoofinance&tlnk=yf-261203-rf5jgcf2&.tsrc=rss",
+   "time_utc": "2026-12-03T16:31:42Z",
+   "tone": 0,
+   "tags": [],
+   "id": "d7bfc78870c6"
+  },
+  {
+   "ticker": "HD",
+   "title": "4 Consumer Discretionary Dividend Stocks Built for Retirement Income That Keeps Growing",
+   "link": "https://247wallst.com/investing/2026/12/03/4-consumer-discretionary-dividend-stocks-built-for-retirement-income-that-keeps-growing/?.tsrc=rss",
+   "time_utc": "2026-12-03T16:29:16Z",
+   "tone": 1,
+   "tags": [],
+   "id": "fc7de0c46f15"
+  },
+  {
+   "ticker": "MSFT",
+   "title": "Okta Soars 15% as Big Tech Urges Post-Quantum Switch: Cloudflare CEO Warns “Do Not Ignore This”",
+   "link": "https://www.tikr.com/blog/okta-soars-15-as-big-tech-urges-post-quantum-switch-cloudflare-ceo-warns-do-not-ignore-this?ref=yahoofinance&tlnk=yf-261203-4v5wqg3f&.tsrc=rss",
+   "time_utc": "2026-12-03T16:26:56Z",
+   "tone": 0,
+   "tags": [],
+   "id": "71bd24bba30c"
+  },
+  {
+   "ticker": "CVX",
+   "title": "Chevron (CVX) Starts Drilling Namibia Well As PEL 90 Partners Reshuffle",
+   "link": "https://finance.yahoo.com/energy/articles/chevron-cvx-starts-drilling-namibia-162433649.html?.tsrc=rss",
+   "time_utc": "2026-12-03T16:24:33Z",
+   "tone": 0,
+   "tags": [],
+   "id": "5be364c824e4"
+  },
+  {
+   "ticker": "MSFT",
+   "title": "What Is Danaher (DHR) Building With Its New AI Lab Partnership?",
+   "link": "https://finance.yahoo.com/technology/ai/articles/danaher-dhr-building-ai-lab-162259142.html?.tsrc=rss",
+   "time_utc": "2026-12-03T16:22:59Z",
+   "tone": 1,
+   "tags": [
+    "opération"
+   ],
+   "id": "5f826af21485"
+  },
+  {
+   "ticker": "GOOGL",
+   "title": "Broadcom Promised $21.7 Billion in AI Sales. December 9 Will Show If Google Worries Were Overdone",
+   "link": "https://www.tikr.com/blog/broadcom-promised-21-7-billion-in-ai-sales-december-9-will-show-if-google-worries-were-overdone?ref=yahoofinance&tlnk=yf-261203-jxw34v8r&.tsrc=rss",
+   "time_utc": "2026-12-03T16:20:37Z",
+   "tone": 0,
+   "tags": [
+    "résultats"
+   ],
+   "id": "71a60075204f"
+  },
+  {
+   "ticker": "MRK",
+   "title": "Assisted Reproductive Technology (ART) Market Assessment and Strategy Analysis 2026-2031 Featuring CooperSurgical, Vitrolife AB, FUJIFILM Irvine Scientific, Ferring, and Merck (EMD Serono) Among Others",
+   "link": "https://finance.yahoo.com/healthcare/articles/assisted-reproductive-technology-art-market-162000650.html?.tsrc=rss",
+   "time_utc": "2026-12-03T16:20:00Z",
+   "tone": 1,
+   "tags": [
+    "prévisions"
+   ],
+   "id": "7fe8f68012a2"
+  },
+  {
+   "ticker": "ABBV",
+   "title": "FDA Accepts Pfizer's Filing for Expanded Use of Litfulo in Vitiligo",
+   "link": "https://finance.yahoo.com/healthcare/articles/fda-accepts-pfizers-filing-expanded-161700162.html?.tsrc=rss",
+   "time_utc": "2026-12-03T16:17:00Z",
+   "tone": 1,
+   "tags": [],
+   "id": "313e377da457"
+  },
+  {
+   "ticker": "MRK",
+   "title": "Moderna Prepares Cancer Therapy Filing With Merck as Vaccine Growth Outlook Rises",
+   "link": "https://www.marketbeat.com/instant-alerts/event-moderna-prepares-cancer-therapy-filing-with-merck-as-vaccine-growth-outlook-rises-2026-12-03/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+   "time_utc": "2026-12-03T16:16:42Z",
+   "tone": 1,
+   "tags": [
+    "analyste",
+    "prévisions"
+   ],
+   "id": "660a945e4068"
+  },
+  {
+   "ticker": "ABBV",
+   "title": "Can Qulipta and Ubrelvy Expand AbbVie's Reach in the Migraine Market?",
+   "link": "https://finance.yahoo.com/healthcare/articles/qulipta-ubrelvy-expand-abbvies-reach-161600031.html?.tsrc=rss",
+   "time_utc": "2026-12-03T16:16:00Z",
+   "tone": 0,
+   "tags": [
+    "résultats"
+   ],
+   "id": "215576bbcad1"
+  },
+  {
+   "ticker": "LLY",
+   "title": "Arrowhead details updated data for RNAi obesity drug",
+   "link": "https://www.biopharmadive.com/news/arrowhead-rnai-obesity-alk7-study-results/876257/?.tsrc=rss",
+   "time_utc": "2026-12-03T16:16:00Z",
+   "tone": 0,
+   "tags": [],
+   "id": "5a2c3d3d3614"
+  },
+  {
+   "ticker": "AAPL",
+   "title": "Apple Is Facing Another ‘Crackgate.’ Is Its $5 Trillion Valuation Beginning to Crack, Too?",
+   "link": "https://247wallst.com/investing/2026/12/03/apple-is-facing-another-crackgate-is-its-5-trillion-valuation-beginning-to-crack-too/?.tsrc=rss",
+   "time_utc": "2026-12-03T16:15:23Z",
+   "tone": 0,
+   "tags": [
+    "résultats"
+   ],
+   "id": "047fd5a8763b"
+  },
+  {
+   "ticker": "AAPL",
+   "title": "Meta considers smartphone-like device as Muse AI reshapes hardware strategy",
+   "link": "https://finance.yahoo.com/technology/ai/articles/meta-considers-smartphone-device-muse-161511167.html?.tsrc=rss",
+   "time_utc": "2026-12-03T16:15:11Z",
+   "tone": 0,
+   "tags": [],
+   "id": "c59fb3af8a1d"
+  },
+  {
+   "ticker": "AMZN",
+   "title": "Macron: Data Center Dependency on Nvidia Is “Very, Very High.” That’s Good News for Nvidia, for Now",
+   "link": "https://www.tikr.com/blog/macron-data-center-dependency-on-nvidia-is-very-very-high-thats-good-news-for-nvidia-for-now?ref=yahoofinance&tlnk=yf-261203-53jc8qxg&.tsrc=rss",
+   "time_utc": "2026-12-03T16:13:40Z",
+   "tone": 0,
+   "tags": [
+    "résultats",
+    "prévisions"
+   ],
+   "id": "76fbd066c027"
+  },
+  {
+   "ticker": "AAPL",
+   "title": "Bitcoin Nears ‘Death Cross.’ Crypto’s Existential Threat Could Come Faster Than Anyone Imagined.",
+   "link": "https://finance.yahoo.com/m/5a4e1c6f-b3c6-3b29-8cb5-5d65b9150956/bitcoin-nears-%E2%80%98death-cross.%E2%80%99.html?.tsrc=rss",
+   "time_utc": "2026-12-03T16:13:00Z",
+   "tone": -1,
+   "tags": [],
+   "id": "b7e21205bf67"
+  },
+  {
+   "ticker": "CRM",
+   "title": "New Report: 78% of Global Brands Now Use AI-Generated Content, but the Edge Belongs to Teams That Protect Human Talent",
+   "link": "https://finance.yahoo.com/technology/ai/articles/report-78-global-brands-now-161100259.html?.tsrc=rss",
+   "time_utc": "2026-12-03T16:11:00Z",
+   "tone": 0,
+   "tags": [],
+   "id": "cdac5d54a183"
+  },
+  {
+   "ticker": "AAPL",
+   "title": "Jim Cramer Just Weighed In on Warren Buffett’s 5 Biggest Stock Bets. He Likes This One Better Than All of Them.",
+   "link": "https://247wallst.com/investing/2026/12/03/jim-cramer-just-weighed-in-on-warren-buffetts-5-biggest-stock-bets-he-likes-this-one-better-than-all-of-them/?.tsrc=rss",
+   "time_utc": "2026-12-03T16:09:20Z",
+   "tone": 0,
+   "tags": [],
+   "id": "f09403ca102b"
+  },
+  {
+   "ticker": "AMZN",
+   "title": "UPS Stock Rises as Its CEO Sounds Upbeat on Holiday Shipping",
+   "link": "https://247wallst.com/investing/2026/12/03/ups-stock-rises-as-its-ceo-sounds-upbeat-on-holiday-shipping/?.tsrc=rss",
+   "time_utc": "2026-12-03T16:07:30Z",
+   "tone": 1,
+   "tags": [
+    "résultats"
+   ],
+   "id": "a43231427468"
+  },
+  {
+   "ticker": "AVGO",
+   "title": "AMD Rises 6%, Intel Advances 4% as Chip Traders Pick Winners; NVIDIA Dips as Jensen Huang Faces Senate Hearing",
+   "link": "https://247wallst.com/investing/2026/12/03/amd-rises-6-intel-advances-4-as-chip-traders-pick-winners-nvidia-dips-as-jensen-huang-faces-senate-hearing/?.tsrc=rss",
+   "time_utc": "2026-12-03T16:05:59Z",
+   "tone": 1,
+   "tags": [
+    "macro"
+   ],
+   "id": "84d251593323"
+  },
+  {
+   "ticker": "COST",
+   "title": "Costco Wholesale's Strong Sales to Support Share Gains, BofA Says",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/costco-wholesale-apos-strong-sales-160546959.html?.tsrc=rss",
+   "time_utc": "2026-12-03T16:05:46Z",
+   "tone": 1,
+   "tags": [],
+   "id": "3f614158cf95"
+  },
+  {
+   "ticker": "META",
+   "title": "1 Stat That Makes Meta Platforms Hard to Ignore This December",
+   "link": "https://www.fool.com/investing/2026/12/03/1-stat-that-makes-meta-platforms-hard-to-ignore-this-december/?.tsrc=rss",
+   "time_utc": "2026-12-03T16:05:01Z",
+   "tone": 0,
+   "tags": [],
+   "id": "a3d711a8ea05"
+  },
+  {
+   "ticker": "AAPL",
+   "title": "Prediction: Alphabet Stock Could Deliver 30% Gains Over the Next 12 Months",
+   "link": "https://247wallst.com/investing/2026/12/03/prediction-alphabet-stock-could-deliver-30-gains-over-the-next-12-months/?.tsrc=rss",
+   "time_utc": "2026-12-03T16:03:30Z",
+   "tone": 0,
+   "tags": [
+    "résultats"
+   ],
+   "id": "dbc23140c97c"
+  },
+  {
+   "ticker": "MSFT",
+   "title": "Desktop Virtualization in Manufacturing Market Forecast to Grow from $1.55 Billion (2025) to $5.26 Billion by 2035, Profiling Microsoft, AWS, Citrix, VMware, Nutanix, Dell & Other Key Players",
+   "link": "https://finance.yahoo.com/technology/articles/desktop-virtualization-manufacturing-market-forecast-160200051.html?.tsrc=rss",
+   "time_utc": "2026-12-03T16:02:00Z",
+   "tone": 1,
+   "tags": [
+    "prévisions"
+   ],
+   "id": "af547dc20873"
+  },
+  {
+   "ticker": "MSFT",
+   "title": "Brazil Digital Transformation Market Forecast to Grow from $14.50 Billion (2025) to $51.44 Billion by 2035, Profiling TOTVS, Microsoft, Vivo, Itau Unibanco, Stefanini, Nubank & Other Key Players",
+   "link": "https://finance.yahoo.com/technology/articles/brazil-digital-transformation-market-forecast-160100505.html?.tsrc=rss",
+   "time_utc": "2026-12-03T16:01:00Z",
+   "tone": 1,
+   "tags": [
+    "prévisions"
+   ],
+   "id": "12c6f91a10a9"
+  },
+  {
+   "ticker": "GOOGL",
+   "title": "Is IonQ Stock Worth More Than Its Rivals?",
+   "link": "https://www.trefis.com/stock/ionq/articles/630892/is-ionq-stock-worth-more-than-its-rivals/2026-12-03?.tsrc=rss",
+   "time_utc": "2026-12-03T16:00:18Z",
+   "tone": 1,
+   "tags": [],
+   "id": "d7fc77fecb1e"
+  },
+  {
+   "ticker": "MC.PA",
+   "title": "LVMH : INFORMATION MENSUELLE RELATIVE AU NOMBRE TOTAL DE DROITS DE VOTE ET D’ACTIONS COMPOSANT LE CAPITAL SOCIAL",
+   "link": "https://fr.finance.yahoo.com/actualites/lvmh-information-mensuelle-relative-au-160000125.html?.tsrc=rss",
+   "time_utc": "2026-12-03T16:00:00Z",
+   "tone": 0,
+   "tags": [
+    "juridique"
+   ],
+   "id": "02ba5ffe2f2a"
+  },
+  {
+   "ticker": "AAPL",
+   "title": "Quantum Concerns Rattle Crypto, Prompt Call to Overhaul Encryption",
+   "link": "https://finance.yahoo.com/video/quantum-concerns-rattle-crypto-prompt-155848249.html?.tsrc=rss",
+   "time_utc": "2026-12-03T15:58:48Z",
+   "tone": -1,
+   "tags": [],
+   "id": "11e355595e3c"
+  },
+  {
+   "ticker": "MSFT",
+   "title": "Nebius Soars 10% on Snowflake Expansion: Enterprise Pipeline Is “Turning Into Live Customers”",
+   "link": "https://www.tikr.com/blog/nebius-soars-10-on-snowflake-expansion-enterprise-pipeline-is-turning-into-live-customers?ref=yahoofinance&tlnk=yf-261203-mq53xv6c&.tsrc=rss",
+   "time_utc": "2026-12-03T15:58:24Z",
+   "tone": 1,
+   "tags": [],
+   "id": "a29e53f43ce5"
+  },
+  {
+   "ticker": "META",
+   "title": "CoreWeave's Latest Loan Raises Bigger Question for AI Stocks",
+   "link": "https://finance.yahoo.com/technology/ai/articles/coreweaves-latest-loan-raises-bigger-155810883.html?.tsrc=rss",
+   "time_utc": "2026-12-03T15:58:10Z",
+   "tone": 1,
+   "tags": [],
+   "id": "69723082aff3"
+  },
+  {
+   "ticker": "AMZN",
+   "title": "Why AWS, not Prime packages, could power Amazon stock in 2027",
+   "link": "https://finance.yahoo.com/technology/article/why-aws-not-prime-packages-could-power-amazon-stock-in-2027-155804357.html?.tsrc=rss",
+   "time_utc": "2026-12-03T15:58:04Z",
+   "tone": 1,
+   "tags": [],
+   "id": "e9ad2f2ddeaf"
+  },
+  {
+   "ticker": "MSFT",
+   "title": "Amazon's Latest Chip Breakthrough Raises Stakes for Nvidia",
+   "link": "https://finance.yahoo.com/technology/articles/amazons-latest-chip-breakthrough-raises-155759671.html?.tsrc=rss",
+   "time_utc": "2026-12-03T15:57:59Z",
+   "tone": 1,
+   "tags": [],
+   "id": "e190bc27df20"
+  },
+  {
+   "ticker": "GOOGL",
+   "title": "Google's Biggest Growth Opportunity May Surprise Investors",
+   "link": "https://finance.yahoo.com/technology/articles/googles-biggest-growth-opportunity-may-155735373.html?.tsrc=rss",
+   "time_utc": "2026-12-03T15:57:35Z",
+   "tone": 1,
+   "tags": [],
+   "id": "7ab13077a0b3"
+  },
+  {
+   "ticker": "META",
+   "title": "Meta's Multibillion-Dollar Chip Bet Raises Stakes for Nvidia",
+   "link": "https://finance.yahoo.com/technology/articles/metas-multibillion-dollar-chip-bet-155731008.html?.tsrc=rss",
+   "time_utc": "2026-12-03T15:57:31Z",
+   "tone": 1,
+   "tags": [],
+   "id": "a8212efeaef0"
+  },
+  {
+   "ticker": "AAPL",
+   "title": "Apple Faces Costly Problem With Its Most Expensive iPhone",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/apple-faces-costly-problem-most-155230079.html?.tsrc=rss",
+   "time_utc": "2026-12-03T15:52:30Z",
+   "tone": 0,
+   "tags": [],
+   "id": "cd948acb36e4"
   }
  ],
  "tickers": [
   {
    "ticker": "AC.PA",
    "name": "Accor",
-   "headlines": 0,
-   "tone_avg": null,
-   "positive": 0,
+   "headlines": 1,
+   "tone_avg": 1.0,
+   "positive": 1,
    "negative": 0,
-   "move_1d_pct": -0.4,
-   "move_5d_pct": 1.9,
+   "move_1d_pct": 0.94,
+   "move_5d_pct": 0.86,
    "trend_up": true,
-   "volume_ratio": 0.19,
+   "volume_ratio": 0.66,
    "lab_strategies": [],
    "flag": null,
-   "top_headline": null
+   "top_headline": "Eleven signe un accord quinquennal en tant que partenaire mondial d'Accor pour le produit de portail Wi-Fi « Wi-Fi for ALL »"
   },
   {
    "ticker": "AI.PA",
@@ -1163,28 +1204,30 @@
    "tone_avg": null,
    "positive": 0,
    "negative": 0,
-   "move_1d_pct": 0.53,
-   "move_5d_pct": 2.44,
+   "move_1d_pct": 0.69,
+   "move_5d_pct": 2.28,
    "trend_up": true,
-   "volume_ratio": 0.25,
-   "lab_strategies": [],
+   "volume_ratio": 0.85,
+   "lab_strategies": [
+    "Plus haut annuel, CAC 40"
+   ],
    "flag": null,
    "top_headline": null
   },
   {
    "ticker": "AIR.PA",
    "name": "Airbus",
-   "headlines": 0,
-   "tone_avg": null,
+   "headlines": 2,
+   "tone_avg": 0.0,
    "positive": 0,
    "negative": 0,
-   "move_1d_pct": 4.96,
-   "move_5d_pct": 5.19,
+   "move_1d_pct": 0.12,
+   "move_5d_pct": 4.65,
    "trend_up": true,
    "volume_ratio": 0.74,
    "lab_strategies": [],
    "flag": null,
-   "top_headline": null
+   "top_headline": "Huit géants industriels européens s'engagent sur des projets \"pour gagner la course à l'IA\""
   },
   {
    "ticker": "MT.AS",
@@ -1193,10 +1236,10 @@
    "tone_avg": null,
    "positive": 0,
    "negative": 0,
-   "move_1d_pct": 0.14,
-   "move_5d_pct": 11.56,
+   "move_1d_pct": 1.83,
+   "move_5d_pct": 9.35,
    "trend_up": true,
-   "volume_ratio": 0.13,
+   "volume_ratio": 0.72,
    "lab_strategies": [],
    "flag": null,
    "top_headline": null
@@ -1208,10 +1251,10 @@
    "tone_avg": null,
    "positive": 0,
    "negative": 0,
-   "move_1d_pct": 1.61,
-   "move_5d_pct": 4.28,
+   "move_1d_pct": -2.04,
+   "move_5d_pct": 0.7,
    "trend_up": true,
-   "volume_ratio": 0.22,
+   "volume_ratio": 1.05,
    "lab_strategies": [],
    "flag": null,
    "top_headline": null
@@ -1223,10 +1266,10 @@
    "tone_avg": null,
    "positive": 0,
    "negative": 0,
-   "move_1d_pct": 2.64,
-   "move_5d_pct": 7.92,
+   "move_1d_pct": -0.96,
+   "move_5d_pct": 3.16,
    "trend_up": true,
-   "volume_ratio": 0.36,
+   "volume_ratio": 0.87,
    "lab_strategies": [],
    "flag": null,
    "top_headline": null
@@ -1234,17 +1277,17 @@
   {
    "ticker": "EN.PA",
    "name": "Bouygues",
-   "headlines": 1,
-   "tone_avg": 0.0,
+   "headlines": 0,
+   "tone_avg": null,
    "positive": 0,
    "negative": 0,
-   "move_1d_pct": 2.85,
-   "move_5d_pct": 7.27,
+   "move_1d_pct": -0.75,
+   "move_5d_pct": 5.2,
    "trend_up": true,
-   "volume_ratio": 0.19,
+   "volume_ratio": 0.81,
    "lab_strategies": [],
    "flag": null,
-   "top_headline": "Bouygues : Publication mensuelle du nombre d’actions composant le capital et du nombre de droits de vote"
+   "top_headline": null
   },
   {
    "ticker": "BVI.PA",
@@ -1253,10 +1296,10 @@
    "tone_avg": null,
    "positive": 0,
    "negative": 0,
-   "move_1d_pct": 0.49,
-   "move_5d_pct": 2.67,
+   "move_1d_pct": 0.34,
+   "move_5d_pct": 1.43,
    "trend_up": true,
-   "volume_ratio": 0.19,
+   "volume_ratio": 0.73,
    "lab_strategies": [
     "Plus haut annuel, CAC 40"
    ],
@@ -1266,47 +1309,47 @@
   {
    "ticker": "CAP.PA",
    "name": "Capgemini",
-   "headlines": 4,
-   "tone_avg": 0.25,
+   "headlines": 2,
+   "tone_avg": 0.5,
    "positive": 1,
    "negative": 0,
-   "move_1d_pct": 0.79,
-   "move_5d_pct": 0.46,
+   "move_1d_pct": 0.99,
+   "move_5d_pct": 1.32,
    "trend_up": true,
-   "volume_ratio": 0.12,
+   "volume_ratio": 0.6,
    "lab_strategies": [],
    "flag": null,
-   "top_headline": "Allemagne : TotalEnergies renforce son business Électricité avec l’acquisition des actifs solaires d’Enerparc"
+   "top_headline": "Malaisie : TotalEnergies approuve le développement gazier de Teja et Pepulut pour alimenter Malaysia LNG"
   },
   {
    "ticker": "CA.PA",
    "name": "Carrefour",
-   "headlines": 0,
-   "tone_avg": null,
+   "headlines": 1,
+   "tone_avg": 0.0,
    "positive": 0,
    "negative": 0,
-   "move_1d_pct": 0.94,
-   "move_5d_pct": 1.09,
+   "move_1d_pct": -1.04,
+   "move_5d_pct": -0.43,
    "trend_up": false,
-   "volume_ratio": 0.17,
+   "volume_ratio": 1.18,
    "lab_strategies": [],
    "flag": null,
-   "top_headline": null
+   "top_headline": "Lidl condamné à payer plus de 23 millions d'euros à Carrefour pour des publicités trompeuses"
   },
   {
    "ticker": "ACA.PA",
    "name": "Credit Agricole",
-   "headlines": 0,
-   "tone_avg": null,
+   "headlines": 1,
+   "tone_avg": 0.0,
    "positive": 0,
    "negative": 0,
-   "move_1d_pct": 2.46,
-   "move_5d_pct": 5.43,
-   "trend_up": true,
-   "volume_ratio": 0.37,
+   "move_1d_pct": -0.97,
+   "move_5d_pct": 2.4,
+   "trend_up": false,
+   "volume_ratio": 1.18,
    "lab_strategies": [],
    "flag": null,
-   "top_headline": null
+   "top_headline": "CREDIT AGRICOLE SA : DECLARATION DES DROITS DE VOTE NOVEMBRE 2026"
   },
   {
    "ticker": "BN.PA",
@@ -1315,10 +1358,10 @@
    "tone_avg": null,
    "positive": 0,
    "negative": 0,
-   "move_1d_pct": 1.06,
-   "move_5d_pct": -0.9,
+   "move_1d_pct": -0.73,
+   "move_5d_pct": -1.36,
    "trend_up": true,
-   "volume_ratio": 0.16,
+   "volume_ratio": 0.69,
    "lab_strategies": [],
    "flag": null,
    "top_headline": null
@@ -1330,10 +1373,10 @@
    "tone_avg": null,
    "positive": 0,
    "negative": 0,
-   "move_1d_pct": 1.24,
-   "move_5d_pct": 3.25,
+   "move_1d_pct": -0.69,
+   "move_5d_pct": 3.77,
    "trend_up": false,
-   "volume_ratio": 0.11,
+   "volume_ratio": 0.45,
    "lab_strategies": [],
    "flag": null,
    "top_headline": null
@@ -1345,10 +1388,10 @@
    "tone_avg": 1.0,
    "positive": 1,
    "negative": 0,
-   "move_1d_pct": 2.32,
-   "move_5d_pct": 5.59,
+   "move_1d_pct": -1.97,
+   "move_5d_pct": 3.47,
    "trend_up": true,
-   "volume_ratio": 0.26,
+   "volume_ratio": 0.93,
    "lab_strategies": [],
    "flag": null,
    "top_headline": "Des usagers dénoncent le tarif des péages autoroutiers devant le Conseil d'État"
@@ -1360,10 +1403,10 @@
    "tone_avg": null,
    "positive": 0,
    "negative": 0,
-   "move_1d_pct": 2.31,
-   "move_5d_pct": 6.88,
+   "move_1d_pct": -0.3,
+   "move_5d_pct": 5.64,
    "trend_up": true,
-   "volume_ratio": 0.31,
+   "volume_ratio": 0.71,
    "lab_strategies": [],
    "flag": null,
    "top_headline": null
@@ -1371,17 +1414,17 @@
   {
    "ticker": "EL.PA",
    "name": "EssilorLuxottica",
-   "headlines": 1,
-   "tone_avg": 1.0,
-   "positive": 1,
+   "headlines": 0,
+   "tone_avg": null,
+   "positive": 0,
    "negative": 0,
-   "move_1d_pct": 1.11,
-   "move_5d_pct": -2.34,
+   "move_1d_pct": -0.91,
+   "move_5d_pct": -2.09,
    "trend_up": true,
-   "volume_ratio": 0.14,
+   "volume_ratio": 0.69,
    "lab_strategies": [],
    "flag": null,
-   "top_headline": "EssilorLuxottica finalise l'acquisition de Mazzucchelli,  un investissement clé dans les matériaux d’avenir pour la lunetterie"
+   "top_headline": null
   },
   {
    "ticker": "ERF.PA",
@@ -1390,10 +1433,10 @@
    "tone_avg": null,
    "positive": 0,
    "negative": 0,
-   "move_1d_pct": 0.0,
-   "move_5d_pct": 5.14,
+   "move_1d_pct": -0.04,
+   "move_5d_pct": 4.07,
    "trend_up": true,
-   "volume_ratio": 0.13,
+   "volume_ratio": 0.92,
    "lab_strategies": [
     "Momentum actions CAC 40"
    ],
@@ -1407,10 +1450,10 @@
    "tone_avg": null,
    "positive": 0,
    "negative": 0,
-   "move_1d_pct": 0.51,
-   "move_5d_pct": 5.49,
+   "move_1d_pct": -2.65,
+   "move_5d_pct": 0.82,
    "trend_up": true,
-   "volume_ratio": 0.11,
+   "volume_ratio": 0.73,
    "lab_strategies": [],
    "flag": null,
    "top_headline": null
@@ -1422,10 +1465,10 @@
    "tone_avg": null,
    "positive": 0,
    "negative": 0,
-   "move_1d_pct": 0.55,
-   "move_5d_pct": 2.76,
+   "move_1d_pct": 0.08,
+   "move_5d_pct": 1.89,
    "trend_up": false,
-   "volume_ratio": 0.15,
+   "volume_ratio": 0.85,
    "lab_strategies": [],
    "flag": null,
    "top_headline": null
@@ -1433,32 +1476,32 @@
   {
    "ticker": "KER.PA",
    "name": "Kering",
-   "headlines": 2,
-   "tone_avg": 0.0,
+   "headlines": 0,
+   "tone_avg": null,
    "positive": 0,
    "negative": 0,
-   "move_1d_pct": 0.31,
-   "move_5d_pct": -1.78,
+   "move_1d_pct": 0.03,
+   "move_5d_pct": -1.6,
    "trend_up": false,
-   "volume_ratio": 0.38,
+   "volume_ratio": 1.02,
    "lab_strategies": [],
    "flag": null,
-   "top_headline": "Kering Jewelry Day : Accélérer la joaillerie"
+   "top_headline": null
   },
   {
    "ticker": "OR.PA",
    "name": "L'Oreal",
-   "headlines": 1,
-   "tone_avg": 0.0,
+   "headlines": 0,
+   "tone_avg": null,
    "positive": 0,
    "negative": 0,
-   "move_1d_pct": 0.57,
-   "move_5d_pct": 2.31,
+   "move_1d_pct": 0.18,
+   "move_5d_pct": 2.71,
    "trend_up": true,
-   "volume_ratio": 0.13,
+   "volume_ratio": 1.01,
    "lab_strategies": [],
    "flag": null,
-   "top_headline": "Radancy réinvente l'expérience carrières globale à l'ère de l'IA"
+   "top_headline": null
   },
   {
    "ticker": "LR.PA",
@@ -1467,10 +1510,10 @@
    "tone_avg": null,
    "positive": 0,
    "negative": 0,
-   "move_1d_pct": 2.02,
-   "move_5d_pct": 8.21,
-   "trend_up": false,
-   "volume_ratio": 0.16,
+   "move_1d_pct": 3.53,
+   "move_5d_pct": 9.8,
+   "trend_up": true,
+   "volume_ratio": 0.84,
    "lab_strategies": [],
    "flag": null,
    "top_headline": null
@@ -1478,17 +1521,17 @@
   {
    "ticker": "MC.PA",
    "name": "LVMH",
-   "headlines": 2,
-   "tone_avg": -0.5,
+   "headlines": 1,
+   "tone_avg": 0.0,
    "positive": 0,
-   "negative": 1,
-   "move_1d_pct": -0.01,
-   "move_5d_pct": 1.78,
+   "negative": 0,
+   "move_1d_pct": 0.85,
+   "move_5d_pct": -0.56,
    "trend_up": true,
-   "volume_ratio": 0.22,
+   "volume_ratio": 0.68,
    "lab_strategies": [],
    "flag": null,
-   "top_headline": "LVMH : Déclaration des transactions sur actions propres"
+   "top_headline": "LVMH : INFORMATION MENSUELLE RELATIVE AU NOMBRE TOTAL DE DROITS DE VOTE ET D’ACTIONS COMPOSANT LE CAPITAL SOCIAL"
   },
   {
    "ticker": "ML.PA",
@@ -1497,10 +1540,10 @@
    "tone_avg": null,
    "positive": 0,
    "negative": 0,
-   "move_1d_pct": 0.58,
-   "move_5d_pct": 1.16,
+   "move_1d_pct": 2.16,
+   "move_5d_pct": 1.93,
    "trend_up": false,
-   "volume_ratio": 0.12,
+   "volume_ratio": 0.91,
    "lab_strategies": [],
    "flag": null,
    "top_headline": null
@@ -1508,17 +1551,17 @@
   {
    "ticker": "ORA.PA",
    "name": "Orange",
-   "headlines": 0,
-   "tone_avg": null,
+   "headlines": 1,
+   "tone_avg": 0.0,
    "positive": 0,
    "negative": 0,
-   "move_1d_pct": 1.73,
-   "move_5d_pct": 0.43,
+   "move_1d_pct": -1.74,
+   "move_5d_pct": -3.01,
    "trend_up": true,
-   "volume_ratio": 0.22,
+   "volume_ratio": 1.42,
    "lab_strategies": [],
    "flag": null,
-   "top_headline": null
+   "top_headline": "Nombre d'actions et de droits de vote au 30 novembre 2026"
   },
   {
    "ticker": "RI.PA",
@@ -1527,10 +1570,10 @@
    "tone_avg": null,
    "positive": 0,
    "negative": 0,
-   "move_1d_pct": 1.6,
-   "move_5d_pct": -0.14,
+   "move_1d_pct": -1.08,
+   "move_5d_pct": -1.47,
    "trend_up": true,
-   "volume_ratio": 0.13,
+   "volume_ratio": 1.48,
    "lab_strategies": [],
    "flag": null,
    "top_headline": null
@@ -1542,10 +1585,10 @@
    "tone_avg": null,
    "positive": 0,
    "negative": 0,
-   "move_1d_pct": 1.57,
-   "move_5d_pct": 1.87,
+   "move_1d_pct": -0.72,
+   "move_5d_pct": 1.22,
    "trend_up": true,
-   "volume_ratio": 0.21,
+   "volume_ratio": 0.9,
    "lab_strategies": [],
    "flag": null,
    "top_headline": null
@@ -1557,10 +1600,10 @@
    "tone_avg": null,
    "positive": 0,
    "negative": 0,
-   "move_1d_pct": -1.34,
-   "move_5d_pct": 2.34,
-   "trend_up": true,
-   "volume_ratio": 0.26,
+   "move_1d_pct": -2.01,
+   "move_5d_pct": -5.84,
+   "trend_up": false,
+   "volume_ratio": 0.83,
    "lab_strategies": [],
    "flag": null,
    "top_headline": null
@@ -1568,17 +1611,17 @@
   {
    "ticker": "SAF.PA",
    "name": "Safran",
-   "headlines": 0,
-   "tone_avg": null,
-   "positive": 0,
+   "headlines": 2,
+   "tone_avg": 0.5,
+   "positive": 1,
    "negative": 0,
-   "move_1d_pct": 0.03,
-   "move_5d_pct": 4.54,
-   "trend_up": false,
-   "volume_ratio": 0.33,
+   "move_1d_pct": 1.95,
+   "move_5d_pct": 5.01,
+   "trend_up": true,
+   "volume_ratio": 0.96,
    "lab_strategies": [],
    "flag": null,
-   "top_headline": null
+   "top_headline": "Défense: Safran signe un protocole d'accord pour acquérir 70,1 % du grec Theon"
   },
   {
    "ticker": "SGO.PA",
@@ -1587,10 +1630,10 @@
    "tone_avg": null,
    "positive": 0,
    "negative": 0,
-   "move_1d_pct": 1.74,
-   "move_5d_pct": 3.37,
+   "move_1d_pct": 0.62,
+   "move_5d_pct": 1.16,
    "trend_up": true,
-   "volume_ratio": 0.15,
+   "volume_ratio": 0.56,
    "lab_strategies": [],
    "flag": null,
    "top_headline": null
@@ -1598,32 +1641,32 @@
   {
    "ticker": "SAN.PA",
    "name": "Sanofi",
-   "headlines": 1,
-   "tone_avg": 1.0,
-   "positive": 1,
+   "headlines": 0,
+   "tone_avg": null,
+   "positive": 0,
    "negative": 0,
-   "move_1d_pct": -0.26,
-   "move_5d_pct": 2.06,
+   "move_1d_pct": -0.36,
+   "move_5d_pct": 1.63,
    "trend_up": true,
-   "volume_ratio": 0.21,
+   "volume_ratio": 0.6,
    "lab_strategies": [],
    "flag": null,
-   "top_headline": "Communiqué de presse : Sanofi nomme Khadija Ben Hammada au poste de Chief People Officer"
+   "top_headline": null
   },
   {
    "ticker": "SU.PA",
    "name": "Schneider Electric",
-   "headlines": 1,
-   "tone_avg": 0.0,
+   "headlines": 0,
+   "tone_avg": null,
    "positive": 0,
    "negative": 0,
-   "move_1d_pct": 1.48,
-   "move_5d_pct": 7.82,
+   "move_1d_pct": 2.12,
+   "move_5d_pct": 8.61,
    "trend_up": false,
-   "volume_ratio": 0.19,
+   "volume_ratio": 0.81,
    "lab_strategies": [],
    "flag": null,
-   "top_headline": "Schneider Electric et Veolia annoncent un partenariat pour des solutions de refroidissement liquide pour centres de données"
+   "top_headline": null
   },
   {
    "ticker": "GLE.PA",
@@ -1632,10 +1675,10 @@
    "tone_avg": null,
    "positive": 0,
    "negative": 0,
-   "move_1d_pct": 3.86,
-   "move_5d_pct": 11.53,
+   "move_1d_pct": 0.56,
+   "move_5d_pct": 8.55,
    "trend_up": true,
-   "volume_ratio": 0.42,
+   "volume_ratio": 1.51,
    "lab_strategies": [],
    "flag": null,
    "top_headline": null
@@ -1647,10 +1690,10 @@
    "tone_avg": null,
    "positive": 0,
    "negative": 0,
-   "move_1d_pct": -2.02,
-   "move_5d_pct": 4.0,
+   "move_1d_pct": -6.03,
+   "move_5d_pct": -9.22,
    "trend_up": false,
-   "volume_ratio": 0.39,
+   "volume_ratio": 1.61,
    "lab_strategies": [],
    "flag": null,
    "top_headline": null
@@ -1662,10 +1705,10 @@
    "tone_avg": null,
    "positive": 0,
    "negative": 0,
-   "move_1d_pct": -1.0,
-   "move_5d_pct": 14.66,
+   "move_1d_pct": 5.5,
+   "move_5d_pct": 15.26,
    "trend_up": false,
-   "volume_ratio": 0.18,
+   "volume_ratio": 1.01,
    "lab_strategies": [],
    "flag": null,
    "top_headline": null
@@ -1677,10 +1720,10 @@
    "tone_avg": null,
    "positive": 0,
    "negative": 0,
-   "move_1d_pct": 1.5,
-   "move_5d_pct": 6.9,
+   "move_1d_pct": 4.91,
+   "move_5d_pct": 10.65,
    "trend_up": true,
-   "volume_ratio": 0.22,
+   "volume_ratio": 2.06,
    "lab_strategies": [],
    "flag": null,
    "top_headline": null
@@ -1692,10 +1735,10 @@
    "tone_avg": null,
    "positive": 0,
    "negative": 0,
-   "move_1d_pct": 2.03,
-   "move_5d_pct": 6.24,
+   "move_1d_pct": -1.62,
+   "move_5d_pct": 3.27,
    "trend_up": true,
-   "volume_ratio": 0.22,
+   "volume_ratio": 0.81,
    "lab_strategies": [],
    "flag": null,
    "top_headline": null
@@ -1703,32 +1746,32 @@
   {
    "ticker": "URW.PA",
    "name": "Unibail-Rodamco-Westfield",
-   "headlines": 0,
-   "tone_avg": null,
+   "headlines": 1,
+   "tone_avg": 0.0,
    "positive": 0,
    "negative": 0,
-   "move_1d_pct": 1.38,
-   "move_5d_pct": 2.04,
+   "move_1d_pct": 0.96,
+   "move_5d_pct": 1.7,
    "trend_up": true,
-   "volume_ratio": 0.24,
+   "volume_ratio": 0.91,
    "lab_strategies": [],
    "flag": null,
-   "top_headline": null
+   "top_headline": "URW SE - Informations relatives au nombre total de droits de vote et d'actions composant le capital social au 30 novembre 2026"
   },
   {
    "ticker": "VIE.PA",
    "name": "Veolia",
    "headlines": 2,
-   "tone_avg": 0.5,
-   "positive": 1,
+   "tone_avg": 0.0,
+   "positive": 0,
    "negative": 0,
-   "move_1d_pct": 1.38,
-   "move_5d_pct": 4.32,
+   "move_1d_pct": -1.6,
+   "move_5d_pct": 2.36,
    "trend_up": true,
-   "volume_ratio": 0.26,
+   "volume_ratio": 1.22,
    "lab_strategies": [],
    "flag": null,
-   "top_headline": "Veolia accélère vers son ambition de 1Md€ de CA en 2030 dans les industries de l’IA, en soutenant leur croissance durable en Asie-Pacifique et dans le monde"
+   "top_headline": "Veolia Environnement : Information relative au nombre total de droits de vote et d’actions composant le capital social"
   },
   {
    "ticker": "DG.PA",
@@ -1737,472 +1780,474 @@
    "tone_avg": 0.0,
    "positive": 0,
    "negative": 0,
-   "move_1d_pct": 1.62,
-   "move_5d_pct": 5.83,
+   "move_1d_pct": -2.2,
+   "move_5d_pct": 3.1,
    "trend_up": true,
-   "volume_ratio": 0.29,
+   "volume_ratio": 1.31,
    "lab_strategies": [],
    "flag": null,
-   "top_headline": "VINCI : Déclaration des transactions sur actions propres du 23 novembre au 27 novembre 2026"
+   "top_headline": "VINCI : DECLARATION DU NOMBRE D’ACTIONS COMPOSANT LE CAPITAL ET DU NOMBRE TOTAL DE DROITS DE VOTE AU 30 NOVEMBRE 2026"
   },
   {
    "ticker": "AAPL",
    "name": "AAPL",
-   "headlines": 19,
-   "tone_avg": 0.21,
-   "positive": 6,
-   "negative": 2,
-   "move_1d_pct": -0.79,
-   "move_5d_pct": 0.6,
+   "headlines": 20,
+   "tone_avg": 0.05,
+   "positive": 4,
+   "negative": 3,
+   "move_1d_pct": -1.44,
+   "move_5d_pct": -2.72,
    "trend_up": true,
-   "volume_ratio": 0.76,
+   "volume_ratio": 0.4,
    "lab_strategies": [],
    "flag": null,
-   "top_headline": "Apple Wins UK Supreme Court Appeal Over $502M Patent Fee, Fresh Royalty Review Ordered"
+   "top_headline": "Wall Street Adds Crypto Risks to Fed and Tech Angst. The December Rally Is at Risk."
   },
   {
    "ticker": "MSFT",
    "name": "MSFT",
    "headlines": 15,
-   "tone_avg": 0.4,
-   "positive": 7,
-   "negative": 1,
-   "move_1d_pct": -2.41,
-   "move_5d_pct": -3.46,
+   "tone_avg": 0.6,
+   "positive": 9,
+   "negative": 0,
+   "move_1d_pct": -1.84,
+   "move_5d_pct": -4.52,
    "trend_up": false,
-   "volume_ratio": 1.16,
+   "volume_ratio": 0.35,
    "lab_strategies": [
     "Retour à la moyenne (RSI 2), actions US"
    ],
-   "flag": "divergence : ton positif mais le cours baisse",
-   "top_headline": "AU10TIX Expands Microsoft Entra Integration to Workforce Onboarding and Step-Up Verification"
+   "flag": null,
+   "top_headline": "Microsoft faces a critical December 9 deadline"
   },
   {
    "ticker": "NVDA",
    "name": "NVDA",
-   "headlines": 17,
-   "tone_avg": 0.29,
-   "positive": 6,
-   "negative": 1,
-   "move_1d_pct": 2.7,
-   "move_5d_pct": -5.08,
+   "headlines": 16,
+   "tone_avg": 0.12,
+   "positive": 4,
+   "negative": 2,
+   "move_1d_pct": -1.31,
+   "move_5d_pct": 0.29,
    "trend_up": false,
-   "volume_ratio": 0.64,
+   "volume_ratio": 0.49,
    "lab_strategies": [],
    "flag": null,
-   "top_headline": "Wherobots Joins NVIDIA GeoNeMo as an Early Launch Partner to Bring Planetary-Scale Geospatial Intelligence to AI Agents"
+   "top_headline": "Nvidia CEO Jensen Huang on why the US must win the AI race"
   },
   {
    "ticker": "AMZN",
    "name": "AMZN",
    "headlines": 9,
-   "tone_avg": 0.56,
-   "positive": 5,
-   "negative": 0,
-   "move_1d_pct": 1.45,
-   "move_5d_pct": 2.78,
+   "tone_avg": 0.33,
+   "positive": 4,
+   "negative": 1,
+   "move_1d_pct": -1.17,
+   "move_5d_pct": 6.12,
    "trend_up": true,
-   "volume_ratio": 1.14,
+   "volume_ratio": 0.38,
    "lab_strategies": [],
    "flag": null,
-   "top_headline": "Potomac CEO Manish Khatta Shares Lessons on Business Ownership and Growth in New Book, \"Burn the Lifeboats\""
+   "top_headline": "Amazon.com (AMZN) Backs Faster US Adoption Of Post Quantum Cybersecurity"
   },
   {
    "ticker": "GOOGL",
    "name": "GOOGL",
-   "headlines": 9,
-   "tone_avg": 0.44,
-   "positive": 5,
+   "headlines": 7,
+   "tone_avg": 0.43,
+   "positive": 4,
    "negative": 1,
-   "move_1d_pct": 1.63,
-   "move_5d_pct": 6.34,
+   "move_1d_pct": -0.34,
+   "move_5d_pct": 6.42,
    "trend_up": false,
-   "volume_ratio": 1.05,
+   "volume_ratio": 0.29,
    "lab_strategies": [],
    "flag": null,
-   "top_headline": "Alphabet Stock Looks Cheap Until You Count The Cash"
+   "top_headline": "Waymo Opens Its Robotaxi App to More Teens as Tesla, Zoox Race to Scale"
   },
   {
    "ticker": "META",
    "name": "META",
-   "headlines": 15,
-   "tone_avg": 0.27,
+   "headlines": 12,
+   "tone_avg": 0.33,
    "positive": 5,
    "negative": 1,
-   "move_1d_pct": 2.29,
-   "move_5d_pct": 8.43,
+   "move_1d_pct": -2.63,
+   "move_5d_pct": 3.19,
    "trend_up": false,
-   "volume_ratio": 0.88,
+   "volume_ratio": 0.33,
    "lab_strategies": [],
-   "flag": null,
-   "top_headline": "If You Invest $1,000 in Meta Today, Here’s What It Could Be Worth by 2029"
+   "flag": "divergence : ton positif mais le cours baisse",
+   "top_headline": "Destination XL joins Meta’s Muse as shoppers shift to AI"
   },
   {
    "ticker": "BRK-B",
    "name": "BRK-B",
-   "headlines": 11,
-   "tone_avg": 0.18,
-   "positive": 2,
-   "negative": 0,
-   "move_1d_pct": -0.07,
-   "move_5d_pct": 0.24,
+   "headlines": 14,
+   "tone_avg": 0.14,
+   "positive": 3,
+   "negative": 1,
+   "move_1d_pct": -0.84,
+   "move_5d_pct": -1.42,
    "trend_up": true,
-   "volume_ratio": 0.62,
+   "volume_ratio": 0.29,
    "lab_strategies": [],
    "flag": null,
-   "top_headline": "'Keep investing' & 'buy American': A look at Warren Buffett's crisis-era wisdom"
+   "top_headline": "Warren Buffett's net worth was $157 billion —here's where his fortune goes now"
   },
   {
    "ticker": "JPM",
    "name": "JPM",
-   "headlines": 18,
-   "tone_avg": 0.28,
-   "positive": 6,
+   "headlines": 17,
+   "tone_avg": 0.41,
+   "positive": 8,
    "negative": 1,
-   "move_1d_pct": 0.56,
-   "move_5d_pct": 2.35,
+   "move_1d_pct": -1.16,
+   "move_5d_pct": 1.45,
    "trend_up": false,
-   "volume_ratio": 0.78,
+   "volume_ratio": 0.36,
    "lab_strategies": [],
    "flag": null,
-   "top_headline": "AeroSafe Global Secures $80 Million Committed Credit Facility to Support Next Phase of Growth"
+   "top_headline": "JPMorgan Signals Qualtrics Loan to Stay ‘Hung’ After Low Bids"
   },
   {
    "ticker": "V",
    "name": "V",
-   "headlines": 18,
-   "tone_avg": -0.22,
-   "positive": 4,
-   "negative": 8,
-   "move_1d_pct": -0.88,
-   "move_5d_pct": 3.8,
+   "headlines": 19,
+   "tone_avg": 0.05,
+   "positive": 7,
+   "negative": 6,
+   "move_1d_pct": -1.03,
+   "move_5d_pct": 1.0,
    "trend_up": true,
-   "volume_ratio": 0.85,
+   "volume_ratio": 0.38,
    "lab_strategies": [],
    "flag": null,
-   "top_headline": "barq and Visa Expand Their Collaboration to Advance Digital Payments in Saudi Arabia"
+   "top_headline": "Can Visa Turn AI-Powered Fraud Protection Into Revenue Growth?"
   },
   {
    "ticker": "UNH",
    "name": "UNH",
-   "headlines": 4,
-   "tone_avg": 0.25,
-   "positive": 1,
-   "negative": 0,
-   "move_1d_pct": -1.28,
-   "move_5d_pct": 4.32,
+   "headlines": 15,
+   "tone_avg": 0.2,
+   "positive": 5,
+   "negative": 2,
+   "move_1d_pct": 0.93,
+   "move_5d_pct": 4.73,
    "trend_up": false,
-   "volume_ratio": 0.86,
+   "volume_ratio": 0.42,
    "lab_strategies": [],
    "flag": null,
-   "top_headline": "The 3 Highest-Yielding Dividend Stocks Among Ken Fisher’s Top Holdings"
+   "top_headline": "The Dow Is Up 6.5% in 7 Days While Nvidia Drags Tech Down"
   },
   {
    "ticker": "XOM",
    "name": "XOM",
-   "headlines": 10,
-   "tone_avg": 0.9,
-   "positive": 9,
-   "negative": 0,
-   "move_1d_pct": 0.38,
-   "move_5d_pct": 3.32,
+   "headlines": 17,
+   "tone_avg": 0.18,
+   "positive": 6,
+   "negative": 3,
+   "move_1d_pct": -0.49,
+   "move_5d_pct": 2.65,
    "trend_up": false,
-   "volume_ratio": 0.86,
+   "volume_ratio": 0.2,
    "lab_strategies": [],
    "flag": null,
-   "top_headline": "Own Occidental? Watch Whether Oil Keeps Its Jump"
+   "top_headline": "Chevron's 2027 Capex Plan: Can Capital Discipline Fuel Growth?"
   },
   {
    "ticker": "JNJ",
    "name": "JNJ",
-   "headlines": 19,
-   "tone_avg": 0.42,
-   "positive": 9,
-   "negative": 1,
-   "move_1d_pct": -1.9,
-   "move_5d_pct": -1.57,
+   "headlines": 18,
+   "tone_avg": 0.06,
+   "positive": 3,
+   "negative": 2,
+   "move_1d_pct": -1.25,
+   "move_5d_pct": -3.56,
    "trend_up": false,
-   "volume_ratio": 1.23,
+   "volume_ratio": 0.25,
    "lab_strategies": [],
    "flag": null,
-   "top_headline": "Why JNJ's Forecast Cut Doesn't Touch Its Dividend Cash"
+   "top_headline": "Johnson & Johnson Moves Closer to New Cancer Treatment"
   },
   {
    "ticker": "PG",
    "name": "PG",
-   "headlines": 7,
-   "tone_avg": 0.43,
-   "positive": 4,
+   "headlines": 8,
+   "tone_avg": 0.25,
+   "positive": 3,
    "negative": 1,
-   "move_1d_pct": -0.54,
-   "move_5d_pct": 1.43,
+   "move_1d_pct": 0.08,
+   "move_5d_pct": 0.71,
    "trend_up": true,
-   "volume_ratio": 0.89,
+   "volume_ratio": 0.43,
    "lab_strategies": [],
    "flag": null,
-   "top_headline": "You Probably Paid These 3 Companies This Week. Their Dividends Pay You Back"
+   "top_headline": "Here's What $1,000 a Month From SCHD Costs Now"
   },
   {
    "ticker": "MA",
    "name": "MA",
-   "headlines": 7,
-   "tone_avg": 0.14,
-   "positive": 2,
-   "negative": 1,
-   "move_1d_pct": -0.35,
-   "move_5d_pct": 4.08,
+   "headlines": 8,
+   "tone_avg": 0.75,
+   "positive": 6,
+   "negative": 0,
+   "move_1d_pct": -1.33,
+   "move_5d_pct": 0.49,
    "trend_up": true,
-   "volume_ratio": 0.8,
+   "volume_ratio": 0.36,
    "lab_strategies": [],
    "flag": null,
-   "top_headline": "Mastercard Research Finds Africa’s SMEs Are Ready to Grow, With Nine in 10 Seeing Value in Support to Turn Ambition Into Progress"
+   "top_headline": "Is Trending Stock Mastercard Incorporated (MA) a Buy Now?"
   },
   {
    "ticker": "HD",
    "name": "HD",
-   "headlines": 6,
-   "tone_avg": 0.33,
-   "positive": 2,
+   "headlines": 7,
+   "tone_avg": 0.57,
+   "positive": 4,
    "negative": 0,
-   "move_1d_pct": -0.0,
-   "move_5d_pct": 2.66,
+   "move_1d_pct": -0.63,
+   "move_5d_pct": -1.99,
    "trend_up": true,
-   "volume_ratio": 0.87,
+   "volume_ratio": 0.21,
    "lab_strategies": [],
    "flag": null,
-   "top_headline": "Home Depot CEO Targets $700 Billion Pro Market With AI and Faster Delivery"
+   "top_headline": "Home Depot or Rollins: The One Dividend Stock I’d Hold for the Next 10 Years"
   },
   {
    "ticker": "COST",
    "name": "COST",
-   "headlines": 13,
-   "tone_avg": 0.0,
-   "positive": 3,
-   "negative": 3,
-   "move_1d_pct": -0.25,
-   "move_5d_pct": -1.9,
+   "headlines": 16,
+   "tone_avg": 0.31,
+   "positive": 9,
+   "negative": 4,
+   "move_1d_pct": 0.84,
+   "move_5d_pct": 1.16,
    "trend_up": true,
-   "volume_ratio": 1.06,
+   "volume_ratio": 0.42,
    "lab_strategies": [],
    "flag": null,
-   "top_headline": "The price of AI is starting to matter as much as what it can do"
+   "top_headline": "A new crypto winter: bitcoin plunges on AI encryption fears"
   },
   {
    "ticker": "ABBV",
    "name": "ABBV",
-   "headlines": 4,
-   "tone_avg": 0.25,
-   "positive": 1,
-   "negative": 0,
-   "move_1d_pct": -2.15,
-   "move_5d_pct": -1.25,
+   "headlines": 14,
+   "tone_avg": 0.57,
+   "positive": 9,
+   "negative": 1,
+   "move_1d_pct": -0.82,
+   "move_5d_pct": -3.61,
    "trend_up": true,
-   "volume_ratio": 1.14,
+   "volume_ratio": 0.26,
    "lab_strategies": [],
    "flag": null,
-   "top_headline": "Pfizer Yields 6%, but AbbVie Has the Edge in Dividend Growth and Coverage"
+   "top_headline": "FDA Accepts Pfizer's Filing for Expanded Use of Litfulo in Vitiligo"
   },
   {
    "ticker": "MRK",
    "name": "MRK",
-   "headlines": 18,
-   "tone_avg": 0.5,
-   "positive": 10,
+   "headlines": 19,
+   "tone_avg": 0.58,
+   "positive": 12,
    "negative": 1,
-   "move_1d_pct": -0.75,
-   "move_5d_pct": 4.16,
+   "move_1d_pct": -0.48,
+   "move_5d_pct": 1.24,
    "trend_up": false,
-   "volume_ratio": 1.32,
+   "volume_ratio": 0.3,
    "lab_strategies": [],
    "flag": null,
-   "top_headline": "Merck to Present New Data at ASH 2026 Annual Meeting Highlighting Broad Hematology Pipeline"
+   "top_headline": "Moderna Sinks 6% as Deutsche Bank Cuts to Sell, Sees No “Realistic Scenario” for Upside"
   },
   {
    "ticker": "PEP",
    "name": "PEP",
-   "headlines": 10,
-   "tone_avg": 0.2,
-   "positive": 4,
+   "headlines": 7,
+   "tone_avg": -0.29,
+   "positive": 0,
    "negative": 2,
-   "move_1d_pct": -0.64,
-   "move_5d_pct": 0.76,
+   "move_1d_pct": -1.37,
+   "move_5d_pct": -3.13,
    "trend_up": true,
-   "volume_ratio": 0.95,
+   "volume_ratio": 0.29,
    "lab_strategies": [],
-   "flag": null,
-   "top_headline": "The Strategy Behind Coca-Cola’s Planned 8% Revenue Drop in 2027"
+   "flag": "mauvaise nouvelle confirmée par le cours",
+   "top_headline": "Why Is Everyone Ignoring PepsiCo's High Cash Yield?"
   },
   {
    "ticker": "KO",
    "name": "KO",
-   "headlines": 12,
-   "tone_avg": 0.17,
-   "positive": 2,
+   "headlines": 3,
+   "tone_avg": 1.0,
+   "positive": 3,
    "negative": 0,
-   "move_1d_pct": -2.04,
-   "move_5d_pct": -1.98,
+   "move_1d_pct": 0.2,
+   "move_5d_pct": -2.89,
    "trend_up": true,
-   "volume_ratio": 1.11,
+   "volume_ratio": 0.3,
    "lab_strategies": [
     "Retour à la moyenne (RSI 2), actions US",
     "Plus haut annuel, actions US"
    ],
-   "flag": "divergence : ton positif mais le cours baisse",
-   "top_headline": "CocaCola Company (The) (KO) is Attracting Investor Attention: Here is What You Should Know"
+   "flag": null,
+   "top_headline": "Coca-Cola's Yield Fell to 2.3% After Its 39% Rally. Here's Why Income Investors Shouldn't Give Up on It."
   },
   {
    "ticker": "AVGO",
    "name": "AVGO",
-   "headlines": 15,
-   "tone_avg": 0.67,
-   "positive": 11,
-   "negative": 1,
-   "move_1d_pct": 5.41,
-   "move_5d_pct": 9.03,
+   "headlines": 16,
+   "tone_avg": 0.44,
+   "positive": 9,
+   "negative": 2,
+   "move_1d_pct": 0.26,
+   "move_5d_pct": 13.42,
    "trend_up": true,
-   "volume_ratio": 0.81,
+   "volume_ratio": 0.24,
    "lab_strategies": [],
    "flag": null,
-   "top_headline": "Broadcom Is Building OpenAI’s Secret Answer to Nvidia So I Can’t Stop Buying"
+   "top_headline": "AMD Rises 6%, Intel Advances 4% as Chip Traders Pick Winners; NVIDIA Dips as Jensen Huang Faces Senate Hearing"
   },
   {
    "ticker": "LLY",
    "name": "LLY",
-   "headlines": 15,
-   "tone_avg": 0.0,
-   "positive": 4,
-   "negative": 4,
-   "move_1d_pct": -1.25,
-   "move_5d_pct": 0.9,
+   "headlines": 16,
+   "tone_avg": 0.69,
+   "positive": 12,
+   "negative": 1,
+   "move_1d_pct": -1.73,
+   "move_5d_pct": -0.44,
    "trend_up": true,
-   "volume_ratio": 1.29,
-   "lab_strategies": [],
+   "volume_ratio": 0.35,
+   "lab_strategies": [
+    "Momentum grandes actions US"
+   ],
    "flag": null,
-   "top_headline": "AMGN Stock Jumps 38% in 6 Months: Time to Buy or Book Profits?"
+   "top_headline": "Novo Nordisk Stock Is 72% Below Its Record. Does the New Ozempic Pill Make It a Buy?"
   },
   {
    "ticker": "WMT",
    "name": "WMT",
-   "headlines": 14,
-   "tone_avg": 0.43,
-   "positive": 7,
-   "negative": 1,
-   "move_1d_pct": -2.06,
-   "move_5d_pct": -1.72,
+   "headlines": 13,
+   "tone_avg": 0.08,
+   "positive": 3,
+   "negative": 2,
+   "move_1d_pct": -0.5,
+   "move_5d_pct": -4.49,
    "trend_up": true,
-   "volume_ratio": 1.1,
+   "volume_ratio": 0.24,
    "lab_strategies": [
     "Momentum grandes actions US"
    ],
-   "flag": "divergence : ton positif mais le cours baisse",
-   "top_headline": "Roth cuts Target to Sell, says tariff refunds overstate earnings"
+   "flag": null,
+   "top_headline": "Taco Bell parent Yum Brands hires a chief AI officer"
   },
   {
    "ticker": "BAC",
    "name": "BAC",
-   "headlines": 15,
-   "tone_avg": 0.2,
-   "positive": 5,
-   "negative": 2,
-   "move_1d_pct": 0.12,
-   "move_5d_pct": 1.16,
+   "headlines": 16,
+   "tone_avg": 0.19,
+   "positive": 6,
+   "negative": 3,
+   "move_1d_pct": -1.75,
+   "move_5d_pct": -1.83,
    "trend_up": false,
-   "volume_ratio": 1.16,
+   "volume_ratio": 0.51,
    "lab_strategies": [],
    "flag": null,
-   "top_headline": "Credit Card Issuers Enhance Mobile Acquisition Experience and Virtual Assistant Capabilities for Cardholders"
+   "top_headline": "Bank of America Names Top Software Stocks for AI Boom"
   },
   {
    "ticker": "CVX",
    "name": "CVX",
-   "headlines": 14,
-   "tone_avg": 0.07,
-   "positive": 3,
-   "negative": 2,
-   "move_1d_pct": 0.76,
-   "move_5d_pct": 3.61,
+   "headlines": 11,
+   "tone_avg": 0.55,
+   "positive": 6,
+   "negative": 0,
+   "move_1d_pct": -1.04,
+   "move_5d_pct": 1.17,
    "trend_up": false,
-   "volume_ratio": 1.0,
+   "volume_ratio": 0.22,
    "lab_strategies": [
     "Plus haut annuel, actions US"
    ],
    "flag": null,
-   "top_headline": "3 Berkshire Stocks That Carry Buffett's Legacy Forward"
+   "top_headline": "Air Products and Chemicals or Chevron: The One Dividend Stock I’d Hold for the Next 20 Years"
   },
   {
    "ticker": "ORCL",
    "name": "ORCL",
-   "headlines": 14,
-   "tone_avg": 0.14,
-   "positive": 5,
-   "negative": 3,
-   "move_1d_pct": -1.1,
-   "move_5d_pct": -3.91,
+   "headlines": 10,
+   "tone_avg": 0.6,
+   "positive": 6,
+   "negative": 0,
+   "move_1d_pct": 1.17,
+   "move_5d_pct": 4.39,
    "trend_up": false,
-   "volume_ratio": 0.69,
+   "volume_ratio": 0.49,
    "lab_strategies": [],
    "flag": null,
-   "top_headline": "Baylor College of Medicine Signs Up for Oracle Health Data Intelligence Aiming to Accelerate Research"
+   "top_headline": "North America Clinical Data Analytics Solutions Market Forecast to Reach $3.25 Billion by 2032 as the US Holds 80.2% Share, Profiling Oracle, IQVIA, SAS, IBM, Veeva & Other Key Players"
   },
   {
    "ticker": "CSCO",
    "name": "CSCO",
-   "headlines": 13,
-   "tone_avg": 0.46,
-   "positive": 7,
-   "negative": 1,
-   "move_1d_pct": 3.62,
-   "move_5d_pct": 5.04,
-   "trend_up": false,
-   "volume_ratio": 1.05,
+   "headlines": 17,
+   "tone_avg": 0.29,
+   "positive": 8,
+   "negative": 3,
+   "move_1d_pct": 8.52,
+   "move_5d_pct": 16.86,
+   "trend_up": true,
+   "volume_ratio": 0.79,
    "lab_strategies": [],
    "flag": null,
-   "top_headline": "Cloudastructure Shortlisted in Five Categories of the 2026/27 Cloud Awards"
+   "top_headline": "A Few Tech Stocks Are Winning in the Encryption Warning Aftermath"
   },
   {
    "ticker": "ADBE",
    "name": "ADBE",
-   "headlines": 18,
-   "tone_avg": 0.39,
-   "positive": 9,
+   "headlines": 12,
+   "tone_avg": 0.17,
+   "positive": 4,
    "negative": 2,
-   "move_1d_pct": -1.45,
-   "move_5d_pct": -0.38,
+   "move_1d_pct": -2.28,
+   "move_5d_pct": -6.49,
    "trend_up": false,
-   "volume_ratio": 0.88,
+   "volume_ratio": 0.47,
    "lab_strategies": [],
    "flag": null,
-   "top_headline": "Adobe Holders Have Mostly Lost On Report Days"
+   "top_headline": "Adobe Needs to Show Product Adoption Can Drive Revenue Acceleration, Oppenheimer Says"
   },
   {
    "ticker": "CRM",
    "name": "CRM",
-   "headlines": 16,
-   "tone_avg": 0.44,
-   "positive": 8,
+   "headlines": 14,
+   "tone_avg": 0.29,
+   "positive": 5,
    "negative": 1,
-   "move_1d_pct": 0.48,
-   "move_5d_pct": 4.87,
+   "move_1d_pct": -6.82,
+   "move_5d_pct": -9.11,
    "trend_up": false,
-   "volume_ratio": 0.89,
+   "volume_ratio": 2.32,
    "lab_strategies": [],
-   "flag": null,
-   "top_headline": "Salesforce (CRM) Stock Fair Value Edges Lower As Analysts Split On AI And Braze"
+   "flag": "divergence : ton positif mais le cours baisse",
+   "top_headline": "Stock Market Today, Dec. 3: Wall Street's AI Trade Takes a Turn as Cybersecurity Stocks Surge and Nvidia CEO Faces Congress"
   },
   {
    "ticker": "NFLX",
    "name": "NFLX",
-   "headlines": 8,
-   "tone_avg": 0.12,
-   "positive": 1,
+   "headlines": 13,
+   "tone_avg": 0.69,
+   "positive": 9,
    "negative": 0,
-   "move_1d_pct": -0.91,
-   "move_5d_pct": 5.03,
+   "move_1d_pct": -2.08,
+   "move_5d_pct": -0.77,
    "trend_up": false,
-   "volume_ratio": 0.83,
+   "volume_ratio": 0.42,
    "lab_strategies": [],
-   "flag": null,
-   "top_headline": "Lionsgate, Stock Of The Day, Eyes Breakout On Earnings, Movie Momentum"
+   "flag": "divergence : ton positif mais le cours baisse",
+   "top_headline": "Netflix Has Crashed Before. Here’s What Buyers Got After the 2022 Collapse."
   },
   {
    "ticker": "CW8.PA",
@@ -2211,10 +2256,10 @@
    "tone_avg": null,
    "positive": 0,
    "negative": 0,
-   "move_1d_pct": 0.34,
-   "move_5d_pct": 6.58,
+   "move_1d_pct": 0.33,
+   "move_5d_pct": 4.01,
    "trend_up": true,
-   "volume_ratio": 0.55,
+   "volume_ratio": 0.61,
    "lab_strategies": [
     "Versement mensuel 85 % Monde + 15 % émergents",
     "Versement mensuel ETF Monde (référence)",
@@ -2230,10 +2275,10 @@
    "tone_avg": null,
    "positive": 0,
    "negative": 0,
-   "move_1d_pct": 0.35,
-   "move_5d_pct": 7.01,
+   "move_1d_pct": 0.22,
+   "move_5d_pct": 3.78,
    "trend_up": true,
-   "volume_ratio": 0.37,
+   "volume_ratio": 0.54,
    "lab_strategies": [
     "Dual momentum sur 6 ETF",
     "Versement mensuel ETF S&P 500",
@@ -2249,10 +2294,10 @@
    "tone_avg": null,
    "positive": 0,
    "negative": 0,
-   "move_1d_pct": 0.12,
-   "move_5d_pct": 10.49,
+   "move_1d_pct": 1.4,
+   "move_5d_pct": 6.98,
    "trend_up": false,
-   "volume_ratio": 0.41,
+   "volume_ratio": 0.65,
    "lab_strategies": [],
    "flag": null,
    "top_headline": null
@@ -2264,10 +2309,10 @@
    "tone_avg": null,
    "positive": 0,
    "negative": 0,
-   "move_1d_pct": -0.88,
-   "move_5d_pct": 11.26,
-   "trend_up": false,
-   "volume_ratio": 0.47,
+   "move_1d_pct": 1.4,
+   "move_5d_pct": 8.38,
+   "trend_up": true,
+   "volume_ratio": 0.53,
    "lab_strategies": [
     "Versement mensuel 85 % Monde + 15 % émergents"
    ],
@@ -2281,10 +2326,10 @@
    "tone_avg": null,
    "positive": 0,
    "negative": 0,
-   "move_1d_pct": 0.68,
-   "move_5d_pct": 4.49,
+   "move_1d_pct": 0.09,
+   "move_5d_pct": 3.04,
    "trend_up": true,
-   "volume_ratio": 0.56,
+   "volume_ratio": 0.64,
    "lab_strategies": [
     "Dual momentum sur 6 ETF"
    ],
@@ -2298,121 +2343,129 @@
    "tone_avg": 0.0,
    "positive": 0,
    "negative": 0,
-   "move_1d_pct": 1.43,
-   "move_5d_pct": 4.43,
+   "move_1d_pct": 0.08,
+   "move_5d_pct": 3.22,
    "trend_up": true,
-   "volume_ratio": 0.11,
+   "volume_ratio": 0.32,
    "lab_strategies": [],
    "flag": null,
-   "top_headline": "Admission des CDI de Ramsay Générale de Santé à l'ASX"
+   "top_headline": "HighCo : Déclaration mensuelle des droits de vote"
   },
   {
    "ticker": "^FCHI",
    "name": "CAC 40",
-   "headlines": 1,
+   "headlines": 2,
    "tone_avg": 1.0,
-   "positive": 1,
+   "positive": 2,
    "negative": 0,
-   "move_1d_pct": 1.38,
-   "move_5d_pct": 4.39,
+   "move_1d_pct": 0.08,
+   "move_5d_pct": 3.17,
    "trend_up": true,
-   "volume_ratio": 0.92,
+   "volume_ratio": 1.04,
    "lab_strategies": [],
    "flag": null,
-   "top_headline": "La Bourse de Paris dans le vert avant l'audition de Jensen Huang"
+   "top_headline": "La Bourse de Paris termine prudemment"
   },
   {
    "ticker": "^GSPC",
    "name": "S&P 500",
-   "headlines": 14,
-   "tone_avg": 0.07,
-   "positive": 1,
-   "negative": 0,
-   "move_1d_pct": 0.81,
-   "move_5d_pct": 2.31,
+   "headlines": 8,
+   "tone_avg": 0.25,
+   "positive": 3,
+   "negative": 1,
+   "move_1d_pct": -0.02,
+   "move_5d_pct": 3.02,
    "trend_up": false,
-   "volume_ratio": 1.03,
+   "volume_ratio": 0.29,
    "lab_strategies": [],
    "flag": null,
-   "top_headline": "Exchange-Traded Funds, Equity Futures Mixed Pre-Bell Wednesday as Investors Reassess AI Stocks"
+   "top_headline": "I'm Not Worried About a Bear Market in 2027. Here's Why."
   }
  ],
  "flagged": [
   {
-   "ticker": "MSFT",
-   "name": "MSFT",
-   "headlines": 15,
-   "tone_avg": 0.4,
-   "positive": 7,
-   "negative": 1,
-   "move_1d_pct": -2.41,
-   "move_5d_pct": -3.46,
-   "trend_up": false,
-   "volume_ratio": 1.16,
-   "lab_strategies": [
-    "Retour à la moyenne (RSI 2), actions US"
-   ],
-   "flag": "divergence : ton positif mais le cours baisse",
-   "top_headline": "AU10TIX Expands Microsoft Entra Integration to Workforce Onboarding and Step-Up Verification"
-  },
-  {
-   "ticker": "WMT",
-   "name": "WMT",
+   "ticker": "CRM",
+   "name": "CRM",
    "headlines": 14,
-   "tone_avg": 0.43,
-   "positive": 7,
+   "tone_avg": 0.29,
+   "positive": 5,
    "negative": 1,
-   "move_1d_pct": -2.06,
-   "move_5d_pct": -1.72,
-   "trend_up": true,
-   "volume_ratio": 1.1,
-   "lab_strategies": [
-    "Momentum grandes actions US"
-   ],
+   "move_1d_pct": -6.82,
+   "move_5d_pct": -9.11,
+   "trend_up": false,
+   "volume_ratio": 2.32,
+   "lab_strategies": [],
    "flag": "divergence : ton positif mais le cours baisse",
-   "top_headline": "Roth cuts Target to Sell, says tariff refunds overstate earnings"
+   "top_headline": "Stock Market Today, Dec. 3: Wall Street's AI Trade Takes a Turn as Cybersecurity Stocks Surge and Nvidia CEO Faces Congress"
   },
   {
-   "ticker": "KO",
-   "name": "KO",
+   "ticker": "META",
+   "name": "META",
    "headlines": 12,
-   "tone_avg": 0.17,
-   "positive": 2,
-   "negative": 0,
-   "move_1d_pct": -2.04,
-   "move_5d_pct": -1.98,
-   "trend_up": true,
-   "volume_ratio": 1.11,
-   "lab_strategies": [
-    "Retour à la moyenne (RSI 2), actions US",
-    "Plus haut annuel, actions US"
-   ],
+   "tone_avg": 0.33,
+   "positive": 5,
+   "negative": 1,
+   "move_1d_pct": -2.63,
+   "move_5d_pct": 3.19,
+   "trend_up": false,
+   "volume_ratio": 0.33,
+   "lab_strategies": [],
    "flag": "divergence : ton positif mais le cours baisse",
-   "top_headline": "CocaCola Company (The) (KO) is Attracting Investor Attention: Here is What You Should Know"
+   "top_headline": "Destination XL joins Meta’s Muse as shoppers shift to AI"
+  },
+  {
+   "ticker": "NFLX",
+   "name": "NFLX",
+   "headlines": 13,
+   "tone_avg": 0.69,
+   "positive": 9,
+   "negative": 0,
+   "move_1d_pct": -2.08,
+   "move_5d_pct": -0.77,
+   "trend_up": false,
+   "volume_ratio": 0.42,
+   "lab_strategies": [],
+   "flag": "divergence : ton positif mais le cours baisse",
+   "top_headline": "Netflix Has Crashed Before. Here’s What Buyers Got After the 2022 Collapse."
+  },
+  {
+   "ticker": "PEP",
+   "name": "PEP",
+   "headlines": 7,
+   "tone_avg": -0.29,
+   "positive": 0,
+   "negative": 2,
+   "move_1d_pct": -1.37,
+   "move_5d_pct": -3.13,
+   "trend_up": true,
+   "volume_ratio": 0.29,
+   "lab_strategies": [],
+   "flag": "mauvaise nouvelle confirmée par le cours",
+   "top_headline": "Why Is Everyone Ignoring PepsiCo's High Cash Yield?"
   }
  ],
  "indices": {
   "^FCHI": {
-   "last": 8331.14,
-   "date": "2026-12-02",
-   "move_1d_pct": 1.38,
-   "move_5d_pct": 4.39,
+   "last": 8365.59,
+   "date": "2026-12-03",
+   "move_1d_pct": 0.08,
+   "move_5d_pct": 3.17,
    "trend_up": true,
-   "volume_ratio": 0.92
+   "volume_ratio": 1.04
   },
   "^GSPC": {
-   "last": 7404.2,
-   "date": "2026-12-01",
-   "move_1d_pct": 0.81,
-   "move_5d_pct": 2.31,
+   "last": 7399.46,
+   "date": "2026-12-03",
+   "move_1d_pct": -0.02,
+   "move_5d_pct": 3.02,
    "trend_up": false,
-   "volume_ratio": 1.03
+   "volume_ratio": 0.29
   }
  },
  "counts": {
-  "headlines": 416,
-  "tickers_with_news": 44,
-  "flagged": 3
+  "headlines": 426,
+  "tickers_with_news": 45,
+  "flagged": 4
  },
  "errors": [],
  "note": "Tone = word count, not understanding. Leads to read, not signals to buy."
