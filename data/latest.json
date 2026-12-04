@@ -1,6 +1,6 @@
 {
  "as_of": "2026-12-03",
- "generated_utc": "2026-12-03T18:29:36Z",
+ "generated_utc": "2026-12-04T23:32:46Z",
  "config": {
   "universe": "universe.txt",
   "benchmark": "^FCHI",
@@ -195,53 +195,7 @@
   }
  ],
  "pending": [],
- "signals": [
-  {
-   "date": "2026-12-03",
-   "close": 258.7,
-   "prior_high": 246.6,
-   "sma": 229.29,
-   "atr": 6.1179,
-   "strength": 1.978,
-   "symbol": "HO.PA"
-  },
-  {
-   "date": "2026-12-03",
-   "close": 194.66,
-   "prior_high": 193.32,
-   "sma": 180.3856,
-   "atr": 2.4407,
-   "strength": 0.549,
-   "symbol": "AI.PA"
-  },
-  {
-   "date": "2026-12-03",
-   "close": 68.45,
-   "prior_high": 68.07,
-   "sma": 64.6458,
-   "atr": 1.8236,
-   "strength": 0.208,
-   "symbol": "GLE.PA"
-  },
-  {
-   "date": "2026-12-03",
-   "close": 314.2,
-   "prior_high": 312.7,
-   "sma": 306.466,
-   "atr": 8.6321,
-   "strength": 0.174,
-   "symbol": "SAF.PA"
-  },
-  {
-   "date": "2026-12-03",
-   "close": 457.2,
-   "prior_high": 456.4,
-   "sma": 420.522,
-   "atr": 6.675,
-   "strength": 0.12,
-   "symbol": "OR.PA"
-  }
- ],
+ "signals": [],
  "recent_trades": [
   {
    "symbol": "AC.PA",
