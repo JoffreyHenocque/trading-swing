@@ -1,7 +1,7 @@
 {
- "generated_utc": "2026-11-29T16:01:16Z",
- "from": "2023-11-28",
- "to": "2026-11-27",
+ "generated_utc": "2026-12-06T16:10:28Z",
+ "from": "2023-12-05",
+ "to": "2026-12-04",
  "years": 3.0,
  "config": {
   "universe": "universe.txt",
@@ -141,4769 +141,4727 @@
   "trades": 176,
   "wins": 61,
   "win_rate": 34.7,
-  "avg_r": -0.738,
-  "profit_factor": 0.35,
-  "total_pnl": -659.32,
-  "costs": 621.4,
-  "equity": 340.6,
-  "return_pct": -65.94,
-  "max_drawdown_pct": -67.57
+  "avg_r": -0.745,
+  "profit_factor": 0.33,
+  "total_pnl": -664.1,
+  "costs": 617.68,
+  "equity": 335.89,
+  "return_pct": -66.41,
+  "max_drawdown_pct": -66.92
  },
  "by_year": {
   "2023": {
-   "trades": 5,
-   "pnl": 10.64,
-   "win_rate": 60.0
+   "trades": 2,
+   "pnl": 2.99,
+   "win_rate": 50.0
   },
   "2024": {
-   "trades": 58,
-   "pnl": -280.15,
-   "win_rate": 29.3
+   "trades": 60,
+   "pnl": -296.61,
+   "win_rate": 30.0
   },
   "2025": {
-   "trades": 57,
-   "pnl": -226.25,
-   "win_rate": 38.6
+   "trades": 56,
+   "pnl": -207.15,
+   "win_rate": 39.3
   },
   "2026": {
-   "trades": 56,
-   "pnl": -163.56,
-   "win_rate": 33.9
+   "trades": 58,
+   "pnl": -163.33,
+   "win_rate": 34.5
   }
  },
  "benchmark": {
-  "^FCHI": 12.8
+  "^FCHI": 14.03
  },
  "equity": [
   {
-   "d": "2023-11-28",
+   "d": "2023-12-05",
    "equity": 1000.0,
    "cash": 1000,
    "contributed": 1000
   },
   {
-   "d": "2023-11-29",
-   "equity": 997.08,
-   "cash": 25.84,
-   "contributed": 1000
-  },
-  {
-   "d": "2023-11-30",
-   "equity": 998.65,
-   "cash": 25.84,
-   "contributed": 1000
-  },
-  {
-   "d": "2023-12-01",
-   "equity": 1006.37,
-   "cash": 25.84,
-   "contributed": 1000
-  },
-  {
-   "d": "2023-12-04",
-   "equity": 995.26,
-   "cash": 344.92,
-   "contributed": 1000
-  },
-  {
-   "d": "2023-12-05",
-   "equity": 1009.4,
-   "cash": 50.7,
-   "contributed": 1000
-  },
-  {
    "d": "2023-12-06",
-   "equity": 1015.67,
-   "cash": 396.37,
+   "equity": 998.2,
+   "cash": 176.68,
    "contributed": 1000
   },
   {
    "d": "2023-12-07",
-   "equity": 1014.86,
-   "cash": 470.84,
+   "equity": 1000.87,
+   "cash": 176.68,
    "contributed": 1000
   },
   {
    "d": "2023-12-08",
-   "equity": 1018.12,
-   "cash": 146.95,
+   "equity": 1006.45,
+   "cash": 176.68,
    "contributed": 1000
   },
   {
    "d": "2023-12-11",
-   "equity": 1021.1,
-   "cash": 467.39,
+   "equity": 1004.46,
+   "cash": 176.68,
    "contributed": 1000
   },
   {
    "d": "2023-12-12",
-   "equity": 1018.33,
-   "cash": 139.31,
+   "equity": 1002.28,
+   "cash": 176.68,
    "contributed": 1000
   },
   {
    "d": "2023-12-13",
-   "equity": 1008.31,
-   "cash": 139.31,
+   "equity": 994.71,
+   "cash": 176.68,
    "contributed": 1000
   },
   {
    "d": "2023-12-14",
-   "equity": 1023.03,
-   "cash": 139.31,
+   "equity": 1015.44,
+   "cash": 490.12,
    "contributed": 1000
   },
   {
    "d": "2023-12-15",
-   "equity": 1028.06,
-   "cash": 139.31,
+   "equity": 1009.19,
+   "cash": 221.43,
    "contributed": 1000
   },
   {
    "d": "2023-12-18",
-   "equity": 1019.76,
-   "cash": 453.01,
+   "equity": 990.09,
+   "cash": 445.67,
    "contributed": 1000
   },
   {
    "d": "2023-12-19",
-   "equity": 1021.51,
-   "cash": 243.24,
+   "equity": 993.73,
+   "cash": 235.91,
    "contributed": 1000
   },
   {
    "d": "2023-12-20",
-   "equity": 1021.84,
-   "cash": 243.24,
+   "equity": 998.05,
+   "cash": 235.91,
    "contributed": 1000
   },
   {
    "d": "2023-12-21",
-   "equity": 1016.51,
-   "cash": 243.24,
+   "equity": 996.31,
+   "cash": 235.91,
    "contributed": 1000
   },
   {
    "d": "2023-12-22",
-   "equity": 1015.87,
-   "cash": 243.24,
+   "equity": 1000.67,
+   "cash": 235.91,
    "contributed": 1000
   },
   {
    "d": "2023-12-27",
-   "equity": 1013.79,
-   "cash": 243.24,
+   "equity": 1000.63,
+   "cash": 235.91,
    "contributed": 1000
   },
   {
    "d": "2023-12-28",
-   "equity": 1009.27,
-   "cash": 243.24,
+   "equity": 998.97,
+   "cash": 235.91,
    "contributed": 1000
   },
   {
    "d": "2023-12-29",
-   "equity": 1006.07,
-   "cash": 243.24,
+   "equity": 999.01,
+   "cash": 235.91,
    "contributed": 1000
   },
   {
    "d": "2024-01-02",
-   "equity": 1011.78,
-   "cash": 243.24,
+   "equity": 999.15,
+   "cash": 235.91,
    "contributed": 1000
   },
   {
    "d": "2024-01-03",
-   "equity": 997.24,
-   "cash": 459.56,
+   "equity": 982.62,
+   "cash": 490.6,
    "contributed": 1000
   },
   {
    "d": "2024-01-04",
-   "equity": 998.93,
-   "cash": 155.2,
+   "equity": 986.45,
+   "cash": 186.24,
    "contributed": 1000
   },
   {
    "d": "2024-01-05",
-   "equity": 999.47,
-   "cash": 155.2,
+   "equity": 983.51,
+   "cash": 186.24,
    "contributed": 1000
   },
   {
    "d": "2024-01-08",
-   "equity": 1002.49,
-   "cash": 155.2,
+   "equity": 985.81,
+   "cash": 477.88,
    "contributed": 1000
   },
   {
    "d": "2024-01-09",
-   "equity": 997.32,
-   "cash": 352.4,
+   "equity": 979.58,
+   "cash": 389.01,
    "contributed": 1000
   },
   {
    "d": "2024-01-10",
-   "equity": 997.26,
-   "cash": 66.85,
+   "equity": 974.58,
+   "cash": 71.19,
    "contributed": 1000
   },
   {
    "d": "2024-01-11",
-   "equity": 991.26,
-   "cash": 66.85,
+   "equity": 968.36,
+   "cash": 71.19,
    "contributed": 1000
   },
   {
    "d": "2024-01-12",
-   "equity": 998.12,
-   "cash": 406.77,
+   "equity": 968.49,
+   "cash": 377.14,
    "contributed": 1000
   },
   {
    "d": "2024-01-15",
-   "equity": 994.84,
-   "cash": 107.97,
+   "equity": 965.21,
+   "cash": 78.34,
    "contributed": 1000
   },
   {
    "d": "2024-01-16",
-   "equity": 997.82,
-   "cash": 107.97,
+   "equity": 968.19,
+   "cash": 78.34,
    "contributed": 1000
   },
   {
    "d": "2024-01-17",
-   "equity": 995.69,
-   "cash": 107.97,
+   "equity": 966.06,
+   "cash": 78.34,
    "contributed": 1000
   },
   {
    "d": "2024-01-18",
-   "equity": 999.22,
-   "cash": 107.97,
+   "equity": 969.59,
+   "cash": 78.34,
    "contributed": 1000
   },
   {
    "d": "2024-01-19",
-   "equity": 995.77,
-   "cash": 107.97,
+   "equity": 966.14,
+   "cash": 78.34,
    "contributed": 1000
   },
   {
    "d": "2024-01-22",
-   "equity": 998.65,
-   "cash": 107.97,
+   "equity": 969.02,
+   "cash": 78.34,
    "contributed": 1000
   },
   {
    "d": "2024-01-23",
-   "equity": 986.06,
-   "cash": 382.36,
+   "equity": 957.0,
+   "cash": 353.3,
    "contributed": 1000
   },
   {
    "d": "2024-01-24",
-   "equity": 981.53,
-   "cash": 112.35,
+   "equity": 952.47,
+   "cash": 83.29,
    "contributed": 1000
   },
   {
    "d": "2024-01-25",
-   "equity": 983.21,
-   "cash": 112.35,
+   "equity": 954.15,
+   "cash": 83.29,
    "contributed": 1000
   },
   {
    "d": "2024-01-26",
-   "equity": 990.16,
-   "cash": 112.35,
+   "equity": 961.1,
+   "cash": 83.29,
    "contributed": 1000
   },
   {
    "d": "2024-01-29",
-   "equity": 991.21,
-   "cash": 112.35,
+   "equity": 962.15,
+   "cash": 83.29,
    "contributed": 1000
   },
   {
    "d": "2024-01-30",
-   "equity": 992.98,
-   "cash": 112.35,
+   "equity": 963.92,
+   "cash": 83.29,
    "contributed": 1000
   },
   {
    "d": "2024-01-31",
-   "equity": 988.35,
-   "cash": 112.35,
+   "equity": 959.29,
+   "cash": 83.29,
    "contributed": 1000
   },
   {
    "d": "2024-02-01",
-   "equity": 984.69,
-   "cash": 417.75,
+   "equity": 955.63,
+   "cash": 388.69,
    "contributed": 1000
   },
   {
    "d": "2024-02-02",
-   "equity": 989.77,
-   "cash": 228.13,
+   "equity": 960.71,
+   "cash": 199.07,
    "contributed": 1000
   },
   {
    "d": "2024-02-05",
-   "equity": 989.14,
-   "cash": 228.13,
+   "equity": 960.08,
+   "cash": 199.07,
    "contributed": 1000
   },
   {
    "d": "2024-02-06",
-   "equity": 998.49,
-   "cash": 228.13,
+   "equity": 969.43,
+   "cash": 199.07,
    "contributed": 1000
   },
   {
    "d": "2024-02-07",
-   "equity": 993.38,
-   "cash": 228.13,
+   "equity": 964.32,
+   "cash": 199.07,
    "contributed": 1000
   },
   {
    "d": "2024-02-08",
-   "equity": 999.84,
-   "cash": 228.13,
+   "equity": 970.78,
+   "cash": 199.07,
    "contributed": 1000
   },
   {
    "d": "2024-02-09",
-   "equity": 996.72,
-   "cash": 228.13,
+   "equity": 967.66,
+   "cash": 199.07,
    "contributed": 1000
   },
   {
    "d": "2024-02-12",
-   "equity": 995.16,
-   "cash": 526.4,
+   "equity": 966.1,
+   "cash": 497.34,
    "contributed": 1000
   },
   {
    "d": "2024-02-13",
-   "equity": 984.86,
-   "cash": 317.69,
+   "equity": 955.8,
+   "cash": 288.63,
    "contributed": 1000
   },
   {
    "d": "2024-02-14",
-   "equity": 990.18,
-   "cash": 317.69,
+   "equity": 961.12,
+   "cash": 288.63,
    "contributed": 1000
   },
   {
    "d": "2024-02-15",
-   "equity": 999.92,
-   "cash": 516.38,
+   "equity": 970.86,
+   "cash": 487.32,
    "contributed": 1000
   },
   {
    "d": "2024-02-16",
-   "equity": 996.66,
-   "cash": 321.18,
+   "equity": 967.6,
+   "cash": 292.12,
    "contributed": 1000
   },
   {
    "d": "2024-02-19",
-   "equity": 993.83,
-   "cash": 321.18,
+   "equity": 964.77,
+   "cash": 292.12,
    "contributed": 1000
   },
   {
    "d": "2024-02-20",
-   "equity": 990.88,
-   "cash": 321.18,
+   "equity": 961.82,
+   "cash": 292.12,
    "contributed": 1000
   },
   {
    "d": "2024-02-21",
-   "equity": 989.7,
-   "cash": 596.08,
+   "equity": 960.64,
+   "cash": 567.02,
    "contributed": 1000
   },
   {
    "d": "2024-02-22",
-   "equity": 994.87,
-   "cash": 380.42,
+   "equity": 965.81,
+   "cash": 351.36,
    "contributed": 1000
   },
   {
    "d": "2024-02-23",
-   "equity": 1001.19,
-   "cash": 380.42,
+   "equity": 972.13,
+   "cash": 351.36,
    "contributed": 1000
   },
   {
    "d": "2024-02-26",
-   "equity": 989.89,
-   "cash": 380.42,
+   "equity": 960.83,
+   "cash": 351.36,
    "contributed": 1000
   },
   {
    "d": "2024-02-27",
-   "equity": 992.33,
-   "cash": 380.42,
+   "equity": 963.27,
+   "cash": 351.36,
    "contributed": 1000
   },
   {
    "d": "2024-02-28",
-   "equity": 991.54,
-   "cash": 582.79,
+   "equity": 962.48,
+   "cash": 553.73,
    "contributed": 1000
   },
   {
    "d": "2024-02-29",
-   "equity": 986.95,
-   "cash": 251.51,
+   "equity": 957.99,
+   "cash": 255.43,
    "contributed": 1000
   },
   {
    "d": "2024-03-01",
-   "equity": 976.31,
-   "cash": 251.51,
+   "equity": 947.87,
+   "cash": 255.43,
    "contributed": 1000
   },
   {
    "d": "2024-03-04",
-   "equity": 981.5,
-   "cash": 251.51,
+   "equity": 952.8,
+   "cash": 255.43,
    "contributed": 1000
   },
   {
    "d": "2024-03-05",
-   "equity": 980.74,
-   "cash": 251.51,
+   "equity": 951.94,
+   "cash": 255.43,
    "contributed": 1000
   },
   {
    "d": "2024-03-06",
-   "equity": 983.19,
-   "cash": 251.51,
+   "equity": 954.38,
+   "cash": 255.43,
    "contributed": 1000
   },
   {
    "d": "2024-03-07",
-   "equity": 991.57,
-   "cash": 251.51,
+   "equity": 962.39,
+   "cash": 255.43,
    "contributed": 1000
   },
   {
    "d": "2024-03-08",
-   "equity": 993.08,
-   "cash": 251.51,
+   "equity": 963.48,
+   "cash": 255.43,
    "contributed": 1000
   },
   {
    "d": "2024-03-11",
-   "equity": 991.16,
-   "cash": 251.51,
+   "equity": 961.8,
+   "cash": 255.43,
    "contributed": 1000
   },
   {
    "d": "2024-03-12",
-   "equity": 1004.35,
-   "cash": 458.47,
+   "equity": 974.31,
+   "cash": 462.39,
    "contributed": 1000
   },
   {
    "d": "2024-03-13",
-   "equity": 1000.43,
-   "cash": 249.54,
+   "equity": 970.14,
+   "cash": 294.94,
    "contributed": 1000
   },
   {
    "d": "2024-03-14",
-   "equity": 1004.67,
-   "cash": 249.54,
+   "equity": 973.63,
+   "cash": 294.94,
    "contributed": 1000
   },
   {
    "d": "2024-03-15",
-   "equity": 1013.23,
-   "cash": 455.98,
+   "equity": 981.5,
+   "cash": 501.38,
    "contributed": 1000
   },
   {
    "d": "2024-03-18",
-   "equity": 1013.42,
-   "cash": 292.1,
+   "equity": 981.43,
+   "cash": 337.5,
    "contributed": 1000
   },
   {
    "d": "2024-03-19",
-   "equity": 1022.3,
-   "cash": 636.82,
+   "equity": 989.22,
+   "cash": 647.6,
    "contributed": 1000
   },
   {
    "d": "2024-03-20",
-   "equity": 1023.88,
-   "cash": 317.15,
+   "equity": 990.13,
+   "cash": 327.93,
    "contributed": 1000
   },
   {
    "d": "2024-03-21",
-   "equity": 1025.78,
-   "cash": 541.88,
+   "equity": 991.32,
+   "cash": 507.42,
    "contributed": 1000
   },
   {
    "d": "2024-03-22",
-   "equity": 1023.12,
-   "cash": 203.97,
+   "equity": 988.71,
+   "cash": 182.96,
    "contributed": 1000
   },
   {
    "d": "2024-03-25",
-   "equity": 1025.19,
-   "cash": 203.97,
+   "equity": 990.79,
+   "cash": 182.96,
    "contributed": 1000
   },
   {
    "d": "2024-03-26",
-   "equity": 1028.86,
-   "cash": 203.97,
+   "equity": 994.28,
+   "cash": 182.96,
    "contributed": 1000
   },
   {
    "d": "2024-03-27",
-   "equity": 1029.81,
-   "cash": 375.11,
+   "equity": 995.22,
+   "cash": 354.1,
    "contributed": 1000
   },
   {
    "d": "2024-03-28",
-   "equity": 1031.22,
-   "cash": 37.04,
+   "equity": 996.39,
+   "cash": 16.03,
    "contributed": 1000
   },
   {
    "d": "2024-04-02",
-   "equity": 1043.39,
-   "cash": 37.04,
+   "equity": 1008.5,
+   "cash": 16.03,
    "contributed": 1000
   },
   {
    "d": "2024-04-03",
-   "equity": 1049.63,
-   "cash": 386.11,
+   "equity": 1014.6,
+   "cash": 351.08,
    "contributed": 1000
   },
   {
    "d": "2024-04-04",
-   "equity": 1050.35,
-   "cash": 364.41,
+   "equity": 1015.3,
+   "cash": 343.51,
    "contributed": 1000
   },
   {
    "d": "2024-04-05",
-   "equity": 1043.06,
-   "cash": 491.8,
+   "equity": 1008.05,
+   "cash": 470.89,
    "contributed": 1000
   },
   {
    "d": "2024-04-08",
-   "equity": 1046.09,
-   "cash": 491.8,
+   "equity": 1011.05,
+   "cash": 470.89,
    "contributed": 1000
   },
   {
    "d": "2024-04-09",
-   "equity": 1041.78,
-   "cash": 218.16,
+   "equity": 1006.82,
+   "cash": 197.26,
    "contributed": 1000
   },
   {
    "d": "2024-04-10",
-   "equity": 1043.01,
-   "cash": 218.16,
+   "equity": 1008.06,
+   "cash": 197.26,
    "contributed": 1000
   },
   {
    "d": "2024-04-11",
-   "equity": 1031.23,
-   "cash": 559.23,
+   "equity": 996.63,
+   "cash": 524.63,
    "contributed": 1000
   },
   {
    "d": "2024-04-12",
-   "equity": 1031.16,
-   "cash": 243.58,
+   "equity": 996.55,
+   "cash": 208.97,
    "contributed": 1000
   },
   {
    "d": "2024-04-15",
-   "equity": 1024.72,
-   "cash": 243.58,
+   "equity": 990.11,
+   "cash": 208.97,
    "contributed": 1000
   },
   {
    "d": "2024-04-16",
-   "equity": 998.05,
-   "cash": 805.29,
+   "equity": 963.45,
+   "cash": 770.69,
    "contributed": 1000
   },
   {
    "d": "2024-04-17",
-   "equity": 998.45,
-   "cash": 805.29,
+   "equity": 963.85,
+   "cash": 770.69,
    "contributed": 1000
   },
   {
    "d": "2024-04-18",
-   "equity": 1000.57,
-   "cash": 805.29,
+   "equity": 965.97,
+   "cash": 770.69,
    "contributed": 1000
   },
   {
    "d": "2024-04-19",
-   "equity": 996.21,
-   "cash": 805.29,
+   "equity": 961.61,
+   "cash": 770.69,
    "contributed": 1000
   },
   {
    "d": "2024-04-22",
-   "equity": 992.48,
-   "cash": 313.56,
+   "equity": 957.95,
+   "cash": 295.01,
    "contributed": 1000
   },
   {
    "d": "2024-04-23",
-   "equity": 994.12,
-   "cash": 313.56,
+   "equity": 959.55,
+   "cash": 295.01,
    "contributed": 1000
   },
   {
    "d": "2024-04-24",
-   "equity": 1000.43,
-   "cash": 313.56,
+   "equity": 965.79,
+   "cash": 295.01,
    "contributed": 1000
   },
   {
    "d": "2024-04-25",
-   "equity": 996.92,
-   "cash": 313.56,
+   "equity": 962.29,
+   "cash": 295.01,
    "contributed": 1000
   },
   {
    "d": "2024-04-26",
-   "equity": 1001.18,
-   "cash": 313.56,
+   "equity": 966.53,
+   "cash": 295.01,
    "contributed": 1000
   },
   {
    "d": "2024-04-29",
-   "equity": 1009.49,
-   "cash": 313.56,
+   "equity": 974.69,
+   "cash": 295.01,
    "contributed": 1000
   },
   {
    "d": "2024-04-30",
-   "equity": 995.32,
-   "cash": 496.69,
+   "equity": 960.5,
+   "cash": 478.14,
    "contributed": 1000
   },
   {
    "d": "2024-05-02",
-   "equity": 961.09,
-   "cash": 620.13,
+   "equity": 927.52,
+   "cash": 586.56,
    "contributed": 1000
   },
   {
    "d": "2024-05-03",
-   "equity": 956.92,
-   "cash": 359.94,
+   "equity": 923.35,
+   "cash": 326.37,
    "contributed": 1000
   },
   {
    "d": "2024-05-06",
-   "equity": 959.43,
-   "cash": 359.94,
+   "equity": 925.86,
+   "cash": 326.37,
    "contributed": 1000
   },
   {
    "d": "2024-05-07",
-   "equity": 963.05,
-   "cash": 359.94,
+   "equity": 929.48,
+   "cash": 326.37,
    "contributed": 1000
   },
   {
    "d": "2024-05-08",
-   "equity": 964.83,
-   "cash": 359.94,
+   "equity": 931.26,
+   "cash": 326.37,
    "contributed": 1000
   },
   {
    "d": "2024-05-09",
-   "equity": 966.45,
-   "cash": 359.94,
+   "equity": 932.88,
+   "cash": 326.37,
    "contributed": 1000
   },
   {
    "d": "2024-05-10",
-   "equity": 967.28,
-   "cash": 359.94,
+   "equity": 933.71,
+   "cash": 326.37,
    "contributed": 1000
   },
   {
    "d": "2024-05-13",
-   "equity": 966.48,
-   "cash": 359.94,
+   "equity": 932.91,
+   "cash": 326.37,
    "contributed": 1000
   },
   {
    "d": "2024-05-14",
-   "equity": 962.18,
-   "cash": 359.94,
+   "equity": 928.61,
+   "cash": 326.37,
    "contributed": 1000
   },
   {
    "d": "2024-05-15",
-   "equity": 962.37,
-   "cash": 359.94,
+   "equity": 928.8,
+   "cash": 326.37,
    "contributed": 1000
   },
   {
    "d": "2024-05-16",
-   "equity": 956.88,
-   "cash": 539.23,
+   "equity": 923.31,
+   "cash": 505.66,
    "contributed": 1000
   },
   {
    "d": "2024-05-17",
-   "equity": 963.85,
-   "cash": 268.19,
+   "equity": 930.29,
+   "cash": 234.63,
    "contributed": 1000
   },
   {
    "d": "2024-05-20",
-   "equity": 958.3,
-   "cash": 268.19,
+   "equity": 924.74,
+   "cash": 234.63,
    "contributed": 1000
   },
   {
    "d": "2024-05-21",
-   "equity": 948.6,
-   "cash": 684.14,
+   "equity": 915.04,
+   "cash": 650.58,
    "contributed": 1000
   },
   {
    "d": "2024-05-22",
-   "equity": 933.37,
-   "cash": 249.89,
+   "equity": 899.81,
+   "cash": 216.33,
    "contributed": 1000
   },
   {
    "d": "2024-05-23",
-   "equity": 936.66,
-   "cash": 249.89,
+   "equity": 903.1,
+   "cash": 216.33,
    "contributed": 1000
   },
   {
    "d": "2024-05-24",
-   "equity": 934.76,
-   "cash": 249.89,
+   "equity": 901.2,
+   "cash": 216.33,
    "contributed": 1000
   },
   {
    "d": "2024-05-27",
-   "equity": 941.09,
-   "cash": 249.89,
+   "equity": 907.53,
+   "cash": 216.33,
    "contributed": 1000
   },
   {
    "d": "2024-05-28",
-   "equity": 938.87,
-   "cash": 249.89,
+   "equity": 905.31,
+   "cash": 216.33,
    "contributed": 1000
   },
   {
    "d": "2024-05-29",
-   "equity": 934.36,
-   "cash": 249.89,
+   "equity": 900.8,
+   "cash": 216.33,
    "contributed": 1000
   },
   {
    "d": "2024-05-30",
-   "equity": 937.52,
-   "cash": 249.89,
+   "equity": 903.96,
+   "cash": 216.33,
    "contributed": 1000
   },
   {
    "d": "2024-05-31",
-   "equity": 937.31,
-   "cash": 508.31,
+   "equity": 903.75,
+   "cash": 474.75,
    "contributed": 1000
   },
   {
    "d": "2024-06-03",
-   "equity": 936.87,
-   "cash": 262.11,
+   "equity": 903.31,
+   "cash": 228.55,
    "contributed": 1000
   },
   {
    "d": "2024-06-04",
-   "equity": 931.06,
-   "cash": 262.11,
+   "equity": 897.5,
+   "cash": 228.55,
    "contributed": 1000
   },
   {
    "d": "2024-06-05",
-   "equity": 934.41,
-   "cash": 262.11,
+   "equity": 900.85,
+   "cash": 228.55,
    "contributed": 1000
   },
   {
    "d": "2024-06-06",
-   "equity": 934.06,
-   "cash": 262.11,
+   "equity": 900.5,
+   "cash": 228.55,
    "contributed": 1000
   },
   {
    "d": "2024-06-07",
-   "equity": 925.43,
-   "cash": 262.11,
+   "equity": 891.87,
+   "cash": 228.55,
    "contributed": 1000
   },
   {
    "d": "2024-06-10",
-   "equity": 911.79,
-   "cash": 698.99,
+   "equity": 878.23,
+   "cash": 665.43,
    "contributed": 1000
   },
   {
    "d": "2024-06-11",
-   "equity": 901.39,
-   "cash": 674.41,
+   "equity": 867.82,
+   "cash": 640.84,
    "contributed": 1000
   },
   {
    "d": "2024-06-12",
-   "equity": 904.63,
-   "cash": 674.41,
+   "equity": 871.06,
+   "cash": 640.84,
    "contributed": 1000
   },
   {
    "d": "2024-06-13",
-   "equity": 897.97,
-   "cash": 505.63,
+   "equity": 864.4,
+   "cash": 472.06,
    "contributed": 1000
   },
   {
    "d": "2024-06-14",
-   "equity": 882.28,
-   "cash": 882.28,
+   "equity": 848.71,
+   "cash": 848.71,
    "contributed": 1000
   },
   {
    "d": "2024-06-17",
-   "equity": 882.28,
-   "cash": 882.28,
+   "equity": 848.71,
+   "cash": 848.71,
    "contributed": 1000
   },
   {
    "d": "2024-06-18",
-   "equity": 882.28,
-   "cash": 882.28,
+   "equity": 848.71,
+   "cash": 848.71,
    "contributed": 1000
   },
   {
    "d": "2024-06-19",
-   "equity": 882.28,
-   "cash": 882.28,
+   "equity": 848.71,
+   "cash": 848.71,
    "contributed": 1000
   },
   {
    "d": "2024-06-20",
-   "equity": 882.28,
-   "cash": 882.28,
+   "equity": 848.71,
+   "cash": 848.71,
    "contributed": 1000
   },
   {
    "d": "2024-06-21",
-   "equity": 882.28,
-   "cash": 882.28,
+   "equity": 848.71,
+   "cash": 848.71,
    "contributed": 1000
   },
   {
    "d": "2024-06-24",
-   "equity": 882.28,
-   "cash": 882.28,
+   "equity": 848.71,
+   "cash": 848.71,
    "contributed": 1000
   },
   {
    "d": "2024-06-25",
-   "equity": 882.28,
-   "cash": 882.28,
+   "equity": 848.71,
+   "cash": 848.71,
    "contributed": 1000
   },
   {
    "d": "2024-06-26",
-   "equity": 882.28,
-   "cash": 882.28,
+   "equity": 848.71,
+   "cash": 848.71,
    "contributed": 1000
   },
   {
    "d": "2024-06-27",
-   "equity": 882.28,
-   "cash": 882.28,
+   "equity": 848.71,
+   "cash": 848.71,
    "contributed": 1000
   },
   {
    "d": "2024-06-28",
-   "equity": 882.28,
-   "cash": 882.28,
+   "equity": 848.71,
+   "cash": 848.71,
    "contributed": 1000
   },
   {
    "d": "2024-07-01",
-   "equity": 882.28,
-   "cash": 882.28,
+   "equity": 848.71,
+   "cash": 848.71,
    "contributed": 1000
   },
   {
    "d": "2024-07-02",
-   "equity": 877.51,
-   "cash": 696.63,
+   "equity": 843.95,
+   "cash": 663.07,
    "contributed": 1000
   },
   {
    "d": "2024-07-03",
-   "equity": 877.09,
-   "cash": 696.63,
+   "equity": 843.53,
+   "cash": 663.07,
    "contributed": 1000
   },
   {
    "d": "2024-07-04",
-   "equity": 878.63,
-   "cash": 696.63,
+   "equity": 845.07,
+   "cash": 663.07,
    "contributed": 1000
   },
   {
    "d": "2024-07-05",
-   "equity": 875.25,
-   "cash": 497.29,
+   "equity": 841.69,
+   "cash": 463.73,
    "contributed": 1000
   },
   {
    "d": "2024-07-08",
-   "equity": 875.53,
-   "cash": 497.29,
+   "equity": 841.97,
+   "cash": 463.73,
    "contributed": 1000
   },
   {
    "d": "2024-07-09",
-   "equity": 870.05,
-   "cash": 685.99,
+   "equity": 836.48,
+   "cash": 652.42,
    "contributed": 1000
   },
   {
    "d": "2024-07-10",
-   "equity": 873.09,
-   "cash": 685.99,
+   "equity": 839.52,
+   "cash": 652.42,
    "contributed": 1000
   },
   {
    "d": "2024-07-11",
-   "equity": 873.61,
-   "cash": 685.99,
+   "equity": 840.04,
+   "cash": 652.42,
    "contributed": 1000
   },
   {
    "d": "2024-07-12",
-   "equity": 874.0,
-   "cash": 500.2,
+   "equity": 840.43,
+   "cash": 466.63,
    "contributed": 1000
   },
   {
    "d": "2024-07-15",
-   "equity": 864.76,
-   "cash": 264.5,
+   "equity": 832.7,
+   "cash": 307.18,
    "contributed": 1000
   },
   {
    "d": "2024-07-16",
-   "equity": 864.44,
-   "cash": 264.5,
+   "equity": 834.16,
+   "cash": 307.18,
    "contributed": 1000
   },
   {
    "d": "2024-07-17",
-   "equity": 860.44,
-   "cash": 264.5,
+   "equity": 832.42,
+   "cash": 307.18,
    "contributed": 1000
   },
   {
    "d": "2024-07-18",
-   "equity": 856.57,
-   "cash": 487.45,
+   "equity": 833.3,
+   "cash": 307.18,
    "contributed": 1000
   },
   {
    "d": "2024-07-19",
-   "equity": 854.61,
-   "cash": 212.03,
+   "equity": 829.5,
+   "cash": 307.18,
    "contributed": 1000
   },
   {
    "d": "2024-07-22",
-   "equity": 857.44,
-   "cash": 212.03,
+   "equity": 836.16,
+   "cash": 307.18,
    "contributed": 1000
   },
   {
    "d": "2024-07-23",
-   "equity": 855.23,
-   "cash": 212.03,
+   "equity": 835.08,
+   "cash": 307.18,
    "contributed": 1000
   },
   {
    "d": "2024-07-24",
-   "equity": 858.6,
-   "cash": 212.03,
+   "equity": 832.3,
+   "cash": 307.18,
    "contributed": 1000
   },
   {
    "d": "2024-07-25",
-   "equity": 867.7,
-   "cash": 212.03,
+   "equity": 834.49,
+   "cash": 456.11,
    "contributed": 1000
   },
   {
    "d": "2024-07-26",
-   "equity": 868.96,
-   "cash": 212.03,
+   "equity": 837.72,
+   "cash": 350.8,
    "contributed": 1000
   },
   {
    "d": "2024-07-29",
-   "equity": 865.05,
-   "cash": 212.03,
+   "equity": 833.7,
+   "cash": 350.8,
    "contributed": 1000
   },
   {
    "d": "2024-07-30",
-   "equity": 866.05,
-   "cash": 401.21,
+   "equity": 837.2,
+   "cash": 539.98,
    "contributed": 1000
   },
   {
    "d": "2024-07-31",
-   "equity": 860.6,
-   "cash": 136.93,
+   "equity": 832.3,
+   "cash": 275.7,
    "contributed": 1000
   },
   {
    "d": "2024-08-01",
-   "equity": 854.92,
-   "cash": 389.15,
+   "equity": 825.12,
+   "cash": 527.92,
    "contributed": 1000
   },
   {
    "d": "2024-08-02",
-   "equity": 852.4,
-   "cash": 223.64,
+   "equity": 821.44,
+   "cash": 257.41,
    "contributed": 1000
   },
   {
    "d": "2024-08-05",
-   "equity": 839.5,
-   "cash": 223.64,
+   "equity": 809.94,
+   "cash": 257.41,
    "contributed": 1000
   },
   {
    "d": "2024-08-06",
-   "equity": 838.86,
-   "cash": 223.64,
+   "equity": 806.06,
+   "cash": 517.08,
    "contributed": 1000
   },
   {
    "d": "2024-08-07",
-   "equity": 839.34,
-   "cash": 223.64,
+   "equity": 806.1,
+   "cash": 517.08,
    "contributed": 1000
   },
   {
    "d": "2024-08-08",
-   "equity": 838.14,
-   "cash": 223.64,
+   "equity": 802.49,
+   "cash": 273.13,
    "contributed": 1000
   },
   {
    "d": "2024-08-09",
-   "equity": 837.15,
-   "cash": 404.85,
+   "equity": 804.18,
+   "cash": 454.34,
    "contributed": 1000
   },
   {
    "d": "2024-08-12",
-   "equity": 834.26,
-   "cash": 157.69,
+   "equity": 805.1,
+   "cash": 454.34,
    "contributed": 1000
   },
   {
    "d": "2024-08-13",
-   "equity": 837.38,
-   "cash": 157.69,
+   "equity": 806.5,
+   "cash": 454.34,
    "contributed": 1000
   },
   {
    "d": "2024-08-14",
-   "equity": 840.76,
-   "cash": 157.69,
+   "equity": 807.02,
+   "cash": 454.34,
    "contributed": 1000
   },
   {
    "d": "2024-08-15",
-   "equity": 834.2,
-   "cash": 311.81,
+   "equity": 801.46,
+   "cash": 256.48,
    "contributed": 1000
   },
   {
    "d": "2024-08-16",
-   "equity": 835.16,
-   "cash": 419.32,
+   "equity": 806.46,
+   "cash": 256.48,
    "contributed": 1000
   },
   {
    "d": "2024-08-19",
-   "equity": 833.37,
-   "cash": 220.93,
+   "equity": 806.12,
+   "cash": 256.48,
    "contributed": 1000
   },
   {
    "d": "2024-08-20",
-   "equity": 832.95,
-   "cash": 220.93,
+   "equity": 804.34,
+   "cash": 256.48,
    "contributed": 1000
   },
   {
    "d": "2024-08-21",
-   "equity": 833.8,
-   "cash": 220.93,
+   "equity": 805.6,
+   "cash": 256.48,
    "contributed": 1000
   },
   {
    "d": "2024-08-22",
-   "equity": 834.66,
-   "cash": 220.93,
+   "equity": 805.62,
+   "cash": 256.48,
    "contributed": 1000
   },
   {
    "d": "2024-08-23",
-   "equity": 839.52,
-   "cash": 220.93,
+   "equity": 808.17,
+   "cash": 359.33,
    "contributed": 1000
   },
   {
    "d": "2024-08-26",
-   "equity": 841.68,
-   "cash": 220.93,
+   "equity": 809.57,
+   "cash": 134.65,
    "contributed": 1000
   },
   {
    "d": "2024-08-27",
-   "equity": 843.18,
-   "cash": 220.93,
+   "equity": 811.95,
+   "cash": 134.65,
    "contributed": 1000
   },
   {
    "d": "2024-08-28",
-   "equity": 846.04,
-   "cash": 220.93,
+   "equity": 813.03,
+   "cash": 134.65,
    "contributed": 1000
   },
   {
    "d": "2024-08-29",
-   "equity": 847.63,
-   "cash": 220.93,
+   "equity": 819.05,
+   "cash": 134.65,
    "contributed": 1000
   },
   {
    "d": "2024-08-30",
-   "equity": 850.21,
-   "cash": 220.93,
+   "equity": 820.35,
+   "cash": 134.65,
    "contributed": 1000
   },
   {
    "d": "2024-09-02",
-   "equity": 855.76,
-   "cash": 428.43,
+   "equity": 826.09,
+   "cash": 342.87,
    "contributed": 1000
   },
   {
    "d": "2024-09-03",
-   "equity": 850.19,
-   "cash": 217.43,
+   "equity": 820.81,
+   "cash": 131.87,
    "contributed": 1000
   },
   {
    "d": "2024-09-04",
-   "equity": 853.82,
-   "cash": 217.43,
+   "equity": 823.95,
+   "cash": 131.87,
    "contributed": 1000
   },
   {
    "d": "2024-09-05",
-   "equity": 857.35,
-   "cash": 217.43,
+   "equity": 827.02,
+   "cash": 387.2,
    "contributed": 1000
   },
   {
    "d": "2024-09-06",
-   "equity": 856.8,
-   "cash": 217.43,
+   "equity": 819.21,
+   "cash": 165.31,
    "contributed": 1000
   },
   {
    "d": "2024-09-09",
-   "equity": 857.55,
-   "cash": 471.48,
+   "equity": 826.23,
+   "cash": 165.31,
    "contributed": 1000
   },
   {
    "d": "2024-09-10",
-   "equity": 855.84,
-   "cash": 269.68,
+   "equity": 822.67,
+   "cash": 165.31,
    "contributed": 1000
   },
   {
    "d": "2024-09-11",
-   "equity": 854.8,
-   "cash": 269.68,
+   "equity": 822.65,
+   "cash": 165.31,
    "contributed": 1000
   },
   {
    "d": "2024-09-12",
-   "equity": 854.28,
-   "cash": 269.68,
+   "equity": 812.34,
+   "cash": 378.2,
    "contributed": 1000
   },
   {
    "d": "2024-09-13",
-   "equity": 851.5,
-   "cash": 649.9,
+   "equity": 808.95,
+   "cash": 375.55,
    "contributed": 1000
   },
   {
    "d": "2024-09-16",
-   "equity": 849.55,
-   "cash": 141.41,
+   "equity": 808.21,
+   "cash": 121.2,
    "contributed": 1000
   },
   {
    "d": "2024-09-17",
-   "equity": 849.67,
-   "cash": 141.41,
+   "equity": 811.03,
+   "cash": 121.2,
    "contributed": 1000
   },
   {
    "d": "2024-09-18",
-   "equity": 846.98,
-   "cash": 141.41,
+   "equity": 807.16,
+   "cash": 121.2,
    "contributed": 1000
   },
   {
    "d": "2024-09-19",
-   "equity": 853.94,
-   "cash": 141.41,
+   "equity": 824.84,
+   "cash": 357.12,
    "contributed": 1000
   },
   {
    "d": "2024-09-20",
-   "equity": 851.68,
-   "cash": 141.41,
+   "equity": 819.14,
+   "cash": 186.26,
    "contributed": 1000
   },
   {
    "d": "2024-09-23",
-   "equity": 852.03,
-   "cash": 141.41,
+   "equity": 819.86,
+   "cash": 186.26,
    "contributed": 1000
   },
   {
    "d": "2024-09-24",
-   "equity": 845.02,
-   "cash": 335.35,
+   "equity": 821.51,
+   "cash": 186.26,
    "contributed": 1000
   },
   {
    "d": "2024-09-25",
-   "equity": 835.95,
-   "cash": 177.39,
+   "equity": 818.97,
+   "cash": 186.26,
    "contributed": 1000
   },
   {
    "d": "2024-09-26",
-   "equity": 849.67,
-   "cash": 177.39,
+   "equity": 826.75,
+   "cash": 399.55,
    "contributed": 1000
   },
   {
    "d": "2024-09-27",
-   "equity": 850.44,
-   "cash": 177.39,
+   "equity": 828.68,
+   "cash": 228.29,
    "contributed": 1000
   },
   {
    "d": "2024-09-30",
-   "equity": 841.05,
-   "cash": 421.05,
+   "equity": 817.65,
+   "cash": 228.29,
    "contributed": 1000
   },
   {
    "d": "2024-10-01",
-   "equity": 837.55,
-   "cash": 421.05,
+   "equity": 814.14,
+   "cash": 228.29,
    "contributed": 1000
   },
   {
    "d": "2024-10-02",
-   "equity": 834.47,
-   "cash": 421.05,
+   "equity": 810.79,
+   "cash": 228.29,
    "contributed": 1000
   },
   {
    "d": "2024-10-03",
-   "equity": 827.38,
-   "cash": 664.91,
+   "equity": 798.07,
+   "cash": 631.57,
    "contributed": 1000
   },
   {
    "d": "2024-10-04",
-   "equity": 828.36,
-   "cash": 664.91,
+   "equity": 796.57,
+   "cash": 631.57,
    "contributed": 1000
   },
   {
    "d": "2024-10-07",
-   "equity": 827.45,
-   "cash": 664.91,
+   "equity": 796.93,
+   "cash": 631.57,
    "contributed": 1000
   },
   {
    "d": "2024-10-08",
-   "equity": 817.84,
-   "cash": 536.81,
+   "equity": 794.73,
+   "cash": 503.47,
    "contributed": 1000
   },
   {
    "d": "2024-10-09",
-   "equity": 816.95,
-   "cash": 384.43,
+   "equity": 793.79,
+   "cash": 351.09,
    "contributed": 1000
   },
   {
    "d": "2024-10-10",
-   "equity": 816.92,
-   "cash": 384.43,
+   "equity": 790.19,
+   "cash": 351.09,
    "contributed": 1000
   },
   {
    "d": "2024-10-11",
-   "equity": 815.13,
-   "cash": 384.43,
+   "equity": 790.25,
+   "cash": 351.09,
    "contributed": 1000
   },
   {
    "d": "2024-10-14",
-   "equity": 817.05,
-   "cash": 384.43,
+   "equity": 792.21,
+   "cash": 351.09,
    "contributed": 1000
   },
   {
    "d": "2024-10-15",
-   "equity": 807.82,
-   "cash": 503.35,
+   "equity": 785.9,
+   "cash": 470.01,
    "contributed": 1000
   },
   {
    "d": "2024-10-16",
-   "equity": 808.06,
-   "cash": 243.25,
+   "equity": 785.0,
+   "cash": 209.91,
    "contributed": 1000
   },
   {
    "d": "2024-10-17",
-   "equity": 808.37,
-   "cash": 243.25,
+   "equity": 788.92,
+   "cash": 209.91,
    "contributed": 1000
   },
   {
    "d": "2024-10-18",
-   "equity": 808.99,
-   "cash": 243.25,
+   "equity": 787.55,
+   "cash": 209.91,
    "contributed": 1000
   },
   {
    "d": "2024-10-21",
-   "equity": 804.59,
-   "cash": 243.25,
+   "equity": 777.39,
+   "cash": 370.96,
    "contributed": 1000
   },
   {
    "d": "2024-10-22",
-   "equity": 800.51,
-   "cash": 491.39,
+   "equity": 774.11,
+   "cash": 398.21,
    "contributed": 1000
   },
   {
    "d": "2024-10-23",
-   "equity": 793.16,
-   "cash": 420.71,
+   "equity": 769.51,
+   "cash": 185.11,
    "contributed": 1000
   },
   {
    "d": "2024-10-24",
-   "equity": 793.06,
-   "cash": 206.96,
+   "equity": 771.21,
+   "cash": 185.11,
    "contributed": 1000
   },
   {
    "d": "2024-10-25",
-   "equity": 787.46,
-   "cash": 206.96,
+   "equity": 765.61,
+   "cash": 185.11,
    "contributed": 1000
   },
   {
    "d": "2024-10-28",
-   "equity": 788.36,
-   "cash": 206.96,
+   "equity": 766.51,
+   "cash": 185.11,
    "contributed": 1000
   },
   {
    "d": "2024-10-29",
-   "equity": 782.86,
-   "cash": 206.96,
+   "equity": 761.01,
+   "cash": 185.11,
    "contributed": 1000
   },
   {
    "d": "2024-10-30",
-   "equity": 771.86,
-   "cash": 620.81,
+   "equity": 747.8,
+   "cash": 596.75,
    "contributed": 1000
   },
   {
    "d": "2024-10-31",
-   "equity": 768.96,
-   "cash": 620.81,
+   "equity": 744.9,
+   "cash": 596.75,
    "contributed": 1000
   },
   {
    "d": "2024-11-01",
-   "equity": 771.43,
-   "cash": 458.33,
+   "equity": 747.36,
+   "cash": 434.26,
    "contributed": 1000
   },
   {
    "d": "2024-11-04",
-   "equity": 765.76,
-   "cash": 315.84,
+   "equity": 741.69,
+   "cash": 291.77,
    "contributed": 1000
   },
   {
    "d": "2024-11-05",
-   "equity": 768.26,
-   "cash": 315.84,
+   "equity": 744.19,
+   "cash": 291.77,
    "contributed": 1000
   },
   {
    "d": "2024-11-06",
-   "equity": 773.32,
-   "cash": 468.51,
+   "equity": 749.26,
+   "cash": 444.45,
    "contributed": 1000
   },
   {
    "d": "2024-11-07",
-   "equity": 773.34,
-   "cash": 363.8,
+   "equity": 749.27,
+   "cash": 339.73,
    "contributed": 1000
   },
   {
    "d": "2024-11-08",
-   "equity": 768.5,
-   "cash": 363.8,
+   "equity": 744.43,
+   "cash": 339.73,
    "contributed": 1000
   },
   {
    "d": "2024-11-11",
-   "equity": 774.06,
-   "cash": 363.8,
+   "equity": 749.99,
+   "cash": 339.73,
    "contributed": 1000
   },
   {
    "d": "2024-11-12",
-   "equity": 763.39,
-   "cash": 363.8,
+   "equity": 739.32,
+   "cash": 339.73,
    "contributed": 1000
   },
   {
    "d": "2024-11-13",
-   "equity": 759.89,
-   "cash": 363.8,
+   "equity": 735.82,
+   "cash": 339.73,
    "contributed": 1000
   },
   {
    "d": "2024-11-14",
-   "equity": 763.55,
-   "cash": 363.8,
+   "equity": 739.48,
+   "cash": 339.73,
    "contributed": 1000
   },
   {
    "d": "2024-11-15",
-   "equity": 755.85,
-   "cash": 461.15,
+   "equity": 731.78,
+   "cash": 437.08,
    "contributed": 1000
   },
   {
    "d": "2024-11-18",
-   "equity": 757.41,
-   "cash": 369.22,
+   "equity": 733.35,
+   "cash": 345.16,
    "contributed": 1000
   },
   {
    "d": "2024-11-19",
-   "equity": 752.22,
-   "cash": 369.22,
+   "equity": 728.16,
+   "cash": 345.16,
    "contributed": 1000
   },
   {
    "d": "2024-11-20",
-   "equity": 754.0,
-   "cash": 369.22,
+   "equity": 729.94,
+   "cash": 345.16,
    "contributed": 1000
   },
   {
    "d": "2024-11-21",
-   "equity": 756.46,
-   "cash": 369.22,
+   "equity": 732.4,
+   "cash": 345.16,
    "contributed": 1000
   },
   {
    "d": "2024-11-22",
-   "equity": 750.36,
-   "cash": 369.22,
+   "equity": 726.3,
+   "cash": 345.16,
    "contributed": 1000
   },
   {
    "d": "2024-11-25",
-   "equity": 746.86,
-   "cash": 521.06,
+   "equity": 722.8,
+   "cash": 497.0,
    "contributed": 1000
   },
   {
    "d": "2024-11-26",
-   "equity": 741.91,
-   "cash": 413.41,
+   "equity": 717.85,
+   "cash": 389.35,
    "contributed": 1000
   },
   {
    "d": "2024-11-27",
-   "equity": 743.67,
-   "cash": 497.79,
+   "equity": 719.61,
+   "cash": 473.73,
    "contributed": 1000
   },
   {
    "d": "2024-11-28",
-   "equity": 749.03,
-   "cash": 497.79,
+   "equity": 724.97,
+   "cash": 473.73,
    "contributed": 1000
   },
   {
    "d": "2024-11-29",
-   "equity": 749.53,
-   "cash": 341.15,
+   "equity": 725.47,
+   "cash": 317.09,
    "contributed": 1000
   },
   {
    "d": "2024-12-02",
-   "equity": 745.7,
-   "cash": 490.1,
+   "equity": 721.64,
+   "cash": 466.04,
    "contributed": 1000
   },
   {
    "d": "2024-12-03",
-   "equity": 746.76,
-   "cash": 337.8,
+   "equity": 722.7,
+   "cash": 313.74,
    "contributed": 1000
   },
   {
    "d": "2024-12-04",
-   "equity": 751.6,
-   "cash": 337.8,
+   "equity": 727.54,
+   "cash": 313.74,
    "contributed": 1000
   },
   {
    "d": "2024-12-05",
-   "equity": 754.1,
-   "cash": 337.8,
+   "equity": 730.04,
+   "cash": 313.74,
    "contributed": 1000
   },
   {
    "d": "2024-12-06",
-   "equity": 756.12,
-   "cash": 337.8,
+   "equity": 732.06,
+   "cash": 313.74,
    "contributed": 1000
   },
   {
    "d": "2024-12-09",
-   "equity": 754.66,
-   "cash": 337.8,
+   "equity": 730.6,
+   "cash": 313.74,
    "contributed": 1000
   },
   {
    "d": "2024-12-10",
-   "equity": 749.02,
-   "cash": 337.8,
+   "equity": 724.96,
+   "cash": 313.74,
    "contributed": 1000
   },
   {
    "d": "2024-12-11",
-   "equity": 747.37,
-   "cash": 484.03,
+   "equity": 723.31,
+   "cash": 459.97,
    "contributed": 1000
   },
   {
    "d": "2024-12-12",
-   "equity": 747.99,
-   "cash": 269.47,
+   "equity": 723.93,
+   "cash": 245.41,
    "contributed": 1000
   },
   {
    "d": "2024-12-13",
-   "equity": 748.23,
-   "cash": 269.47,
+   "equity": 724.17,
+   "cash": 245.41,
    "contributed": 1000
   },
   {
    "d": "2024-12-16",
-   "equity": 746.47,
-   "cash": 269.47,
+   "equity": 722.41,
+   "cash": 245.41,
    "contributed": 1000
   },
   {
    "d": "2024-12-17",
-   "equity": 744.81,
-   "cash": 269.47,
+   "equity": 720.75,
+   "cash": 245.41,
    "contributed": 1000
   },
   {
    "d": "2024-12-18",
-   "equity": 745.81,
-   "cash": 269.47,
+   "equity": 721.75,
+   "cash": 245.41,
    "contributed": 1000
   },
   {
    "d": "2024-12-19",
-   "equity": 738.55,
-   "cash": 269.47,
+   "equity": 714.49,
+   "cash": 245.41,
    "contributed": 1000
   },
   {
    "d": "2024-12-20",
-   "equity": 734.81,
-   "cash": 472.83,
+   "equity": 710.75,
+   "cash": 448.77,
    "contributed": 1000
   },
   {
    "d": "2024-12-23",
-   "equity": 732.83,
-   "cash": 472.83,
+   "equity": 708.77,
+   "cash": 448.77,
    "contributed": 1000
   },
   {
    "d": "2024-12-24",
-   "equity": 732.76,
-   "cash": 381.14,
+   "equity": 708.7,
+   "cash": 357.08,
    "contributed": 1000
   },
   {
    "d": "2024-12-27",
-   "equity": 730.56,
-   "cash": 285.16,
+   "equity": 706.49,
+   "cash": 261.09,
    "contributed": 1000
   },
   {
    "d": "2024-12-30",
-   "equity": 727.0,
-   "cash": 285.16,
+   "equity": 702.93,
+   "cash": 261.09,
    "contributed": 1000
   },
   {
    "d": "2024-12-31",
-   "equity": 731.28,
-   "cash": 285.16,
+   "equity": 707.21,
+   "cash": 261.09,
    "contributed": 1000
   },
   {
    "d": "2025-01-02",
-   "equity": 734.5,
-   "cash": 285.16,
+   "equity": 710.43,
+   "cash": 261.09,
    "contributed": 1000
   },
   {
    "d": "2025-01-03",
-   "equity": 728.6,
-   "cash": 442.16,
+   "equity": 704.54,
+   "cash": 418.1,
    "contributed": 1000
   },
   {
    "d": "2025-01-06",
-   "equity": 732.69,
-   "cash": 205.38,
+   "equity": 708.63,
+   "cash": 181.32,
    "contributed": 1000
   },
   {
    "d": "2025-01-07",
-   "equity": 737.0,
-   "cash": 205.38,
+   "equity": 712.94,
+   "cash": 181.32,
    "contributed": 1000
   },
   {
    "d": "2025-01-08",
-   "equity": 728.2,
-   "cash": 205.38,
+   "equity": 704.14,
+   "cash": 181.32,
    "contributed": 1000
   },
   {
    "d": "2025-01-09",
-   "equity": 731.5,
-   "cash": 205.38,
+   "equity": 707.44,
+   "cash": 181.32,
    "contributed": 1000
   },
   {
    "d": "2025-01-10",
-   "equity": 727.84,
-   "cash": 205.38,
+   "equity": 703.78,
+   "cash": 181.32,
    "contributed": 1000
   },
   {
    "d": "2025-01-13",
-   "equity": 729.98,
-   "cash": 205.38,
+   "equity": 705.92,
+   "cash": 181.32,
    "contributed": 1000
   },
   {
    "d": "2025-01-14",
-   "equity": 721.9,
-   "cash": 392.78,
+   "equity": 697.84,
+   "cash": 368.72,
    "contributed": 1000
   },
   {
    "d": "2025-01-15",
-   "equity": 724.65,
-   "cash": 198.41,
+   "equity": 700.59,
+   "cash": 174.35,
    "contributed": 1000
   },
   {
    "d": "2025-01-16",
-   "equity": 727.76,
-   "cash": 198.41,
+   "equity": 703.7,
+   "cash": 174.35,
    "contributed": 1000
   },
   {
    "d": "2025-01-17",
-   "equity": 732.87,
-   "cash": 198.41,
+   "equity": 708.81,
+   "cash": 174.35,
    "contributed": 1000
   },
   {
    "d": "2025-01-20",
-   "equity": 730.2,
-   "cash": 198.41,
+   "equity": 706.14,
+   "cash": 174.35,
    "contributed": 1000
   },
   {
    "d": "2025-01-21",
-   "equity": 728.55,
-   "cash": 198.41,
+   "equity": 704.49,
+   "cash": 174.35,
    "contributed": 1000
   },
   {
    "d": "2025-01-22",
-   "equity": 727.51,
-   "cash": 198.41,
+   "equity": 703.45,
+   "cash": 174.35,
    "contributed": 1000
   },
   {
    "d": "2025-01-23",
-   "equity": 727.52,
-   "cash": 198.41,
+   "equity": 703.46,
+   "cash": 174.35,
    "contributed": 1000
   },
   {
    "d": "2025-01-24",
-   "equity": 728.32,
-   "cash": 198.41,
+   "equity": 704.26,
+   "cash": 174.35,
    "contributed": 1000
   },
   {
    "d": "2025-01-27",
-   "equity": 726.17,
-   "cash": 294.96,
+   "equity": 702.11,
+   "cash": 270.9,
    "contributed": 1000
   },
   {
    "d": "2025-01-28",
-   "equity": 730.21,
-   "cash": 93.72,
+   "equity": 706.15,
+   "cash": 69.66,
    "contributed": 1000
   },
   {
    "d": "2025-01-29",
-   "equity": 730.67,
-   "cash": 93.72,
+   "equity": 706.61,
+   "cash": 69.66,
    "contributed": 1000
   },
   {
    "d": "2025-01-30",
-   "equity": 736.53,
-   "cash": 93.72,
+   "equity": 712.47,
+   "cash": 69.66,
    "contributed": 1000
   },
   {
    "d": "2025-01-31",
-   "equity": 738.52,
-   "cash": 93.72,
+   "equity": 714.46,
+   "cash": 69.66,
    "contributed": 1000
   },
   {
    "d": "2025-02-03",
-   "equity": 732.2,
-   "cash": 330.9,
+   "equity": 708.14,
+   "cash": 306.84,
    "contributed": 1000
   },
   {
    "d": "2025-02-04",
-   "equity": 729.97,
-   "cash": 170.04,
+   "equity": 705.91,
+   "cash": 145.98,
    "contributed": 1000
   },
   {
    "d": "2025-02-05",
-   "equity": 732.77,
-   "cash": 376.48,
+   "equity": 708.71,
+   "cash": 352.42,
    "contributed": 1000
   },
   {
    "d": "2025-02-06",
-   "equity": 728.3,
-   "cash": 266.49,
+   "equity": 704.24,
+   "cash": 242.43,
    "contributed": 1000
   },
   {
    "d": "2025-02-07",
-   "equity": 731.54,
-   "cash": 266.49,
+   "equity": 707.48,
+   "cash": 242.43,
    "contributed": 1000
   },
   {
    "d": "2025-02-10",
-   "equity": 731.46,
-   "cash": 266.49,
+   "equity": 707.4,
+   "cash": 242.43,
    "contributed": 1000
   },
   {
    "d": "2025-02-11",
-   "equity": 733.14,
-   "cash": 266.49,
+   "equity": 709.08,
+   "cash": 242.43,
    "contributed": 1000
   },
   {
    "d": "2025-02-12",
-   "equity": 734.04,
-   "cash": 266.49,
+   "equity": 709.98,
+   "cash": 242.43,
    "contributed": 1000
   },
   {
    "d": "2025-02-13",
-   "equity": 734.77,
-   "cash": 266.49,
+   "equity": 710.71,
+   "cash": 242.43,
    "contributed": 1000
   },
   {
    "d": "2025-02-14",
-   "equity": 738.97,
-   "cash": 266.49,
+   "equity": 714.91,
+   "cash": 242.43,
    "contributed": 1000
   },
   {
    "d": "2025-02-17",
-   "equity": 745.22,
-   "cash": 435.01,
+   "equity": 721.15,
+   "cash": 410.94,
    "contributed": 1000
   },
   {
    "d": "2025-02-18",
-   "equity": 742.48,
-   "cash": 335.29,
+   "equity": 718.41,
+   "cash": 311.22,
    "contributed": 1000
   },
   {
    "d": "2025-02-19",
-   "equity": 736.71,
-   "cash": 427.32,
+   "equity": 712.65,
+   "cash": 403.26,
    "contributed": 1000
   },
   {
    "d": "2025-02-20",
-   "equity": 732.38,
-   "cash": 287.98,
+   "equity": 708.48,
+   "cash": 383.98,
    "contributed": 1000
   },
   {
    "d": "2025-02-21",
-   "equity": 729.2,
-   "cash": 178.76,
+   "equity": 706.2,
+   "cash": 274.76,
    "contributed": 1000
   },
   {
    "d": "2025-02-24",
-   "equity": 727.88,
-   "cash": 386.56,
+   "equity": 706.08,
+   "cash": 482.56,
    "contributed": 1000
   },
   {
    "d": "2025-02-25",
-   "equity": 723.72,
-   "cash": 175.14,
+   "equity": 701.32,
+   "cash": 271.14,
    "contributed": 1000
   },
   {
    "d": "2025-02-26",
-   "equity": 723.11,
-   "cash": 274.83,
+   "equity": 698.71,
+   "cash": 370.83,
    "contributed": 1000
   },
   {
    "d": "2025-02-27",
-   "equity": 718.93,
-   "cash": 235.88,
+   "equity": 693.31,
+   "cash": 347.85,
    "contributed": 1000
   },
   {
    "d": "2025-02-28",
-   "equity": 716.1,
-   "cash": 40.39,
+   "equity": 691.28,
+   "cash": 249.36,
    "contributed": 1000
   },
   {
    "d": "2025-03-03",
-   "equity": 720.94,
-   "cash": 40.39,
+   "equity": 694.48,
+   "cash": 249.36,
    "contributed": 1000
   },
   {
    "d": "2025-03-04",
-   "equity": 711.83,
-   "cash": 40.39,
+   "equity": 687.78,
+   "cash": 249.36,
    "contributed": 1000
   },
   {
    "d": "2025-03-05",
-   "equity": 739.73,
-   "cash": 246.33,
+   "equity": 704.09,
+   "cash": 351.57,
    "contributed": 1000
   },
   {
    "d": "2025-03-06",
-   "equity": 743.0,
-   "cash": 138.25,
+   "equity": 708.07,
+   "cash": 243.5,
    "contributed": 1000
   },
   {
    "d": "2025-03-07",
-   "equity": 739.73,
-   "cash": 138.25,
+   "equity": 705.3,
+   "cash": 243.5,
    "contributed": 1000
   },
   {
    "d": "2025-03-10",
-   "equity": 730.65,
-   "cash": 138.25,
+   "equity": 696.7,
+   "cash": 243.5,
    "contributed": 1000
   },
   {
    "d": "2025-03-11",
-   "equity": 727.48,
-   "cash": 238.36,
+   "equity": 692.92,
+   "cash": 343.61,
    "contributed": 1000
   },
   {
    "d": "2025-03-12",
-   "equity": 730.83,
-   "cash": 238.36,
+   "equity": 695.18,
+   "cash": 343.61,
    "contributed": 1000
   },
   {
    "d": "2025-03-13",
-   "equity": 728.37,
-   "cash": 81.4,
+   "equity": 692.66,
+   "cash": 186.65,
    "contributed": 1000
   },
   {
    "d": "2025-03-14",
-   "equity": 733.82,
-   "cash": 81.4,
+   "equity": 696.73,
+   "cash": 186.65,
    "contributed": 1000
   },
   {
    "d": "2025-03-17",
-   "equity": 739.69,
-   "cash": 334.48,
+   "equity": 701.11,
+   "cash": 312.44,
    "contributed": 1000
   },
   {
    "d": "2025-03-18",
-   "equity": 743.1,
-   "cash": 393.2,
+   "equity": 704.13,
+   "cash": 385.94,
    "contributed": 1000
   },
   {
    "d": "2025-03-19",
-   "equity": 741.67,
-   "cash": 311.43,
+   "equity": 702.74,
+   "cash": 304.17,
    "contributed": 1000
   },
   {
    "d": "2025-03-20",
-   "equity": 737.8,
-   "cash": 311.43,
+   "equity": 699.08,
+   "cash": 304.17,
    "contributed": 1000
   },
   {
    "d": "2025-03-21",
-   "equity": 737.41,
-   "cash": 311.43,
+   "equity": 698.78,
+   "cash": 304.17,
    "contributed": 1000
   },
   {
    "d": "2025-03-24",
-   "equity": 738.18,
-   "cash": 311.43,
+   "equity": 699.42,
+   "cash": 304.17,
    "contributed": 1000
   },
   {
    "d": "2025-03-25",
-   "equity": 744.55,
-   "cash": 311.43,
+   "equity": 705.46,
+   "cash": 304.17,
    "contributed": 1000
   },
   {
    "d": "2025-03-26",
-   "equity": 742.81,
-   "cash": 311.43,
+   "equity": 703.76,
+   "cash": 304.17,
    "contributed": 1000
   },
   {
    "d": "2025-03-27",
-   "equity": 744.1,
-   "cash": 311.43,
+   "equity": 704.74,
+   "cash": 304.17,
    "contributed": 1000
   },
   {
    "d": "2025-03-28",
-   "equity": 742.84,
-   "cash": 311.43,
+   "equity": 703.43,
+   "cash": 304.17,
    "contributed": 1000
   },
   {
    "d": "2025-03-31",
-   "equity": 736.44,
-   "cash": 311.43,
+   "equity": 697.43,
+   "cash": 304.17,
    "contributed": 1000
   },
   {
    "d": "2025-04-01",
-   "equity": 744.2,
-   "cash": 311.43,
+   "equity": 704.56,
+   "cash": 304.17,
    "contributed": 1000
   },
   {
    "d": "2025-04-02",
-   "equity": 746.62,
-   "cash": 311.43,
+   "equity": 706.72,
+   "cash": 304.17,
    "contributed": 1000
   },
   {
    "d": "2025-04-03",
-   "equity": 739.73,
-   "cash": 385.21,
+   "equity": 699.87,
+   "cash": 377.95,
    "contributed": 1000
   },
   {
    "d": "2025-04-04",
-   "equity": 706.59,
-   "cash": 521.97,
+   "equity": 669.29,
+   "cash": 515.44,
    "contributed": 1000
   },
   {
    "d": "2025-04-07",
-   "equity": 685.99,
-   "cash": 685.99,
+   "equity": 651.87,
+   "cash": 651.87,
    "contributed": 1000
   },
   {
    "d": "2025-04-08",
-   "equity": 685.99,
-   "cash": 685.99,
+   "equity": 651.87,
+   "cash": 651.87,
    "contributed": 1000
   },
   {
    "d": "2025-04-09",
-   "equity": 685.99,
-   "cash": 685.99,
+   "equity": 651.87,
+   "cash": 651.87,
    "contributed": 1000
   },
   {
    "d": "2025-04-10",
-   "equity": 685.99,
-   "cash": 685.99,
+   "equity": 651.87,
+   "cash": 651.87,
    "contributed": 1000
   },
   {
    "d": "2025-04-11",
-   "equity": 685.99,
-   "cash": 685.99,
+   "equity": 651.87,
+   "cash": 651.87,
    "contributed": 1000
   },
   {
    "d": "2025-04-14",
-   "equity": 685.99,
-   "cash": 685.99,
+   "equity": 651.87,
+   "cash": 651.87,
    "contributed": 1000
   },
   {
    "d": "2025-04-15",
-   "equity": 685.99,
-   "cash": 685.99,
+   "equity": 651.87,
+   "cash": 651.87,
    "contributed": 1000
   },
   {
    "d": "2025-04-16",
-   "equity": 685.99,
-   "cash": 685.99,
+   "equity": 651.87,
+   "cash": 651.87,
    "contributed": 1000
   },
   {
    "d": "2025-04-17",
-   "equity": 682.16,
-   "cash": 358.02,
+   "equity": 647.99,
+   "cash": 336.43,
    "contributed": 1000
   },
   {
    "d": "2025-04-22",
-   "equity": 684.63,
-   "cash": 358.02,
+   "equity": 650.29,
+   "cash": 336.43,
    "contributed": 1000
   },
   {
    "d": "2025-04-23",
-   "equity": 684.46,
-   "cash": 358.02,
+   "equity": 650.21,
+   "cash": 336.43,
    "contributed": 1000
   },
   {
    "d": "2025-04-24",
-   "equity": 686.24,
-   "cash": 358.02,
+   "equity": 651.94,
+   "cash": 336.43,
    "contributed": 1000
   },
   {
    "d": "2025-04-25",
-   "equity": 681.74,
-   "cash": 358.02,
+   "equity": 647.82,
+   "cash": 336.43,
    "contributed": 1000
   },
   {
    "d": "2025-04-28",
-   "equity": 683.44,
-   "cash": 358.02,
+   "equity": 649.46,
+   "cash": 336.43,
    "contributed": 1000
   },
   {
    "d": "2025-04-29",
-   "equity": 685.8,
-   "cash": 358.02,
+   "equity": 651.67,
+   "cash": 336.43,
    "contributed": 1000
   },
   {
    "d": "2025-04-30",
-   "equity": 690.72,
-   "cash": 358.02,
+   "equity": 656.34,
+   "cash": 336.43,
    "contributed": 1000
   },
   {
    "d": "2025-05-02",
-   "equity": 691.51,
-   "cash": 358.02,
+   "equity": 657.24,
+   "cash": 336.43,
    "contributed": 1000
   },
   {
    "d": "2025-05-05",
-   "equity": 686.03,
-   "cash": 358.02,
+   "equity": 651.74,
+   "cash": 336.43,
    "contributed": 1000
   },
   {
    "d": "2025-05-06",
-   "equity": 687.8,
-   "cash": 358.02,
+   "equity": 653.37,
+   "cash": 336.43,
    "contributed": 1000
   },
   {
    "d": "2025-05-07",
-   "equity": 687.35,
-   "cash": 358.02,
+   "equity": 652.94,
+   "cash": 336.43,
    "contributed": 1000
   },
   {
    "d": "2025-05-08",
-   "equity": 683.89,
-   "cash": 358.02,
+   "equity": 649.7,
+   "cash": 336.43,
    "contributed": 1000
   },
   {
    "d": "2025-05-09",
-   "equity": 684.88,
-   "cash": 358.02,
+   "equity": 650.64,
+   "cash": 336.43,
    "contributed": 1000
   },
   {
    "d": "2025-05-12",
-   "equity": 678.36,
-   "cash": 358.02,
+   "equity": 644.39,
+   "cash": 336.43,
    "contributed": 1000
   },
   {
    "d": "2025-05-13",
-   "equity": 676.44,
-   "cash": 358.02,
+   "equity": 642.54,
+   "cash": 336.43,
    "contributed": 1000
   },
   {
    "d": "2025-05-14",
-   "equity": 680.57,
-   "cash": 358.02,
+   "equity": 646.62,
+   "cash": 336.43,
    "contributed": 1000
   },
   {
    "d": "2025-05-15",
-   "equity": 685.72,
-   "cash": 358.02,
+   "equity": 651.54,
+   "cash": 336.43,
    "contributed": 1000
   },
   {
    "d": "2025-05-16",
-   "equity": 688.66,
-   "cash": 358.02,
+   "equity": 654.33,
+   "cash": 336.43,
    "contributed": 1000
   },
   {
    "d": "2025-05-19",
-   "equity": 690.08,
-   "cash": 358.02,
+   "equity": 655.7,
+   "cash": 336.43,
    "contributed": 1000
   },
   {
    "d": "2025-05-20",
-   "equity": 692.91,
-   "cash": 692.91,
+   "equity": 658.05,
+   "cash": 658.05,
    "contributed": 1000
   },
   {
    "d": "2025-05-21",
-   "equity": 688.12,
-   "cash": 51.79,
+   "equity": 653.21,
+   "cash": 44.99,
    "contributed": 1000
   },
   {
    "d": "2025-05-22",
-   "equity": 689.71,
-   "cash": 51.79,
+   "equity": 654.67,
+   "cash": 44.99,
    "contributed": 1000
   },
   {
    "d": "2025-05-23",
-   "equity": 684.15,
-   "cash": 51.79,
+   "equity": 649.41,
+   "cash": 44.99,
    "contributed": 1000
   },
   {
    "d": "2025-05-26",
-   "equity": 685.67,
-   "cash": 51.79,
+   "equity": 651.0,
+   "cash": 44.99,
    "contributed": 1000
   },
   {
    "d": "2025-05-27",
-   "equity": 683.02,
-   "cash": 51.79,
+   "equity": 648.47,
+   "cash": 44.99,
    "contributed": 1000
   },
   {
    "d": "2025-05-28",
-   "equity": 681.78,
-   "cash": 51.79,
+   "equity": 647.41,
+   "cash": 44.99,
    "contributed": 1000
   },
   {
    "d": "2025-05-29",
-   "equity": 677.91,
-   "cash": 263.93,
+   "equity": 643.72,
+   "cash": 242.89,
    "contributed": 1000
   },
   {
    "d": "2025-05-30",
-   "equity": 673.97,
-   "cash": 178.27,
+   "equity": 639.8,
+   "cash": 157.23,
    "contributed": 1000
   },
   {
    "d": "2025-06-02",
-   "equity": 673.53,
-   "cash": 178.27,
+   "equity": 639.29,
+   "cash": 157.23,
    "contributed": 1000
   },
   {
    "d": "2025-06-03",
-   "equity": 657.29,
-   "cash": 575.17,
+   "equity": 623.46,
+   "cash": 541.34,
    "contributed": 1000
   },
   {
    "d": "2025-06-04",
-   "equity": 653.7,
-   "cash": 360.87,
+   "equity": 620.08,
+   "cash": 369.6,
    "contributed": 1000
   },
   {
    "d": "2025-06-05",
-   "equity": 655.04,
-   "cash": 259.78,
+   "equity": 620.97,
+   "cash": 293.4,
    "contributed": 1000
   },
   {
    "d": "2025-06-06",
-   "equity": 655.81,
-   "cash": 259.78,
+   "equity": 621.67,
+   "cash": 293.4,
    "contributed": 1000
   },
   {
    "d": "2025-06-09",
-   "equity": 657.79,
-   "cash": 259.78,
+   "equity": 623.26,
+   "cash": 293.4,
    "contributed": 1000
   },
   {
    "d": "2025-06-10",
-   "equity": 659.78,
-   "cash": 259.78,
+   "equity": 625.03,
+   "cash": 293.4,
    "contributed": 1000
   },
   {
    "d": "2025-06-11",
-   "equity": 660.08,
-   "cash": 259.78,
+   "equity": 625.13,
+   "cash": 293.4,
    "contributed": 1000
   },
   {
    "d": "2025-06-12",
-   "equity": 655.86,
-   "cash": 259.78,
+   "equity": 621.76,
+   "cash": 293.4,
    "contributed": 1000
   },
   {
    "d": "2025-06-13",
-   "equity": 649.88,
-   "cash": 464.68,
+   "equity": 616.63,
+   "cash": 457.02,
    "contributed": 1000
   },
   {
    "d": "2025-06-16",
-   "equity": 648.18,
-   "cash": 244.29,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-06-17",
-   "equity": 639.42,
-   "cash": 455.42,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-06-18",
-   "equity": 633.52,
-   "cash": 285.74,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-06-19",
-   "equity": 631.14,
-   "cash": 285.74,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-06-20",
-   "equity": 630.5,
-   "cash": 285.74,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-06-23",
-   "equity": 627.14,
-   "cash": 364.34,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-06-24",
-   "equity": 619.64,
-   "cash": 516.66,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-06-25",
-   "equity": 617.64,
-   "cash": 516.66,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-06-26",
-   "equity": 619.92,
-   "cash": 516.66,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-06-27",
-   "equity": 617.14,
-   "cash": 406.42,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-06-30",
-   "equity": 614.43,
-   "cash": 289.71,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-07-01",
-   "equity": 608.12,
-   "cash": 289.71,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-07-02",
-   "equity": 620.85,
-   "cash": 289.71,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-07-03",
-   "equity": 621.96,
-   "cash": 397.95,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-07-04",
-   "equity": 617.24,
-   "cash": 287.36,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-07-07",
-   "equity": 620.07,
-   "cash": 287.36,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-07-08",
-   "equity": 623.34,
-   "cash": 287.36,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-07-09",
-   "equity": 623.83,
-   "cash": 287.36,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-07-10",
-   "equity": 632.3,
-   "cash": 287.36,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-07-11",
-   "equity": 629.45,
-   "cash": 287.36,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-07-14",
-   "equity": 625.13,
-   "cash": 287.36,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-07-15",
-   "equity": 625.92,
-   "cash": 287.36,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-07-16",
-   "equity": 618.41,
-   "cash": 287.36,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-07-17",
-   "equity": 632.45,
-   "cash": 287.36,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-07-18",
-   "equity": 632.84,
-   "cash": 409.0,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-07-21",
-   "equity": 636.64,
-   "cash": 254.22,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-07-22",
-   "equity": 633.66,
-   "cash": 254.22,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-07-23",
-   "equity": 625.92,
-   "cash": 401.48,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-07-24",
-   "equity": 608.73,
-   "cash": 296.29,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-07-25",
-   "equity": 612.01,
-   "cash": 275.57,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-07-28",
-   "equity": 597.48,
-   "cash": 103.79,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-07-29",
-   "equity": 598.02,
-   "cash": 103.79,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-07-30",
-   "equity": 595.63,
-   "cash": 265.87,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-07-31",
-   "equity": 580.54,
-   "cash": 302.14,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-08-01",
-   "equity": 573.94,
-   "cash": 189.14,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-08-04",
-   "equity": 577.9,
-   "cash": 189.14,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-08-05",
-   "equity": 576.98,
-   "cash": 189.14,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-08-06",
-   "equity": 573.06,
-   "cash": 189.14,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-08-07",
-   "equity": 576.54,
-   "cash": 189.14,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-08-08",
-   "equity": 580.98,
-   "cash": 189.14,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-08-11",
-   "equity": 578.54,
-   "cash": 189.14,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-08-12",
-   "equity": 580.98,
-   "cash": 189.14,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-08-13",
-   "equity": 581.22,
-   "cash": 189.14,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-08-14",
-   "equity": 584.58,
-   "cash": 189.14,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-08-15",
-   "equity": 586.14,
-   "cash": 189.14,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-08-18",
-   "equity": 582.74,
-   "cash": 189.14,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-08-19",
-   "equity": 585.86,
-   "cash": 189.14,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-08-20",
-   "equity": 590.66,
-   "cash": 189.14,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-08-21",
-   "equity": 588.54,
-   "cash": 189.14,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-08-22",
-   "equity": 586.46,
-   "cash": 324.3,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-08-25",
-   "equity": 578.05,
-   "cash": 158.71,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-08-26",
-   "equity": 564.29,
-   "cash": 420.21,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-08-27",
-   "equity": 563.65,
-   "cash": 420.21,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-08-28",
-   "equity": 560.72,
-   "cash": 560.72,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-08-29",
-   "equity": 560.72,
-   "cash": 560.72,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-09-01",
-   "equity": 560.72,
-   "cash": 560.72,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-09-02",
-   "equity": 560.72,
-   "cash": 560.72,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-09-03",
-   "equity": 560.72,
-   "cash": 560.72,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-09-04",
-   "equity": 560.72,
-   "cash": 560.72,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-09-05",
-   "equity": 559.06,
-   "cash": 408.9,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-09-08",
-   "equity": 558.34,
-   "cash": 408.9,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-09-09",
-   "equity": 553.56,
-   "cash": 185.72,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-09-10",
-   "equity": 554.08,
-   "cash": 185.72,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-09-11",
-   "equity": 555.99,
-   "cash": 185.72,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-09-12",
-   "equity": 557.26,
-   "cash": 185.72,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-09-15",
-   "equity": 556.6,
-   "cash": 185.72,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-09-16",
-   "equity": 552.33,
-   "cash": 266.12,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-09-17",
-   "equity": 548.94,
-   "cash": 159.14,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-09-18",
-   "equity": 551.93,
-   "cash": 159.14,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-09-19",
-   "equity": 552.87,
-   "cash": 159.14,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-09-22",
-   "equity": 549.07,
-   "cash": 303.01,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-09-23",
-   "equity": 548.72,
-   "cash": 352.55,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-09-24",
-   "equity": 546.53,
-   "cash": 277.64,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-09-25",
-   "equity": 547.37,
-   "cash": 277.64,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-09-26",
-   "equity": 547.62,
-   "cash": 277.64,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-09-29",
-   "equity": 547.7,
-   "cash": 277.64,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-09-30",
-   "equity": 545.33,
-   "cash": 277.64,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-10-01",
-   "equity": 551.51,
-   "cash": 277.64,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-10-02",
-   "equity": 555.6,
-   "cash": 277.64,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-10-03",
-   "equity": 558.56,
-   "cash": 277.64,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-10-06",
-   "equity": 556.26,
-   "cash": 376.08,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-10-07",
-   "equity": 557.79,
-   "cash": 300.65,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-10-08",
-   "equity": 555.71,
-   "cash": 300.65,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-10-09",
-   "equity": 554.06,
-   "cash": 300.65,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-10-10",
-   "equity": 544.05,
-   "cash": 300.65,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-10-13",
-   "equity": 548.34,
-   "cash": 300.65,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-10-14",
-   "equity": 541.7,
-   "cash": 367.52,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-10-15",
-   "equity": 538.98,
-   "cash": 310.28,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-10-16",
-   "equity": 543.33,
-   "cash": 226.82,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-10-17",
-   "equity": 541.06,
-   "cash": 226.82,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-10-20",
-   "equity": 543.62,
-   "cash": 226.82,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-10-21",
-   "equity": 544.31,
-   "cash": 226.82,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-10-22",
-   "equity": 539.93,
-   "cash": 301.75,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-10-23",
-   "equity": 540.68,
-   "cash": 208.18,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-10-24",
-   "equity": 538.58,
-   "cash": 208.18,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-10-27",
-   "equity": 536.8,
-   "cash": 208.18,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-10-28",
-   "equity": 538.24,
-   "cash": 208.18,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-10-29",
-   "equity": 539.58,
-   "cash": 208.18,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-10-30",
-   "equity": 540.26,
-   "cash": 208.18,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-10-31",
-   "equity": 538.48,
-   "cash": 208.18,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-11-03",
-   "equity": 536.09,
-   "cash": 457.49,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-11-04",
-   "equity": 531.56,
-   "cash": 217.35,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-11-05",
-   "equity": 530.23,
-   "cash": 42.75,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-11-06",
-   "equity": 512.66,
-   "cash": 171.94,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-11-07",
-   "equity": 507.59,
-   "cash": 338.23,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-11-10",
-   "equity": 507.67,
-   "cash": 338.23,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-11-11",
-   "equity": 504.98,
-   "cash": 184.72,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-11-12",
-   "equity": 509.59,
-   "cash": 356.89,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-11-13",
-   "equity": 508.7,
-   "cash": 224.42,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-11-14",
-   "equity": 506.12,
-   "cash": 224.42,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-11-17",
-   "equity": 506.94,
-   "cash": 224.42,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-11-18",
-   "equity": 502.3,
-   "cash": 224.42,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-11-19",
-   "equity": 498.2,
-   "cash": 311.9,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-11-20",
-   "equity": 496.58,
-   "cash": 196.44,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-11-21",
-   "equity": 495.15,
-   "cash": 196.44,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-11-24",
-   "equity": 496.78,
-   "cash": 196.44,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-11-25",
-   "equity": 500.79,
-   "cash": 196.44,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-11-26",
-   "equity": 503.97,
-   "cash": 196.44,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-11-27",
-   "equity": 506.24,
-   "cash": 196.44,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-11-28",
-   "equity": 506.78,
-   "cash": 196.44,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-12-01",
-   "equity": 506.26,
-   "cash": 196.44,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-12-02",
-   "equity": 506.41,
-   "cash": 315.63,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-12-03",
-   "equity": 503.07,
-   "cash": 161.93,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-12-04",
-   "equity": 506.01,
-   "cash": 161.93,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-12-05",
-   "equity": 503.09,
-   "cash": 161.93,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-12-08",
-   "equity": 506.67,
-   "cash": 161.93,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-12-09",
-   "equity": 507.64,
-   "cash": 223.3,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-12-10",
-   "equity": 503.85,
-   "cash": 144.22,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-12-11",
-   "equity": 505.61,
-   "cash": 271.42,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-12-12",
-   "equity": 501.88,
-   "cash": 99.71,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-12-15",
-   "equity": 504.73,
-   "cash": 99.71,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-12-16",
-   "equity": 505.93,
-   "cash": 99.71,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-12-17",
-   "equity": 508.55,
-   "cash": 99.71,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-12-18",
-   "equity": 508.86,
-   "cash": 99.71,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-12-19",
-   "equity": 511.09,
-   "cash": 99.71,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-12-22",
-   "equity": 509.38,
-   "cash": 99.71,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-12-23",
-   "equity": 507.94,
-   "cash": 99.71,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-12-24",
-   "equity": 507.59,
-   "cash": 99.71,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-12-29",
-   "equity": 507.23,
-   "cash": 99.71,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-12-30",
-   "equity": 509.93,
-   "cash": 99.71,
-   "contributed": 1000
-  },
-  {
-   "d": "2025-12-31",
-   "equity": 509.21,
-   "cash": 99.71,
-   "contributed": 1000
-  },
-  {
-   "d": "2026-01-02",
-   "equity": 514.66,
-   "cash": 99.71,
-   "contributed": 1000
-  },
-  {
-   "d": "2026-01-05",
-   "equity": 510.45,
-   "cash": 257.88,
-   "contributed": 1000
-  },
-  {
-   "d": "2026-01-06",
-   "equity": 507.62,
-   "cash": 188.75,
-   "contributed": 1000
-  },
-  {
-   "d": "2026-01-07",
-   "equity": 509.41,
-   "cash": 188.75,
-   "contributed": 1000
-  },
-  {
-   "d": "2026-01-08",
-   "equity": 512.55,
-   "cash": 188.75,
-   "contributed": 1000
-  },
-  {
-   "d": "2026-01-09",
-   "equity": 512.06,
-   "cash": 271.84,
-   "contributed": 1000
-  },
-  {
-   "d": "2026-01-12",
-   "equity": 513.21,
-   "cash": 183.65,
-   "contributed": 1000
-  },
-  {
-   "d": "2026-01-13",
-   "equity": 508.7,
-   "cash": 254.88,
-   "contributed": 1000
-  },
-  {
-   "d": "2026-01-14",
-   "equity": 503.72,
-   "cash": 344.72,
-   "contributed": 1000
-  },
-  {
-   "d": "2026-01-15",
-   "equity": 502.43,
-   "cash": 229.11,
-   "contributed": 1000
-  },
-  {
-   "d": "2026-01-16",
-   "equity": 502.04,
-   "cash": 229.11,
-   "contributed": 1000
-  },
-  {
-   "d": "2026-01-19",
-   "equity": 500.1,
-   "cash": 229.11,
-   "contributed": 1000
-  },
-  {
-   "d": "2026-01-20",
-   "equity": 499.69,
-   "cash": 229.11,
-   "contributed": 1000
-  },
-  {
-   "d": "2026-01-21",
-   "equity": 500.39,
-   "cash": 229.11,
-   "contributed": 1000
-  },
-  {
-   "d": "2026-01-22",
-   "equity": 503.3,
-   "cash": 229.11,
-   "contributed": 1000
-  },
-  {
-   "d": "2026-01-23",
-   "equity": 503.93,
-   "cash": 229.11,
-   "contributed": 1000
-  },
-  {
-   "d": "2026-01-26",
-   "equity": 506.31,
-   "cash": 229.11,
-   "contributed": 1000
-  },
-  {
-   "d": "2026-01-27",
-   "equity": 509.18,
-   "cash": 229.11,
-   "contributed": 1000
-  },
-  {
-   "d": "2026-01-28",
-   "equity": 510.12,
-   "cash": 229.11,
-   "contributed": 1000
-  },
-  {
-   "d": "2026-01-29",
-   "equity": 508.0,
-   "cash": 417.96,
-   "contributed": 1000
-  },
-  {
-   "d": "2026-01-30",
-   "equity": 508.16,
-   "cash": 144.06,
-   "contributed": 1000
-  },
-  {
-   "d": "2026-02-02",
-   "equity": 508.06,
-   "cash": 144.06,
-   "contributed": 1000
-  },
-  {
-   "d": "2026-02-03",
-   "equity": 512.56,
-   "cash": 235.82,
-   "contributed": 1000
-  },
-  {
-   "d": "2026-02-04",
-   "equity": 518.89,
-   "cash": 104.25,
-   "contributed": 1000
-  },
-  {
-   "d": "2026-02-05",
-   "equity": 512.77,
-   "cash": 104.25,
-   "contributed": 1000
-  },
-  {
-   "d": "2026-02-06",
-   "equity": 515.53,
-   "cash": 104.25,
-   "contributed": 1000
-  },
-  {
-   "d": "2026-02-09",
-   "equity": 517.31,
-   "cash": 104.25,
-   "contributed": 1000
-  },
-  {
-   "d": "2026-02-10",
-   "equity": 516.53,
-   "cash": 104.25,
-   "contributed": 1000
-  },
-  {
-   "d": "2026-02-11",
-   "equity": 519.29,
-   "cash": 261.37,
-   "contributed": 1000
-  },
-  {
-   "d": "2026-02-12",
-   "equity": 526.34,
-   "cash": 405.21,
-   "contributed": 1000
-  },
-  {
-   "d": "2026-02-13",
-   "equity": 523.73,
-   "cash": 219.55,
-   "contributed": 1000
-  },
-  {
-   "d": "2026-02-16",
-   "equity": 526.1,
-   "cash": 219.55,
-   "contributed": 1000
-  },
-  {
-   "d": "2026-02-17",
-   "equity": 526.55,
-   "cash": 321.74,
-   "contributed": 1000
-  },
-  {
-   "d": "2026-02-18",
-   "equity": 518.08,
-   "cash": 214.77,
-   "contributed": 1000
-  },
-  {
-   "d": "2026-02-19",
-   "equity": 528.49,
-   "cash": 214.77,
-   "contributed": 1000
-  },
-  {
-   "d": "2026-02-20",
-   "equity": 530.26,
-   "cash": 214.77,
-   "contributed": 1000
-  },
-  {
-   "d": "2026-02-23",
-   "equity": 527.34,
-   "cash": 214.77,
-   "contributed": 1000
-  },
-  {
-   "d": "2026-02-24",
-   "equity": 529.63,
-   "cash": 214.77,
-   "contributed": 1000
-  },
-  {
-   "d": "2026-02-25",
-   "equity": 523.57,
-   "cash": 293.17,
-   "contributed": 1000
-  },
-  {
-   "d": "2026-02-26",
-   "equity": 522.15,
-   "cash": 174.9,
-   "contributed": 1000
-  },
-  {
-   "d": "2026-02-27",
-   "equity": 524.1,
-   "cash": 174.9,
-   "contributed": 1000
-  },
-  {
-   "d": "2026-03-02",
-   "equity": 513.11,
-   "cash": 285.07,
-   "contributed": 1000
-  },
-  {
-   "d": "2026-03-03",
-   "equity": 505.42,
-   "cash": 312.65,
-   "contributed": 1000
-  },
-  {
-   "d": "2026-03-04",
-   "equity": 501.6,
-   "cash": 378.09,
-   "contributed": 1000
-  },
-  {
-   "d": "2026-03-05",
-   "equity": 500.97,
-   "cash": 378.09,
-   "contributed": 1000
-  },
-  {
-   "d": "2026-03-06",
-   "equity": 500.41,
-   "cash": 378.09,
-   "contributed": 1000
-  },
-  {
-   "d": "2026-03-09",
-   "equity": 497.96,
-   "cash": 378.09,
-   "contributed": 1000
-  },
-  {
-   "d": "2026-03-10",
-   "equity": 498.1,
-   "cash": 378.09,
-   "contributed": 1000
-  },
-  {
-   "d": "2026-03-11",
-   "equity": 496.22,
-   "cash": 347.62,
-   "contributed": 1000
-  },
-  {
-   "d": "2026-03-12",
-   "equity": 493.82,
-   "cash": 394.46,
-   "contributed": 1000
-  },
-  {
-   "d": "2026-03-13",
-   "equity": 495.4,
-   "cash": 394.46,
-   "contributed": 1000
-  },
-  {
-   "d": "2026-03-16",
-   "equity": 496.24,
-   "cash": 394.46,
-   "contributed": 1000
-  },
-  {
-   "d": "2026-03-17",
-   "equity": 498.18,
-   "cash": 394.46,
-   "contributed": 1000
-  },
-  {
-   "d": "2026-03-18",
-   "equity": 498.99,
-   "cash": 394.46,
-   "contributed": 1000
-  },
-  {
-   "d": "2026-03-19",
-   "equity": 497.95,
-   "cash": 470.15,
-   "contributed": 1000
-  },
-  {
-   "d": "2026-03-20",
-   "equity": 494.2,
-   "cash": 390.32,
-   "contributed": 1000
-  },
-  {
-   "d": "2026-03-23",
-   "equity": 486.83,
-   "cash": 486.83,
-   "contributed": 1000
-  },
-  {
-   "d": "2026-03-24",
-   "equity": 486.83,
-   "cash": 486.83,
-   "contributed": 1000
-  },
-  {
-   "d": "2026-03-25",
-   "equity": 486.83,
-   "cash": 486.83,
-   "contributed": 1000
-  },
-  {
-   "d": "2026-03-26",
-   "equity": 486.83,
-   "cash": 486.83,
-   "contributed": 1000
-  },
-  {
-   "d": "2026-03-27",
-   "equity": 484.97,
-   "cash": 406.48,
-   "contributed": 1000
-  },
-  {
-   "d": "2026-03-30",
-   "equity": 487.5,
-   "cash": 406.48,
-   "contributed": 1000
-  },
-  {
-   "d": "2026-03-31",
-   "equity": 487.39,
-   "cash": 406.48,
-   "contributed": 1000
-  },
-  {
-   "d": "2026-04-01",
-   "equity": 479.81,
-   "cash": 207.62,
-   "contributed": 1000
-  },
-  {
-   "d": "2026-04-02",
-   "equity": 482.99,
-   "cash": 207.62,
-   "contributed": 1000
-  },
-  {
-   "d": "2026-04-07",
-   "equity": 479.67,
-   "cash": 207.62,
-   "contributed": 1000
-  },
-  {
-   "d": "2026-04-08",
-   "equity": 474.32,
-   "cash": 280.08,
-   "contributed": 1000
-  },
-  {
-   "d": "2026-04-09",
-   "equity": 470.31,
-   "cash": 294.18,
-   "contributed": 1000
-  },
-  {
-   "d": "2026-04-10",
-   "equity": 469.37,
-   "cash": 222.69,
-   "contributed": 1000
-  },
-  {
-   "d": "2026-04-13",
-   "equity": 468.39,
-   "cash": 222.69,
-   "contributed": 1000
-  },
-  {
-   "d": "2026-04-14",
-   "equity": 471.82,
-   "cash": 222.69,
-   "contributed": 1000
-  },
-  {
-   "d": "2026-04-15",
-   "equity": 473.83,
-   "cash": 222.69,
-   "contributed": 1000
-  },
-  {
-   "d": "2026-04-16",
-   "equity": 473.49,
-   "cash": 222.69,
-   "contributed": 1000
-  },
-  {
-   "d": "2026-04-17",
-   "equity": 474.68,
-   "cash": 222.69,
-   "contributed": 1000
-  },
-  {
-   "d": "2026-04-20",
-   "equity": 474.63,
-   "cash": 222.69,
-   "contributed": 1000
-  },
-  {
-   "d": "2026-04-21",
-   "equity": 473.22,
-   "cash": 222.69,
-   "contributed": 1000
-  },
-  {
-   "d": "2026-04-22",
-   "equity": 473.43,
-   "cash": 222.69,
-   "contributed": 1000
-  },
-  {
-   "d": "2026-04-23",
-   "equity": 470.73,
-   "cash": 222.69,
-   "contributed": 1000
-  },
-  {
-   "d": "2026-04-24",
-   "equity": 469.28,
-   "cash": 222.69,
-   "contributed": 1000
-  },
-  {
-   "d": "2026-04-27",
-   "equity": 470.3,
-   "cash": 222.69,
-   "contributed": 1000
-  },
-  {
-   "d": "2026-04-28",
-   "equity": 470.86,
-   "cash": 222.69,
-   "contributed": 1000
-  },
-  {
-   "d": "2026-04-29",
-   "equity": 468.67,
-   "cash": 222.69,
-   "contributed": 1000
-  },
-  {
-   "d": "2026-04-30",
-   "equity": 470.29,
-   "cash": 279.76,
-   "contributed": 1000
-  },
-  {
-   "d": "2026-05-04",
-   "equity": 463.86,
-   "cash": 346.24,
-   "contributed": 1000
-  },
-  {
-   "d": "2026-05-05",
-   "equity": 466.38,
-   "cash": 346.24,
-   "contributed": 1000
-  },
-  {
-   "d": "2026-05-06",
-   "equity": 465.84,
-   "cash": 285.63,
-   "contributed": 1000
-  },
-  {
-   "d": "2026-05-07",
-   "equity": 465.3,
-   "cash": 285.63,
-   "contributed": 1000
-  },
-  {
-   "d": "2026-05-08",
-   "equity": 464.94,
-   "cash": 285.63,
-   "contributed": 1000
-  },
-  {
-   "d": "2026-05-11",
-   "equity": 461.9,
-   "cash": 353.35,
-   "contributed": 1000
-  },
-  {
-   "d": "2026-05-12",
-   "equity": 457.19,
-   "cash": 260.04,
-   "contributed": 1000
-  },
-  {
-   "d": "2026-05-13",
-   "equity": 461.83,
-   "cash": 260.04,
-   "contributed": 1000
-  },
-  {
-   "d": "2026-05-14",
-   "equity": 465.28,
-   "cash": 313.76,
-   "contributed": 1000
-  },
-  {
-   "d": "2026-05-15",
-   "equity": 461.54,
-   "cash": 258.44,
-   "contributed": 1000
-  },
-  {
-   "d": "2026-05-18",
-   "equity": 462.09,
-   "cash": 258.44,
-   "contributed": 1000
-  },
-  {
-   "d": "2026-05-19",
-   "equity": 464.24,
-   "cash": 258.44,
-   "contributed": 1000
-  },
-  {
-   "d": "2026-05-20",
-   "equity": 466.08,
-   "cash": 258.44,
-   "contributed": 1000
-  },
-  {
-   "d": "2026-05-21",
-   "equity": 464.56,
-   "cash": 258.44,
-   "contributed": 1000
-  },
-  {
-   "d": "2026-05-22",
-   "equity": 467.2,
-   "cash": 258.44,
-   "contributed": 1000
-  },
-  {
-   "d": "2026-05-25",
-   "equity": 469.33,
-   "cash": 258.44,
-   "contributed": 1000
-  },
-  {
-   "d": "2026-05-26",
-   "equity": 467.53,
-   "cash": 258.44,
-   "contributed": 1000
-  },
-  {
-   "d": "2026-05-27",
-   "equity": 466.7,
-   "cash": 258.44,
-   "contributed": 1000
-  },
-  {
-   "d": "2026-05-28",
-   "equity": 461.85,
-   "cash": 312.14,
-   "contributed": 1000
-  },
-  {
-   "d": "2026-05-29",
-   "equity": 459.38,
-   "cash": 263.36,
-   "contributed": 1000
-  },
-  {
-   "d": "2026-06-01",
-   "equity": 458.15,
-   "cash": 263.36,
-   "contributed": 1000
-  },
-  {
-   "d": "2026-06-02",
-   "equity": 458.82,
-   "cash": 263.36,
-   "contributed": 1000
-  },
-  {
-   "d": "2026-06-03",
-   "equity": 458.81,
-   "cash": 263.36,
-   "contributed": 1000
-  },
-  {
-   "d": "2026-06-04",
-   "equity": 458.81,
-   "cash": 263.36,
-   "contributed": 1000
-  },
-  {
-   "d": "2026-06-05",
-   "equity": 453.57,
-   "cash": 348.96,
-   "contributed": 1000
-  },
-  {
-   "d": "2026-06-08",
-   "equity": 449.72,
-   "cash": 295.61,
-   "contributed": 1000
-  },
-  {
-   "d": "2026-06-09",
-   "equity": 448.34,
-   "cash": 295.61,
-   "contributed": 1000
-  },
-  {
-   "d": "2026-06-10",
-   "equity": 447.26,
-   "cash": 227.87,
-   "contributed": 1000
-  },
-  {
-   "d": "2026-06-11",
-   "equity": 447.83,
-   "cash": 227.87,
-   "contributed": 1000
-  },
-  {
-   "d": "2026-06-12",
-   "equity": 453.54,
-   "cash": 286.94,
-   "contributed": 1000
-  },
-  {
-   "d": "2026-06-15",
-   "equity": 452.32,
-   "cash": 186.47,
-   "contributed": 1000
-  },
-  {
-   "d": "2026-06-16",
-   "equity": 453.85,
-   "cash": 186.47,
-   "contributed": 1000
-  },
-  {
-   "d": "2026-06-17",
-   "equity": 453.43,
-   "cash": 186.47,
-   "contributed": 1000
-  },
-  {
-   "d": "2026-06-18",
-   "equity": 453.47,
-   "cash": 186.47,
-   "contributed": 1000
-  },
-  {
-   "d": "2026-06-19",
-   "equity": 453.16,
-   "cash": 186.47,
-   "contributed": 1000
-  },
-  {
-   "d": "2026-06-22",
-   "equity": 455.06,
-   "cash": 186.47,
-   "contributed": 1000
-  },
-  {
-   "d": "2026-06-23",
-   "equity": 453.54,
-   "cash": 186.47,
-   "contributed": 1000
-  },
-  {
-   "d": "2026-06-24",
-   "equity": 458.18,
-   "cash": 186.47,
-   "contributed": 1000
-  },
-  {
-   "d": "2026-06-25",
-   "equity": 461.12,
-   "cash": 186.47,
-   "contributed": 1000
-  },
-  {
-   "d": "2026-06-26",
-   "equity": 459.08,
+   "equity": 615.05,
    "cash": 256.53,
    "contributed": 1000
   },
   {
+   "d": "2025-06-17",
+   "equity": 607.09,
+   "cash": 448.33,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-06-18",
+   "equity": 602.51,
+   "cash": 334.71,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-06-19",
+   "equity": 600.27,
+   "cash": 334.71,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-06-20",
+   "equity": 599.91,
+   "cash": 334.71,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-06-23",
+   "equity": 596.84,
+   "cash": 413.31,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-06-24",
+   "equity": 591.59,
+   "cash": 514.36,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-06-25",
+   "equity": 590.09,
+   "cash": 514.36,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-06-26",
+   "equity": 591.8,
+   "cash": 514.36,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-06-27",
+   "equity": 589.1,
+   "cash": 404.12,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-06-30",
+   "equity": 586.19,
+   "cash": 287.41,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-07-01",
+   "equity": 580.34,
+   "cash": 287.41,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-07-02",
+   "equity": 591.72,
+   "cash": 287.41,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-07-03",
+   "equity": 592.23,
+   "cash": 368.22,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-07-04",
+   "equity": 587.5,
+   "cash": 257.62,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-07-07",
+   "equity": 590.33,
+   "cash": 257.62,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-07-08",
+   "equity": 593.6,
+   "cash": 257.62,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-07-09",
+   "equity": 594.09,
+   "cash": 257.62,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-07-10",
+   "equity": 602.56,
+   "cash": 257.62,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-07-11",
+   "equity": 599.71,
+   "cash": 257.62,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-07-14",
+   "equity": 595.39,
+   "cash": 257.62,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-07-15",
+   "equity": 596.18,
+   "cash": 257.62,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-07-16",
+   "equity": 588.67,
+   "cash": 257.62,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-07-17",
+   "equity": 602.71,
+   "cash": 257.62,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-07-18",
+   "equity": 603.1,
+   "cash": 379.26,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-07-21",
+   "equity": 606.9,
+   "cash": 224.48,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-07-22",
+   "equity": 603.92,
+   "cash": 224.48,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-07-23",
+   "equity": 596.18,
+   "cash": 371.74,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-07-24",
+   "equity": 579.0,
+   "cash": 266.56,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-07-25",
+   "equity": 582.27,
+   "cash": 245.83,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-07-28",
+   "equity": 568.15,
+   "cash": 87.15,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-07-29",
+   "equity": 568.73,
+   "cash": 87.15,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-07-30",
+   "equity": 566.41,
+   "cash": 236.65,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-07-31",
+   "equity": 551.32,
+   "cash": 272.92,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-08-01",
+   "equity": 544.72,
+   "cash": 159.92,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-08-04",
+   "equity": 548.68,
+   "cash": 159.92,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-08-05",
+   "equity": 547.76,
+   "cash": 159.92,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-08-06",
+   "equity": 543.84,
+   "cash": 159.92,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-08-07",
+   "equity": 547.32,
+   "cash": 159.92,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-08-08",
+   "equity": 551.76,
+   "cash": 159.92,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-08-11",
+   "equity": 549.32,
+   "cash": 159.92,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-08-12",
+   "equity": 551.76,
+   "cash": 159.92,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-08-13",
+   "equity": 552.0,
+   "cash": 159.92,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-08-14",
+   "equity": 555.36,
+   "cash": 159.92,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-08-15",
+   "equity": 556.92,
+   "cash": 159.92,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-08-18",
+   "equity": 553.52,
+   "cash": 159.92,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-08-19",
+   "equity": 556.64,
+   "cash": 159.92,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-08-20",
+   "equity": 561.44,
+   "cash": 159.92,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-08-21",
+   "equity": 559.32,
+   "cash": 159.92,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-08-22",
+   "equity": 557.23,
+   "cash": 295.07,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-08-25",
+   "equity": 548.83,
+   "cash": 129.49,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-08-26",
+   "equity": 535.07,
+   "cash": 390.99,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-08-27",
+   "equity": 534.43,
+   "cash": 390.99,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-08-28",
+   "equity": 531.5,
+   "cash": 531.5,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-08-29",
+   "equity": 531.5,
+   "cash": 531.5,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-09-01",
+   "equity": 531.5,
+   "cash": 531.5,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-09-02",
+   "equity": 531.5,
+   "cash": 531.5,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-09-03",
+   "equity": 531.5,
+   "cash": 531.5,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-09-04",
+   "equity": 531.5,
+   "cash": 531.5,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-09-05",
+   "equity": 529.84,
+   "cash": 379.68,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-09-08",
+   "equity": 529.12,
+   "cash": 379.68,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-09-09",
+   "equity": 524.33,
+   "cash": 156.49,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-09-10",
+   "equity": 524.85,
+   "cash": 156.49,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-09-11",
+   "equity": 526.76,
+   "cash": 156.49,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-09-12",
+   "equity": 528.03,
+   "cash": 156.49,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-09-15",
+   "equity": 527.37,
+   "cash": 156.49,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-09-16",
+   "equity": 523.1,
+   "cash": 236.89,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-09-17",
+   "equity": 519.73,
+   "cash": 165.08,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-09-18",
+   "equity": 522.61,
+   "cash": 165.08,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-09-19",
+   "equity": 523.44,
+   "cash": 165.08,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-09-22",
+   "equity": 520.19,
+   "cash": 308.95,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-09-23",
+   "equity": 519.86,
+   "cash": 358.49,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-09-24",
+   "equity": 518.08,
+   "cash": 283.57,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-09-25",
+   "equity": 518.35,
+   "cash": 283.57,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-09-26",
+   "equity": 518.81,
+   "cash": 283.57,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-09-29",
+   "equity": 518.88,
+   "cash": 283.57,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-09-30",
+   "equity": 516.46,
+   "cash": 283.57,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-10-01",
+   "equity": 522.44,
+   "cash": 283.57,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-10-02",
+   "equity": 525.78,
+   "cash": 283.57,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-10-03",
+   "equity": 528.71,
+   "cash": 283.57,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-10-06",
+   "equity": 526.99,
+   "cash": 382.01,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-10-07",
+   "equity": 527.37,
+   "cash": 315.83,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-10-08",
+   "equity": 526.08,
+   "cash": 315.83,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-10-09",
+   "equity": 524.86,
+   "cash": 315.83,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-10-10",
+   "equity": 516.33,
+   "cash": 315.83,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-10-13",
+   "equity": 520.35,
+   "cash": 315.83,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-10-14",
+   "equity": 514.7,
+   "cash": 374.15,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-10-15",
+   "equity": 512.18,
+   "cash": 283.48,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-10-16",
+   "equity": 516.53,
+   "cash": 200.01,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-10-17",
+   "equity": 514.25,
+   "cash": 200.01,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-10-20",
+   "equity": 516.81,
+   "cash": 200.01,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-10-21",
+   "equity": 517.5,
+   "cash": 200.01,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-10-22",
+   "equity": 513.13,
+   "cash": 274.95,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-10-23",
+   "equity": 513.87,
+   "cash": 181.37,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-10-24",
+   "equity": 511.77,
+   "cash": 181.37,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-10-27",
+   "equity": 509.99,
+   "cash": 181.37,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-10-28",
+   "equity": 511.43,
+   "cash": 181.37,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-10-29",
+   "equity": 512.77,
+   "cash": 181.37,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-10-30",
+   "equity": 513.45,
+   "cash": 181.37,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-10-31",
+   "equity": 511.67,
+   "cash": 181.37,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-11-03",
+   "equity": 509.29,
+   "cash": 430.69,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-11-04",
+   "equity": 507.27,
+   "cash": 340.71,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-11-05",
+   "equity": 506.46,
+   "cash": 194.96,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-11-06",
+   "equity": 507.36,
+   "cash": 194.96,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-11-07",
+   "equity": 502.65,
+   "cash": 333.29,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-11-10",
+   "equity": 502.73,
+   "cash": 333.29,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-11-11",
+   "equity": 500.04,
+   "cash": 179.78,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-11-12",
+   "equity": 504.65,
+   "cash": 351.95,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-11-13",
+   "equity": 503.77,
+   "cash": 219.49,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-11-14",
+   "equity": 501.19,
+   "cash": 219.49,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-11-17",
+   "equity": 502.01,
+   "cash": 219.49,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-11-18",
+   "equity": 497.37,
+   "cash": 219.49,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-11-19",
+   "equity": 493.26,
+   "cash": 306.96,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-11-20",
+   "equity": 491.64,
+   "cash": 191.5,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-11-21",
+   "equity": 490.21,
+   "cash": 191.5,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-11-24",
+   "equity": 491.84,
+   "cash": 191.5,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-11-25",
+   "equity": 495.85,
+   "cash": 191.5,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-11-26",
+   "equity": 499.03,
+   "cash": 191.5,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-11-27",
+   "equity": 501.3,
+   "cash": 191.5,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-11-28",
+   "equity": 501.84,
+   "cash": 191.5,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-12-01",
+   "equity": 501.32,
+   "cash": 191.5,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-12-02",
+   "equity": 501.47,
+   "cash": 310.69,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-12-03",
+   "equity": 498.13,
+   "cash": 156.99,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-12-04",
+   "equity": 501.07,
+   "cash": 156.99,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-12-05",
+   "equity": 498.15,
+   "cash": 156.99,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-12-08",
+   "equity": 501.73,
+   "cash": 156.99,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-12-09",
+   "equity": 502.7,
+   "cash": 218.36,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-12-10",
+   "equity": 498.91,
+   "cash": 139.28,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-12-11",
+   "equity": 500.67,
+   "cash": 266.48,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-12-12",
+   "equity": 496.96,
+   "cash": 108.96,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-12-15",
+   "equity": 499.68,
+   "cash": 108.96,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-12-16",
+   "equity": 500.83,
+   "cash": 108.96,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-12-17",
+   "equity": 503.45,
+   "cash": 108.96,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-12-18",
+   "equity": 503.78,
+   "cash": 108.96,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-12-19",
+   "equity": 505.98,
+   "cash": 108.96,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-12-22",
+   "equity": 504.34,
+   "cash": 108.96,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-12-23",
+   "equity": 503.07,
+   "cash": 108.96,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-12-24",
+   "equity": 502.72,
+   "cash": 108.96,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-12-29",
+   "equity": 502.29,
+   "cash": 108.96,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-12-30",
+   "equity": 504.96,
+   "cash": 108.96,
+   "contributed": 1000
+  },
+  {
+   "d": "2025-12-31",
+   "equity": 504.23,
+   "cash": 108.96,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-01-02",
+   "equity": 509.5,
+   "cash": 108.96,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-01-05",
+   "equity": 505.48,
+   "cash": 267.13,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-01-06",
+   "equity": 502.74,
+   "cash": 198.0,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-01-07",
+   "equity": 504.33,
+   "cash": 198.0,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-01-08",
+   "equity": 507.43,
+   "cash": 198.0,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-01-09",
+   "equity": 507.06,
+   "cash": 281.08,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-01-12",
+   "equity": 508.22,
+   "cash": 192.9,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-01-13",
+   "equity": 504.04,
+   "cash": 264.13,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-01-14",
+   "equity": 499.18,
+   "cash": 340.18,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-01-15",
+   "equity": 497.89,
+   "cash": 224.57,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-01-16",
+   "equity": 497.5,
+   "cash": 224.57,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-01-19",
+   "equity": 495.56,
+   "cash": 224.57,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-01-20",
+   "equity": 495.15,
+   "cash": 224.57,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-01-21",
+   "equity": 495.85,
+   "cash": 224.57,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-01-22",
+   "equity": 498.76,
+   "cash": 224.57,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-01-23",
+   "equity": 499.39,
+   "cash": 224.57,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-01-26",
+   "equity": 501.77,
+   "cash": 224.57,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-01-27",
+   "equity": 504.64,
+   "cash": 224.57,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-01-28",
+   "equity": 505.58,
+   "cash": 224.57,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-01-29",
+   "equity": 503.45,
+   "cash": 413.41,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-01-30",
+   "equity": 503.62,
+   "cash": 139.52,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-02-02",
+   "equity": 503.52,
+   "cash": 139.52,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-02-03",
+   "equity": 508.01,
+   "cash": 231.27,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-02-04",
+   "equity": 514.35,
+   "cash": 99.71,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-02-05",
+   "equity": 508.23,
+   "cash": 99.71,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-02-06",
+   "equity": 510.99,
+   "cash": 99.71,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-02-09",
+   "equity": 512.77,
+   "cash": 99.71,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-02-10",
+   "equity": 511.99,
+   "cash": 99.71,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-02-11",
+   "equity": 514.75,
+   "cash": 256.83,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-02-12",
+   "equity": 521.8,
+   "cash": 400.66,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-02-13",
+   "equity": 519.19,
+   "cash": 215.0,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-02-16",
+   "equity": 521.56,
+   "cash": 215.0,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-02-17",
+   "equity": 522.0,
+   "cash": 317.19,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-02-18",
+   "equity": 513.53,
+   "cash": 210.22,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-02-19",
+   "equity": 523.94,
+   "cash": 210.22,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-02-20",
+   "equity": 525.71,
+   "cash": 210.22,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-02-23",
+   "equity": 522.79,
+   "cash": 210.22,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-02-24",
+   "equity": 525.08,
+   "cash": 210.22,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-02-25",
+   "equity": 519.02,
+   "cash": 288.62,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-02-26",
+   "equity": 517.61,
+   "cash": 170.36,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-02-27",
+   "equity": 519.56,
+   "cash": 170.36,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-03-02",
+   "equity": 508.56,
+   "cash": 280.52,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-03-03",
+   "equity": 500.87,
+   "cash": 308.1,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-03-04",
+   "equity": 497.06,
+   "cash": 373.54,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-03-05",
+   "equity": 496.43,
+   "cash": 373.54,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-03-06",
+   "equity": 495.87,
+   "cash": 373.54,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-03-09",
+   "equity": 493.42,
+   "cash": 373.54,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-03-10",
+   "equity": 493.56,
+   "cash": 373.54,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-03-11",
+   "equity": 491.67,
+   "cash": 343.07,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-03-12",
+   "equity": 489.27,
+   "cash": 389.91,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-03-13",
+   "equity": 490.86,
+   "cash": 389.91,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-03-16",
+   "equity": 491.69,
+   "cash": 389.91,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-03-17",
+   "equity": 493.63,
+   "cash": 389.91,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-03-18",
+   "equity": 494.45,
+   "cash": 389.91,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-03-19",
+   "equity": 493.4,
+   "cash": 465.6,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-03-20",
+   "equity": 489.65,
+   "cash": 385.77,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-03-23",
+   "equity": 482.29,
+   "cash": 482.29,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-03-24",
+   "equity": 482.29,
+   "cash": 482.29,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-03-25",
+   "equity": 482.29,
+   "cash": 482.29,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-03-26",
+   "equity": 482.29,
+   "cash": 482.29,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-03-27",
+   "equity": 480.42,
+   "cash": 401.93,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-03-30",
+   "equity": 482.95,
+   "cash": 401.93,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-03-31",
+   "equity": 482.84,
+   "cash": 401.93,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-04-01",
+   "equity": 475.26,
+   "cash": 203.07,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-04-02",
+   "equity": 478.44,
+   "cash": 203.07,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-04-07",
+   "equity": 475.12,
+   "cash": 203.07,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-04-08",
+   "equity": 469.77,
+   "cash": 275.54,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-04-09",
+   "equity": 465.77,
+   "cash": 289.64,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-04-10",
+   "equity": 464.82,
+   "cash": 218.14,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-04-13",
+   "equity": 463.84,
+   "cash": 218.14,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-04-14",
+   "equity": 467.28,
+   "cash": 218.14,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-04-15",
+   "equity": 469.29,
+   "cash": 218.14,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-04-16",
+   "equity": 468.95,
+   "cash": 218.14,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-04-17",
+   "equity": 470.13,
+   "cash": 218.14,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-04-20",
+   "equity": 470.08,
+   "cash": 218.14,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-04-21",
+   "equity": 468.67,
+   "cash": 218.14,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-04-22",
+   "equity": 468.88,
+   "cash": 218.14,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-04-23",
+   "equity": 466.18,
+   "cash": 218.14,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-04-24",
+   "equity": 464.74,
+   "cash": 218.14,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-04-27",
+   "equity": 465.76,
+   "cash": 218.14,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-04-28",
+   "equity": 466.32,
+   "cash": 218.14,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-04-29",
+   "equity": 464.12,
+   "cash": 218.14,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-04-30",
+   "equity": 465.74,
+   "cash": 275.21,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-05-04",
+   "equity": 459.32,
+   "cash": 341.69,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-05-05",
+   "equity": 461.83,
+   "cash": 341.69,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-05-06",
+   "equity": 461.29,
+   "cash": 281.08,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-05-07",
+   "equity": 460.75,
+   "cash": 281.08,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-05-08",
+   "equity": 460.39,
+   "cash": 281.08,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-05-11",
+   "equity": 457.35,
+   "cash": 348.81,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-05-12",
+   "equity": 452.64,
+   "cash": 255.49,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-05-13",
+   "equity": 457.28,
+   "cash": 255.49,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-05-14",
+   "equity": 460.74,
+   "cash": 309.22,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-05-15",
+   "equity": 456.99,
+   "cash": 253.89,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-05-18",
+   "equity": 457.54,
+   "cash": 253.89,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-05-19",
+   "equity": 459.69,
+   "cash": 253.89,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-05-20",
+   "equity": 461.54,
+   "cash": 253.89,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-05-21",
+   "equity": 460.01,
+   "cash": 253.89,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-05-22",
+   "equity": 462.66,
+   "cash": 253.89,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-05-25",
+   "equity": 464.78,
+   "cash": 253.89,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-05-26",
+   "equity": 462.99,
+   "cash": 253.89,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-05-27",
+   "equity": 462.15,
+   "cash": 253.89,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-05-28",
+   "equity": 457.3,
+   "cash": 307.59,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-05-29",
+   "equity": 454.84,
+   "cash": 258.81,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-06-01",
+   "equity": 453.61,
+   "cash": 258.81,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-06-02",
+   "equity": 454.28,
+   "cash": 258.81,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-06-03",
+   "equity": 454.27,
+   "cash": 258.81,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-06-04",
+   "equity": 454.27,
+   "cash": 258.81,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-06-05",
+   "equity": 449.03,
+   "cash": 344.42,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-06-08",
+   "equity": 445.17,
+   "cash": 291.06,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-06-09",
+   "equity": 443.79,
+   "cash": 291.06,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-06-10",
+   "equity": 442.71,
+   "cash": 223.32,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-06-11",
+   "equity": 443.28,
+   "cash": 223.32,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-06-12",
+   "equity": 448.99,
+   "cash": 282.39,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-06-15",
+   "equity": 447.77,
+   "cash": 181.92,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-06-16",
+   "equity": 449.3,
+   "cash": 181.92,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-06-17",
+   "equity": 448.88,
+   "cash": 181.92,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-06-18",
+   "equity": 448.92,
+   "cash": 181.92,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-06-19",
+   "equity": 448.61,
+   "cash": 181.92,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-06-22",
+   "equity": 450.51,
+   "cash": 181.92,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-06-23",
+   "equity": 448.99,
+   "cash": 181.92,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-06-24",
+   "equity": 453.63,
+   "cash": 181.92,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-06-25",
+   "equity": 456.57,
+   "cash": 181.92,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-06-26",
+   "equity": 454.53,
+   "cash": 251.98,
+   "contributed": 1000
+  },
+  {
    "d": "2026-06-29",
-   "equity": 455.41,
-   "cash": 182.81,
+   "equity": 450.86,
+   "cash": 178.26,
    "contributed": 1000
   },
   {
    "d": "2026-06-30",
-   "equity": 457.94,
-   "cash": 182.81,
+   "equity": 453.39,
+   "cash": 178.26,
    "contributed": 1000
   },
   {
    "d": "2026-07-01",
-   "equity": 458.17,
-   "cash": 182.81,
+   "equity": 453.62,
+   "cash": 178.26,
    "contributed": 1000
   },
   {
    "d": "2026-07-02",
-   "equity": 460.28,
-   "cash": 284.0,
+   "equity": 455.74,
+   "cash": 279.46,
    "contributed": 1000
   },
   {
    "d": "2026-07-03",
-   "equity": 457.93,
-   "cash": 177.33,
+   "equity": 453.39,
+   "cash": 172.79,
    "contributed": 1000
   },
   {
    "d": "2026-07-06",
-   "equity": 458.76,
-   "cash": 177.33,
+   "equity": 454.22,
+   "cash": 172.79,
    "contributed": 1000
   },
   {
    "d": "2026-07-07",
-   "equity": 458.26,
-   "cash": 177.33,
+   "equity": 453.72,
+   "cash": 172.79,
    "contributed": 1000
   },
   {
    "d": "2026-07-08",
-   "equity": 451.44,
-   "cash": 177.33,
+   "equity": 446.9,
+   "cash": 172.79,
    "contributed": 1000
   },
   {
    "d": "2026-07-09",
-   "equity": 452.32,
-   "cash": 177.33,
+   "equity": 447.78,
+   "cash": 172.79,
    "contributed": 1000
   },
   {
    "d": "2026-07-10",
-   "equity": 455.06,
-   "cash": 177.33,
+   "equity": 450.52,
+   "cash": 172.79,
    "contributed": 1000
   },
   {
    "d": "2026-07-13",
-   "equity": 453.09,
-   "cash": 276.7,
+   "equity": 448.55,
+   "cash": 272.16,
    "contributed": 1000
   },
   {
    "d": "2026-07-14",
-   "equity": 447.71,
-   "cash": 197.95,
+   "equity": 443.16,
+   "cash": 193.4,
    "contributed": 1000
   },
   {
    "d": "2026-07-15",
-   "equity": 449.69,
-   "cash": 197.95,
+   "equity": 445.14,
+   "cash": 193.4,
    "contributed": 1000
   },
   {
    "d": "2026-07-16",
-   "equity": 453.16,
-   "cash": 197.95,
+   "equity": 448.61,
+   "cash": 193.4,
    "contributed": 1000
   },
   {
    "d": "2026-07-17",
-   "equity": 453.63,
-   "cash": 197.95,
+   "equity": 449.08,
+   "cash": 193.4,
    "contributed": 1000
   },
   {
    "d": "2026-07-20",
-   "equity": 452.55,
-   "cash": 197.95,
+   "equity": 448.0,
+   "cash": 193.4,
    "contributed": 1000
   },
   {
    "d": "2026-07-21",
-   "equity": 451.34,
-   "cash": 197.95,
+   "equity": 446.79,
+   "cash": 193.4,
    "contributed": 1000
   },
   {
    "d": "2026-07-22",
-   "equity": 447.51,
-   "cash": 265.64,
+   "equity": 442.97,
+   "cash": 261.1,
    "contributed": 1000
   },
   {
    "d": "2026-07-23",
-   "equity": 444.98,
-   "cash": 188.88,
+   "equity": 440.44,
+   "cash": 184.34,
    "contributed": 1000
   },
   {
    "d": "2026-07-24",
-   "equity": 444.04,
-   "cash": 188.88,
+   "equity": 439.5,
+   "cash": 184.34,
    "contributed": 1000
   },
   {
    "d": "2026-07-27",
-   "equity": 445.78,
-   "cash": 188.88,
+   "equity": 441.24,
+   "cash": 184.34,
    "contributed": 1000
   },
   {
    "d": "2026-07-28",
-   "equity": 441.62,
-   "cash": 288.46,
+   "equity": 437.08,
+   "cash": 283.92,
    "contributed": 1000
   },
   {
    "d": "2026-07-29",
-   "equity": 443.57,
-   "cash": 183.42,
+   "equity": 439.02,
+   "cash": 178.87,
    "contributed": 1000
   },
   {
    "d": "2026-07-30",
-   "equity": 433.41,
-   "cash": 255.39,
+   "equity": 428.87,
+   "cash": 250.85,
    "contributed": 1000
   },
   {
    "d": "2026-07-31",
-   "equity": 425.61,
-   "cash": 251.67,
+   "equity": 421.06,
+   "cash": 247.12,
    "contributed": 1000
   },
   {
    "d": "2026-08-03",
-   "equity": 425.27,
-   "cash": 133.61,
+   "equity": 420.72,
+   "cash": 129.06,
    "contributed": 1000
   },
   {
    "d": "2026-08-04",
-   "equity": 422.81,
-   "cash": 133.61,
+   "equity": 418.26,
+   "cash": 129.06,
    "contributed": 1000
   },
   {
    "d": "2026-08-05",
-   "equity": 421.16,
-   "cash": 133.61,
+   "equity": 416.61,
+   "cash": 129.06,
    "contributed": 1000
   },
   {
    "d": "2026-08-06",
-   "equity": 423.29,
-   "cash": 133.61,
+   "equity": 418.74,
+   "cash": 129.06,
    "contributed": 1000
   },
   {
    "d": "2026-08-07",
-   "equity": 422.61,
-   "cash": 133.61,
+   "equity": 418.06,
+   "cash": 129.06,
    "contributed": 1000
   },
   {
    "d": "2026-08-10",
-   "equity": 425.19,
-   "cash": 133.61,
+   "equity": 420.64,
+   "cash": 129.06,
    "contributed": 1000
   },
   {
    "d": "2026-08-11",
-   "equity": 425.12,
-   "cash": 133.61,
+   "equity": 420.57,
+   "cash": 129.06,
    "contributed": 1000
   },
   {
    "d": "2026-08-12",
-   "equity": 425.46,
-   "cash": 133.61,
+   "equity": 420.91,
+   "cash": 129.06,
    "contributed": 1000
   },
   {
    "d": "2026-08-13",
-   "equity": 424.78,
-   "cash": 133.61,
+   "equity": 420.23,
+   "cash": 129.06,
    "contributed": 1000
   },
   {
    "d": "2026-08-14",
-   "equity": 423.42,
-   "cash": 226.44,
+   "equity": 418.87,
+   "cash": 221.89,
    "contributed": 1000
   },
   {
    "d": "2026-08-17",
-   "equity": 422.79,
-   "cash": 226.44,
+   "equity": 418.24,
+   "cash": 221.89,
    "contributed": 1000
   },
   {
    "d": "2026-08-18",
-   "equity": 421.39,
-   "cash": 226.44,
+   "equity": 416.84,
+   "cash": 221.89,
    "contributed": 1000
   },
   {
    "d": "2026-08-19",
-   "equity": 419.09,
-   "cash": 226.44,
+   "equity": 414.54,
+   "cash": 221.89,
    "contributed": 1000
   },
   {
    "d": "2026-08-20",
-   "equity": 413.77,
-   "cash": 213.34,
+   "equity": 409.22,
+   "cash": 208.79,
    "contributed": 1000
   },
   {
    "d": "2026-08-21",
-   "equity": 409.55,
-   "cash": 222.29,
+   "equity": 405.0,
+   "cash": 217.74,
    "contributed": 1000
   },
   {
    "d": "2026-08-24",
-   "equity": 409.19,
-   "cash": 153.44,
+   "equity": 404.64,
+   "cash": 148.89,
    "contributed": 1000
   },
   {
    "d": "2026-08-25",
-   "equity": 409.5,
-   "cash": 153.44,
+   "equity": 404.95,
+   "cash": 148.89,
    "contributed": 1000
   },
   {
    "d": "2026-08-26",
-   "equity": 407.94,
-   "cash": 153.44,
+   "equity": 403.39,
+   "cash": 148.89,
    "contributed": 1000
   },
   {
    "d": "2026-08-27",
-   "equity": 405.99,
-   "cash": 263.78,
+   "equity": 401.44,
+   "cash": 259.23,
    "contributed": 1000
   },
   {
    "d": "2026-08-28",
-   "equity": 405.41,
-   "cash": 263.78,
+   "equity": 400.86,
+   "cash": 259.23,
    "contributed": 1000
   },
   {
    "d": "2026-08-31",
-   "equity": 403.65,
-   "cash": 203.15,
+   "equity": 399.11,
+   "cash": 198.61,
    "contributed": 1000
   },
   {
    "d": "2026-09-01",
-   "equity": 399.48,
-   "cash": 203.15,
+   "equity": 394.94,
+   "cash": 198.61,
    "contributed": 1000
   },
   {
    "d": "2026-09-02",
-   "equity": 396.64,
-   "cash": 257.47,
+   "equity": 392.09,
+   "cash": 252.92,
    "contributed": 1000
   },
   {
    "d": "2026-09-03",
-   "equity": 396.76,
-   "cash": 125.22,
+   "equity": 392.21,
+   "cash": 120.67,
    "contributed": 1000
   },
   {
    "d": "2026-09-04",
-   "equity": 391.1,
-   "cash": 187.14,
+   "equity": 386.55,
+   "cash": 182.59,
    "contributed": 1000
   },
   {
    "d": "2026-09-07",
-   "equity": 385.67,
-   "cash": 80.5,
+   "equity": 381.12,
+   "cash": 75.95,
    "contributed": 1000
   },
   {
    "d": "2026-09-08",
-   "equity": 385.48,
-   "cash": 148.26,
+   "equity": 380.94,
+   "cash": 143.72,
    "contributed": 1000
   },
   {
    "d": "2026-09-09",
-   "equity": 379.13,
-   "cash": 247.81,
+   "equity": 374.59,
+   "cash": 243.27,
    "contributed": 1000
   },
   {
    "d": "2026-09-10",
-   "equity": 379.93,
-   "cash": 247.81,
+   "equity": 375.39,
+   "cash": 243.27,
    "contributed": 1000
   },
   {
    "d": "2026-09-11",
-   "equity": 374.2,
-   "cash": 53.99,
+   "equity": 369.65,
+   "cash": 49.44,
    "contributed": 1000
   },
   {
    "d": "2026-09-14",
-   "equity": 378.12,
-   "cash": 53.99,
+   "equity": 373.57,
+   "cash": 49.44,
    "contributed": 1000
   },
   {
    "d": "2026-09-15",
-   "equity": 379.76,
-   "cash": 53.99,
+   "equity": 375.21,
+   "cash": 49.44,
    "contributed": 1000
   },
   {
    "d": "2026-09-16",
-   "equity": 380.06,
-   "cash": 53.99,
+   "equity": 375.51,
+   "cash": 49.44,
    "contributed": 1000
   },
   {
    "d": "2026-09-17",
-   "equity": 378.46,
-   "cash": 53.99,
+   "equity": 373.91,
+   "cash": 49.44,
    "contributed": 1000
   },
   {
    "d": "2026-09-18",
-   "equity": 373.67,
-   "cash": 53.99,
+   "equity": 369.12,
+   "cash": 49.44,
    "contributed": 1000
   },
   {
    "d": "2026-09-21",
-   "equity": 371.07,
-   "cash": 161.03,
+   "equity": 366.53,
+   "cash": 156.49,
    "contributed": 1000
   },
   {
    "d": "2026-09-22",
-   "equity": 369.8,
-   "cash": 81.49,
+   "equity": 365.26,
+   "cash": 76.95,
    "contributed": 1000
   },
   {
    "d": "2026-09-23",
-   "equity": 366.59,
-   "cash": 81.49,
+   "equity": 362.05,
+   "cash": 76.95,
    "contributed": 1000
   },
   {
    "d": "2026-09-24",
-   "equity": 369.38,
-   "cash": 81.49,
+   "equity": 364.84,
+   "cash": 76.95,
    "contributed": 1000
   },
   {
    "d": "2026-09-25",
-   "equity": 368.44,
-   "cash": 81.49,
+   "equity": 363.9,
+   "cash": 76.95,
    "contributed": 1000
   },
   {
    "d": "2026-09-28",
-   "equity": 372.13,
-   "cash": 81.49,
+   "equity": 367.59,
+   "cash": 76.95,
    "contributed": 1000
   },
   {
    "d": "2026-09-29",
-   "equity": 365.91,
-   "cash": 81.49,
+   "equity": 361.37,
+   "cash": 76.95,
    "contributed": 1000
   },
   {
    "d": "2026-09-30",
-   "equity": 358.03,
-   "cash": 155.75,
+   "equity": 353.48,
+   "cash": 151.2,
    "contributed": 1000
   },
   {
    "d": "2026-10-01",
-   "equity": 352.55,
-   "cash": 352.55,
+   "equity": 348.0,
+   "cash": 348.0,
    "contributed": 1000
   },
   {
    "d": "2026-10-02",
-   "equity": 353.55,
-   "cash": 303.21,
+   "equity": 349.0,
+   "cash": 298.66,
    "contributed": 1000
   },
   {
    "d": "2026-10-05",
-   "equity": 354.08,
-   "cash": 303.21,
+   "equity": 349.53,
+   "cash": 298.66,
    "contributed": 1000
   },
   {
    "d": "2026-10-06",
-   "equity": 353.65,
-   "cash": 258.63,
+   "equity": 349.11,
+   "cash": 254.09,
    "contributed": 1000
   },
   {
    "d": "2026-10-07",
-   "equity": 351.75,
-   "cash": 258.63,
+   "equity": 347.2,
+   "cash": 254.09,
    "contributed": 1000
   },
   {
    "d": "2026-10-08",
-   "equity": 349.8,
-   "cash": 258.63,
+   "equity": 345.25,
+   "cash": 254.09,
    "contributed": 1000
   },
   {
    "d": "2026-10-09",
-   "equity": 348.68,
-   "cash": 258.63,
+   "equity": 344.13,
+   "cash": 254.09,
    "contributed": 1000
   },
   {
    "d": "2026-10-12",
-   "equity": 348.54,
-   "cash": 258.63,
+   "equity": 343.99,
+   "cash": 254.09,
    "contributed": 1000
   },
   {
    "d": "2026-10-13",
-   "equity": 346.26,
-   "cash": 301.18,
+   "equity": 341.71,
+   "cash": 296.63,
    "contributed": 1000
   },
   {
    "d": "2026-10-14",
-   "equity": 345.1,
-   "cash": 234.02,
+   "equity": 340.56,
+   "cash": 229.48,
    "contributed": 1000
   },
   {
    "d": "2026-10-15",
-   "equity": 346.94,
-   "cash": 234.02,
+   "equity": 342.4,
+   "cash": 229.48,
    "contributed": 1000
   },
   {
    "d": "2026-10-16",
-   "equity": 346.05,
-   "cash": 134.43,
+   "equity": 341.8,
+   "cash": 162.58,
    "contributed": 1000
   },
   {
    "d": "2026-10-19",
-   "equity": 344.26,
-   "cash": 134.43,
+   "equity": 340.48,
+   "cash": 162.58,
    "contributed": 1000
   },
   {
    "d": "2026-10-20",
-   "equity": 343.83,
-   "cash": 134.43,
+   "equity": 339.96,
+   "cash": 162.58,
    "contributed": 1000
   },
   {
    "d": "2026-10-21",
-   "equity": 343.25,
-   "cash": 134.43,
+   "equity": 339.38,
+   "cash": 162.58,
    "contributed": 1000
   },
   {
    "d": "2026-10-22",
-   "equity": 343.71,
-   "cash": 180.65,
+   "equity": 340.04,
+   "cash": 208.8,
    "contributed": 1000
   },
   {
    "d": "2026-10-23",
-   "equity": 342.94,
-   "cash": 91.4,
+   "equity": 339.0,
+   "cash": 119.55,
    "contributed": 1000
   },
   {
    "d": "2026-10-26",
-   "equity": 343.74,
-   "cash": 91.4,
+   "equity": 339.45,
+   "cash": 119.55,
    "contributed": 1000
   },
   {
    "d": "2026-10-27",
-   "equity": 342.32,
-   "cash": 91.4,
+   "equity": 337.85,
+   "cash": 119.55,
    "contributed": 1000
   },
   {
    "d": "2026-10-28",
-   "equity": 343.14,
-   "cash": 91.4,
+   "equity": 338.55,
+   "cash": 119.55,
    "contributed": 1000
   },
   {
    "d": "2026-10-29",
-   "equity": 342.49,
-   "cash": 91.4,
+   "equity": 337.79,
+   "cash": 119.55,
    "contributed": 1000
   },
   {
    "d": "2026-10-30",
-   "equity": 346.01,
-   "cash": 91.4,
+   "equity": 341.15,
+   "cash": 119.55,
    "contributed": 1000
   },
   {
    "d": "2026-11-02",
-   "equity": 346.95,
-   "cash": 91.4,
+   "equity": 342.09,
+   "cash": 119.55,
    "contributed": 1000
   },
   {
    "d": "2026-11-03",
-   "equity": 345.96,
-   "cash": 91.4,
+   "equity": 341.16,
+   "cash": 119.55,
    "contributed": 1000
   },
   {
    "d": "2026-11-04",
-   "equity": 352.79,
-   "cash": 91.4,
+   "equity": 347.15,
+   "cash": 119.55,
    "contributed": 1000
   },
   {
    "d": "2026-11-05",
-   "equity": 353.52,
-   "cash": 161.61,
+   "equity": 347.92,
+   "cash": 189.76,
    "contributed": 1000
   },
   {
    "d": "2026-11-06",
-   "equity": 350.34,
-   "cash": 74.57,
+   "equity": 344.71,
+   "cash": 102.72,
    "contributed": 1000
   },
   {
    "d": "2026-11-09",
-   "equity": 353.69,
-   "cash": 74.57,
+   "equity": 347.33,
+   "cash": 102.72,
    "contributed": 1000
   },
   {
    "d": "2026-11-10",
-   "equity": 354.6,
-   "cash": 74.57,
+   "equity": 348.46,
+   "cash": 102.72,
    "contributed": 1000
   },
   {
    "d": "2026-11-11",
-   "equity": 355.26,
-   "cash": 74.57,
+   "equity": 349.11,
+   "cash": 102.72,
    "contributed": 1000
   },
   {
    "d": "2026-11-12",
-   "equity": 357.1,
-   "cash": 74.57,
+   "equity": 350.59,
+   "cash": 102.72,
    "contributed": 1000
   },
   {
    "d": "2026-11-13",
-   "equity": 357.63,
-   "cash": 177.56,
+   "equity": 350.95,
+   "cash": 170.88,
    "contributed": 1000
   },
   {
    "d": "2026-11-16",
-   "equity": 356.18,
-   "cash": 105.39,
+   "equity": 349.5,
+   "cash": 98.71,
    "contributed": 1000
   },
   {
    "d": "2026-11-17",
-   "equity": 352.41,
-   "cash": 105.39,
+   "equity": 345.73,
+   "cash": 98.71,
    "contributed": 1000
   },
   {
    "d": "2026-11-18",
-   "equity": 352.3,
-   "cash": 105.39,
+   "equity": 345.62,
+   "cash": 98.71,
    "contributed": 1000
   },
   {
    "d": "2026-11-19",
-   "equity": 347.42,
-   "cash": 171.26,
+   "equity": 340.74,
+   "cash": 164.58,
    "contributed": 1000
   },
   {
    "d": "2026-11-20",
-   "equity": 343.76,
-   "cash": 258.76,
+   "equity": 337.08,
+   "cash": 252.08,
    "contributed": 1000
   },
   {
    "d": "2026-11-23",
-   "equity": 344.08,
-   "cash": 258.76,
+   "equity": 337.4,
+   "cash": 252.08,
    "contributed": 1000
   },
   {
    "d": "2026-11-24",
-   "equity": 343.44,
-   "cash": 258.76,
+   "equity": 336.76,
+   "cash": 252.08,
    "contributed": 1000
   },
   {
    "d": "2026-11-25",
-   "equity": 342.9,
-   "cash": 258.76,
+   "equity": 336.22,
+   "cash": 252.08,
    "contributed": 1000
   },
   {
    "d": "2026-11-26",
-   "equity": 343.39,
-   "cash": 193.37,
+   "equity": 336.71,
+   "cash": 186.69,
    "contributed": 1000
   },
   {
    "d": "2026-11-27",
-   "equity": 340.6,
-   "cash": 340.6,
+   "equity": 336.99,
+   "cash": 186.69,
    "contributed": 1000
   },
   {
-   "d": "2026-11-27",
-   "equity": 340.6,
-   "cash": 340.6,
+   "d": "2026-11-30",
+   "equity": 336.1,
+   "cash": 79.72,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-12-01",
+   "equity": 338.9,
+   "cash": 79.72,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-12-02",
+   "equity": 342.94,
+   "cash": 169.29,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-12-03",
+   "equity": 339.65,
+   "cash": 62.6,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-12-04",
+   "equity": 335.89,
+   "cash": 335.89,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-12-04",
+   "equity": 335.89,
+   "cash": 335.89,
    "contributed": 1000
   }
  ],
  "trades": [
   {
-   "symbol": "ORA.PA",
-   "qty": 29,
-   "entry": 11.3077,
-   "entry_date": "2023-11-29",
-   "stop": 11.06,
-   "target": 11.8,
-   "risk_per_share": 0.2448,
-   "cost": 330.73,
+   "symbol": "BNP.PA",
+   "qty": 5,
+   "entry": 59.8599,
+   "entry_date": "2023-12-06",
+   "stop": 58.28,
+   "target": 63.02,
+   "risk_per_share": 1.58,
+   "cost": 302.0,
    "entry_fee": 1.5,
-   "entry_tax": 1.31,
-   "held": 3,
-   "signal_date": "2023-11-28",
-   "exit": 11.0545,
-   "exit_date": "2023-12-04",
-   "reason": "stop",
+   "entry_tax": 1.2,
+   "held": 6,
+   "signal_date": "2023-12-05",
+   "exit": 62.9885,
+   "exit_date": "2023-12-14",
+   "reason": "target",
    "exit_fee": 1.5,
-   "pnl": -11.65,
-   "r": -1.641,
-   "pnl_pct": -3.52
+   "pnl": 11.44,
+   "r": 1.448,
+   "pnl_pct": 3.79
   },
   {
    "symbol": "DG.PA",
-   "qty": 3,
-   "entry": 111.0755,
-   "entry_date": "2023-11-29",
-   "stop": 108.72,
-   "target": 115.78,
-   "risk_per_share": 2.3542,
-   "cost": 336.06,
+   "qty": 2,
+   "entry": 115.1375,
+   "entry_date": "2023-12-06",
+   "stop": 112.93,
+   "target": 119.54,
+   "risk_per_share": 2.2028,
+   "cost": 232.7,
    "entry_fee": 1.5,
-   "entry_tax": 1.33,
-   "held": 5,
-   "signal_date": "2023-11-28",
-   "exit": 115.7221,
-   "exit_date": "2023-12-06",
-   "reason": "target",
-   "exit_fee": 1.5,
-   "pnl": 9.61,
-   "r": 1.36,
-   "pnl_pct": 2.86
-  },
-  {
-   "symbol": "BNP.PA",
-   "qty": 5,
-   "entry": 58.3091,
-   "entry_date": "2023-12-05",
-   "stop": 56.9,
-   "target": 61.13,
-   "risk_per_share": 1.4086,
-   "cost": 294.21,
-   "entry_fee": 1.5,
-   "entry_tax": 1.17,
-   "held": 2,
-   "signal_date": "2023-12-04",
-   "exit": 61.0994,
-   "exit_date": "2023-12-07",
-   "reason": "target",
-   "exit_fee": 1.5,
-   "pnl": 9.79,
-   "r": 1.39,
-   "pnl_pct": 3.33
-  },
-  {
-   "symbol": "ML.PA",
-   "qty": 10,
-   "entry": 30.4652,
-   "entry_date": "2023-11-29",
-   "stop": 29.6,
-   "target": 32.21,
-   "risk_per_share": 0.87,
-   "cost": 307.37,
-   "entry_fee": 1.5,
-   "entry_tax": 1.22,
+   "entry_tax": 0.92,
    "held": 8,
-   "signal_date": "2023-11-28",
-   "exit": 32.1939,
-   "exit_date": "2023-12-11",
-   "reason": "target",
-   "exit_fee": 1.5,
-   "pnl": 13.07,
-   "r": 1.502,
-   "pnl_pct": 4.25
-  },
-  {
-   "symbol": "EN.PA",
-   "qty": 9,
-   "entry": 35.6778,
-   "entry_date": "2023-12-08",
-   "stop": 35.04,
-   "target": 36.95,
-   "risk_per_share": 0.6358,
-   "cost": 323.88,
-   "entry_fee": 1.5,
-   "entry_tax": 1.28,
-   "held": 6,
-   "signal_date": "2023-12-07",
-   "exit": 35.0225,
+   "signal_date": "2023-12-05",
+   "exit": 112.8735,
    "exit_date": "2023-12-18",
    "reason": "stop",
    "exit_fee": 1.5,
-   "pnl": -10.18,
-   "r": -1.779,
-   "pnl_pct": -3.14
+   "pnl": -8.45,
+   "r": -1.919,
+   "pnl_pct": -3.63
   },
   {
-   "symbol": "RNO.PA",
-   "qty": 6,
-   "entry": 37.8539,
-   "entry_date": "2023-12-07",
-   "stop": 36.32,
-   "target": 40.93,
-   "risk_per_share": 1.5386,
-   "cost": 229.53,
+   "symbol": "SGO.PA",
+   "qty": 4,
+   "entry": 66.5332,
+   "entry_date": "2023-12-15",
+   "stop": 64.08,
+   "target": 71.45,
+   "risk_per_share": 2.4572,
+   "cost": 268.7,
    "entry_fee": 1.5,
-   "entry_tax": 0.91,
-   "held": 16,
-   "signal_date": "2023-12-06",
-   "exit": 36.3018,
+   "entry_tax": 1.06,
+   "held": 10,
+   "signal_date": "2023-12-14",
+   "exit": 64.048,
    "exit_date": "2024-01-03",
    "reason": "stop",
    "exit_fee": 1.5,
-   "pnl": -13.22,
-   "r": -1.432,
-   "pnl_pct": -5.76
+   "pnl": -14.01,
+   "r": -1.425,
+   "pnl_pct": -5.21
+  },
+  {
+   "symbol": "FGR.PA",
+   "qty": 3,
+   "entry": 95.3276,
+   "entry_date": "2023-12-06",
+   "stop": 92.79,
+   "target": 100.41,
+   "risk_per_share": 2.54,
+   "cost": 288.63,
+   "entry_fee": 1.5,
+   "entry_tax": 1.14,
+   "held": 20,
+   "signal_date": "2023-12-05",
+   "exit": 97.7111,
+   "exit_date": "2024-01-08",
+   "reason": "time",
+   "exit_fee": 1.5,
+   "pnl": 3.0,
+   "r": 0.394,
+   "pnl_pct": 1.04
   },
   {
    "symbol": "MT.AS",
@@ -4927,46 +4885,46 @@
    "pnl_pct": -5.99
   },
   {
-   "symbol": "PUB.PA",
-   "qty": 4,
-   "entry": 81.3206,
-   "entry_date": "2023-12-12",
-   "stop": 79.06,
-   "target": 85.85,
-   "risk_per_share": 2.2628,
-   "cost": 328.08,
+   "symbol": "ENGI.PA",
+   "qty": 19,
+   "entry": 16.5823,
+   "entry_date": "2024-01-10",
+   "stop": 16.19,
+   "target": 17.36,
+   "risk_per_share": 0.39,
+   "cost": 317.82,
    "entry_fee": 1.5,
-   "entry_tax": 1.3,
-   "held": 20,
-   "signal_date": "2023-12-11",
-   "exit": 85.3573,
+   "entry_tax": 1.26,
+   "held": 2,
+   "signal_date": "2024-01-09",
+   "exit": 16.1819,
    "exit_date": "2024-01-12",
-   "reason": "time",
+   "reason": "stop",
    "exit_fee": 1.5,
-   "pnl": 11.85,
-   "r": 1.309,
-   "pnl_pct": 3.61
+   "pnl": -11.86,
+   "r": -1.601,
+   "pnl_pct": -3.73
   },
   {
    "symbol": "SAN.PA",
    "qty": 3,
-   "entry": 94.3071,
-   "entry_date": "2024-01-10",
-   "stop": 92.01,
-   "target": 98.9,
-   "risk_per_share": 2.2986,
-   "cost": 285.55,
+   "entry": 94.4772,
+   "entry_date": "2024-01-09",
+   "stop": 92.2,
+   "target": 99.03,
+   "risk_per_share": 2.2772,
+   "cost": 286.07,
    "entry_fee": 1.5,
    "entry_tax": 1.13,
-   "held": 9,
-   "signal_date": "2024-01-09",
-   "exit": 91.964,
+   "held": 10,
+   "signal_date": "2024-01-08",
+   "exit": 92.1539,
    "exit_date": "2024-01-23",
    "reason": "stop",
    "exit_fee": 1.5,
-   "pnl": -11.16,
-   "r": -1.618,
-   "pnl_pct": -3.91
+   "pnl": -11.11,
+   "r": -1.626,
+   "pnl_pct": -3.88
   },
   {
    "symbol": "BN.PA",
@@ -5117,45 +5075,45 @@
   },
   {
    "symbol": "CS.PA",
-   "qty": 10,
+   "qty": 9,
    "entry": 32.8464,
    "entry_date": "2024-02-29",
    "stop": 31.95,
    "target": 34.64,
    "risk_per_share": 0.8958,
-   "cost": 331.28,
+   "cost": 298.3,
    "entry_fee": 1.5,
-   "entry_tax": 1.31,
+   "entry_tax": 1.18,
    "held": 13,
    "signal_date": "2024-02-28",
    "exit": 34.6227,
    "exit_date": "2024-03-19",
    "reason": "target",
    "exit_fee": 1.5,
-   "pnl": 13.45,
-   "r": 1.501,
-   "pnl_pct": 4.06
+   "pnl": 11.8,
+   "r": 1.464,
+   "pnl_pct": 3.96
   },
   {
    "symbol": "RNO.PA",
-   "qty": 5,
+   "qty": 4,
    "entry": 41.3206,
    "entry_date": "2024-03-13",
    "stop": 39.35,
    "target": 45.27,
    "risk_per_share": 1.9722,
-   "cost": 208.93,
+   "cost": 167.44,
    "entry_fee": 1.5,
-   "entry_tax": 0.83,
+   "entry_tax": 0.66,
    "held": 6,
    "signal_date": "2024-03-12",
    "exit": 45.2474,
    "exit_date": "2024-03-21",
    "reason": "target",
    "exit_fee": 1.5,
-   "pnl": 15.81,
-   "r": 1.603,
-   "pnl_pct": 7.57
+   "pnl": 12.05,
+   "r": 1.527,
+   "pnl_pct": 7.2
   },
   {
    "symbol": "AIR.PA",
@@ -5180,24 +5138,24 @@
   },
   {
    "symbol": "ACA.PA",
-   "qty": 25,
+   "qty": 24,
    "entry": 13.4027,
    "entry_date": "2024-03-22",
    "stop": 13.09,
    "target": 14.03,
    "risk_per_share": 0.3154,
-   "cost": 337.91,
+   "cost": 324.45,
    "entry_fee": 1.5,
-   "entry_tax": 1.34,
+   "entry_tax": 1.29,
    "held": 6,
    "signal_date": "2024-03-21",
    "exit": 14.023,
    "exit_date": "2024-04-03",
    "reason": "target",
    "exit_fee": 1.5,
-   "pnl": 11.16,
-   "r": 1.416,
-   "pnl_pct": 3.3
+   "pnl": 10.6,
+   "r": 1.401,
+   "pnl_pct": 3.27
   },
   {
    "symbol": "TTE.PA",
@@ -5243,24 +5201,24 @@
   },
   {
    "symbol": "ACA.PA",
-   "qty": 25,
+   "qty": 24,
    "entry": 14.077,
    "entry_date": "2024-04-04",
    "stop": 13.71,
    "target": 14.8,
    "risk_per_share": 0.3626,
-   "cost": 354.83,
+   "cost": 340.7,
    "entry_fee": 1.5,
-   "entry_tax": 1.41,
+   "entry_tax": 1.35,
    "held": 5,
    "signal_date": "2024-04-03",
    "exit": 13.7031,
    "exit_date": "2024-04-11",
    "reason": "stop",
    "exit_fee": 1.5,
-   "pnl": -13.75,
-   "r": -1.517,
-   "pnl_pct": -3.88
+   "pnl": -13.32,
+   "r": -1.531,
+   "pnl_pct": -3.91
   },
   {
    "symbol": "TTE.PA",
@@ -5327,24 +5285,24 @@
   },
   {
    "symbol": "ENGI.PA",
-   "qty": 21,
+   "qty": 20,
    "entry": 15.988,
    "entry_date": "2024-04-22",
    "stop": 15.53,
    "target": 16.9,
    "risk_per_share": 0.4558,
-   "cost": 338.59,
+   "cost": 322.54,
    "entry_fee": 1.5,
-   "entry_tax": 1.34,
+   "entry_tax": 1.28,
    "held": 7,
    "signal_date": "2024-04-19",
    "exit": 15.0125,
    "exit_date": "2024-05-02",
    "reason": "stop (gap)",
    "exit_fee": 1.5,
-   "pnl": -24.83,
-   "r": -2.594,
-   "pnl_pct": -7.33
+   "pnl": -23.79,
+   "r": -2.61,
+   "pnl_pct": -7.38
   },
   {
    "symbol": "SAN.PA",
@@ -5557,25 +5515,25 @@
    "pnl_pct": -5.34
   },
   {
-   "symbol": "SU.PA",
-   "qty": 1,
-   "entry": 233.2666,
+   "symbol": "SGO.PA",
+   "qty": 2,
+   "entry": 78.6593,
    "entry_date": "2024-07-15",
-   "stop": 224.57,
-   "target": 250.65,
-   "risk_per_share": 8.6928,
-   "cost": 235.7,
+   "stop": 75.25,
+   "target": 85.49,
+   "risk_per_share": 3.4142,
+   "cost": 159.45,
    "entry_fee": 1.5,
-   "entry_tax": 0.93,
-   "held": 3,
+   "entry_tax": 0.63,
+   "held": 8,
    "signal_date": "2024-07-12",
-   "exit": 224.4577,
-   "exit_date": "2024-07-18",
+   "exit": 75.2124,
+   "exit_date": "2024-07-25",
    "reason": "stop",
    "exit_fee": 1.5,
-   "pnl": -12.74,
-   "r": -1.466,
-   "pnl_pct": -5.41
+   "pnl": -10.53,
+   "r": -1.541,
+   "pnl_pct": -6.6
   },
   {
    "symbol": "SAN.PA",
@@ -5620,6 +5578,27 @@
    "pnl_pct": -4.57
   },
   {
+   "symbol": "ORA.PA",
+   "qty": 26,
+   "entry": 10.3052,
+   "entry_date": "2024-08-02",
+   "stop": 10.05,
+   "target": 10.81,
+   "risk_per_share": 0.2542,
+   "cost": 270.51,
+   "entry_fee": 1.5,
+   "entry_tax": 1.07,
+   "held": 2,
+   "signal_date": "2024-08-01",
+   "exit": 10.045,
+   "exit_date": "2024-08-06",
+   "reason": "stop",
+   "exit_fee": 1.5,
+   "pnl": -10.84,
+   "r": -1.64,
+   "pnl_pct": -4.01
+  },
+  {
    "symbol": "ENX.PA",
    "qty": 2,
    "entry": 92.146,
@@ -5642,108 +5621,87 @@
   },
   {
    "symbol": "ERF.PA",
-   "qty": 3,
-   "entry": 54.6673,
-   "entry_date": "2024-08-02",
-   "stop": 51.9,
-   "target": 60.21,
-   "risk_per_share": 2.7714,
-   "cost": 165.5,
+   "qty": 2,
+   "entry": 51.9059,
+   "entry_date": "2024-07-26",
+   "stop": 49.12,
+   "target": 57.47,
+   "risk_per_share": 2.7828,
+   "cost": 105.31,
    "entry_fee": 1.5,
    "entry_tax": 0.0,
-   "held": 9,
-   "signal_date": "2024-08-01",
-   "exit": 51.8741,
-   "exit_date": "2024-08-15",
-   "reason": "stop",
-   "exit_fee": 1.5,
-   "pnl": -11.38,
-   "r": -1.368,
-   "pnl_pct": -6.87
-  },
-  {
-   "symbol": "ORA.PA",
-   "qty": 27,
-   "entry": 10.1051,
-   "entry_date": "2024-07-19",
-   "stop": 9.79,
-   "target": 10.73,
-   "risk_per_share": 0.3136,
-   "cost": 275.43,
-   "entry_fee": 1.5,
-   "entry_tax": 1.09,
    "held": 20,
-   "signal_date": "2024-07-18",
-   "exit": 10.2499,
-   "exit_date": "2024-08-16",
+   "signal_date": "2024-07-25",
+   "exit": 52.1739,
+   "exit_date": "2024-08-23",
    "reason": "time",
    "exit_fee": 1.5,
-   "pnl": -0.18,
-   "r": -0.022,
-   "pnl_pct": -0.07
+   "pnl": -2.46,
+   "r": -0.442,
+   "pnl_pct": -2.34
   },
   {
    "symbol": "SAN.PA",
    "qty": 2,
-   "entry": 98.049,
-   "entry_date": "2024-08-19",
-   "stop": 94.8,
-   "target": 104.55,
-   "risk_per_share": 3.2486,
-   "cost": 198.38,
+   "entry": 97.7889,
+   "entry_date": "2024-08-15",
+   "stop": 94.23,
+   "target": 104.91,
+   "risk_per_share": 3.5628,
+   "cost": 197.86,
    "entry_fee": 1.5,
    "entry_tax": 0.78,
-   "held": 10,
-   "signal_date": "2024-08-16",
-   "exit": 104.4977,
+   "held": 12,
+   "signal_date": "2024-08-14",
+   "exit": 104.8575,
    "exit_date": "2024-09-02",
    "reason": "target",
    "exit_fee": 1.5,
-   "pnl": 9.12,
-   "r": 1.403,
-   "pnl_pct": 4.59
+   "pnl": 10.36,
+   "r": 1.453,
+   "pnl_pct": 5.23
   },
   {
    "symbol": "ENGI.PA",
    "qty": 16,
-   "entry": 15.2926,
-   "entry_date": "2024-08-12",
-   "stop": 14.79,
-   "target": 16.3,
-   "risk_per_share": 0.5014,
-   "cost": 247.16,
+   "entry": 15.0925,
+   "entry_date": "2024-08-08",
+   "stop": 14.61,
+   "target": 16.06,
+   "risk_per_share": 0.485,
+   "cost": 243.95,
    "entry_fee": 1.5,
-   "entry_tax": 0.98,
+   "entry_tax": 0.97,
    "held": 20,
-   "signal_date": "2024-08-09",
-   "exit": 15.972,
-   "exit_date": "2024-09-09",
-   "reason": "time",
-   "exit_fee": 1.5,
-   "pnl": 6.89,
-   "r": 0.859,
-   "pnl_pct": 2.79
-  },
-  {
-   "symbol": "CS.PA",
-   "qty": 5,
-   "entry": 33.1165,
-   "entry_date": "2024-08-16",
-   "stop": 31.7,
-   "target": 35.95,
-   "risk_per_share": 1.4186,
-   "cost": 167.75,
-   "entry_fee": 1.5,
-   "entry_tax": 0.66,
-   "held": 20,
-   "signal_date": "2024-08-15",
-   "exit": 35.932,
-   "exit_date": "2024-09-13",
+   "signal_date": "2024-08-07",
+   "exit": 16.052,
+   "exit_date": "2024-09-05",
    "reason": "target",
    "exit_fee": 1.5,
-   "pnl": 10.41,
-   "r": 1.468,
-   "pnl_pct": 6.21
+   "pnl": 11.38,
+   "r": 1.467,
+   "pnl_pct": 4.67
+  },
+  {
+   "symbol": "DG.PA",
+   "qty": 2,
+   "entry": 109.7548,
+   "entry_date": "2024-09-06",
+   "stop": 107.25,
+   "target": 114.75,
+   "risk_per_share": 2.5,
+   "cost": 221.89,
+   "entry_fee": 1.5,
+   "entry_tax": 0.88,
+   "held": 4,
+   "signal_date": "2024-09-05",
+   "exit": 107.1964,
+   "exit_date": "2024-09-12",
+   "reason": "stop",
+   "exit_fee": 1.5,
+   "pnl": -9.0,
+   "r": -1.799,
+   "pnl_pct": -4.05
   },
   {
    "symbol": "SAN.PA",
@@ -5767,46 +5725,46 @@
    "pnl_pct": -4.24
   },
   {
-   "symbol": "ENX.PA",
-   "qty": 2,
-   "entry": 100.15,
-   "entry_date": "2024-09-10",
-   "stop": 97.77,
-   "target": 104.91,
-   "risk_per_share": 2.3786,
-   "cost": 201.8,
+   "symbol": "AC.PA",
+   "qty": 6,
+   "entry": 37.0485,
+   "entry_date": "2024-08-26",
+   "stop": 35.78,
+   "target": 39.59,
+   "risk_per_share": 1.2714,
+   "cost": 224.68,
    "entry_fee": 1.5,
-   "entry_tax": 0.0,
-   "held": 10,
-   "signal_date": "2024-09-09",
-   "exit": 97.7211,
-   "exit_date": "2024-09-24",
-   "reason": "stop",
+   "entry_tax": 0.89,
+   "held": 18,
+   "signal_date": "2024-08-23",
+   "exit": 39.5702,
+   "exit_date": "2024-09-19",
+   "reason": "target",
    "exit_fee": 1.5,
-   "pnl": -7.86,
-   "r": -1.652,
-   "pnl_pct": -3.89
+   "pnl": 11.24,
+   "r": 1.474,
+   "pnl_pct": 5.0
   },
   {
-   "symbol": "CS.PA",
-   "qty": 7,
-   "entry": 35.948,
-   "entry_date": "2024-09-16",
-   "stop": 35.04,
-   "target": 37.77,
-   "risk_per_share": 0.91,
-   "cost": 254.14,
+   "symbol": "SAF.PA",
+   "qty": 1,
+   "entry": 202.4012,
+   "entry_date": "2024-09-13",
+   "stop": 196.15,
+   "target": 214.9,
+   "risk_per_share": 6.25,
+   "cost": 204.71,
    "entry_fee": 1.5,
-   "entry_tax": 1.01,
-   "held": 10,
-   "signal_date": "2024-09-13",
-   "exit": 35.0225,
-   "exit_date": "2024-09-30",
-   "reason": "stop",
+   "entry_tax": 0.81,
+   "held": 9,
+   "signal_date": "2024-09-12",
+   "exit": 214.7926,
+   "exit_date": "2024-09-26",
+   "reason": "target",
    "exit_fee": 1.5,
-   "pnl": -10.48,
-   "r": -1.646,
-   "pnl_pct": -4.12
+   "pnl": 8.58,
+   "r": 1.373,
+   "pnl_pct": 4.19
   },
   {
    "symbol": "ML.PA",
@@ -5830,6 +5788,27 @@
    "pnl_pct": -4.12
   },
   {
+   "symbol": "SGO.PA",
+   "qty": 2,
+   "entry": 84.3422,
+   "entry_date": "2024-09-20",
+   "stop": 80.5,
+   "target": 92.02,
+   "risk_per_share": 3.8372,
+   "cost": 170.86,
+   "entry_fee": 1.5,
+   "entry_tax": 0.67,
+   "held": 9,
+   "signal_date": "2024-09-19",
+   "exit": 80.4597,
+   "exit_date": "2024-10-03",
+   "reason": "stop",
+   "exit_fee": 1.5,
+   "pnl": -11.44,
+   "r": -1.491,
+   "pnl_pct": -6.7
+  },
+  {
    "symbol": "TTE.PA",
    "qty": 2,
    "entry": 63.0515,
@@ -5849,6 +5828,27 @@
    "pnl": -9.19,
    "r": -1.634,
    "pnl_pct": -7.17
+  },
+  {
+   "symbol": "ERF.PA",
+   "qty": 3,
+   "entry": 56.5883,
+   "entry_date": "2024-09-27",
+   "stop": 54.21,
+   "target": 61.35,
+   "risk_per_share": 2.3828,
+   "cost": 171.26,
+   "entry_fee": 1.5,
+   "entry_tax": 0.0,
+   "held": 16,
+   "signal_date": "2024-09-26",
+   "exit": 54.1829,
+   "exit_date": "2024-10-21",
+   "reason": "stop",
+   "exit_fee": 1.5,
+   "pnl": -10.21,
+   "r": -1.428,
+   "pnl_pct": -5.96
   },
   {
    "symbol": "ENGI.PA",
@@ -5872,67 +5872,46 @@
    "pnl_pct": -4.6
   },
   {
-   "symbol": "MT.AS",
-   "qty": 7,
-   "entry": 22.3512,
-   "entry_date": "2024-09-25",
-   "stop": 21.25,
-   "target": 24.56,
-   "risk_per_share": 1.105,
-   "cost": 157.96,
-   "entry_fee": 1.5,
-   "entry_tax": 0.0,
-   "held": 20,
-   "signal_date": "2024-09-24",
-   "exit": 21.959,
-   "exit_date": "2024-10-23",
-   "reason": "time",
-   "exit_fee": 1.5,
-   "pnl": -5.75,
-   "r": -0.743,
-   "pnl_pct": -3.64
-  },
-  {
    "symbol": "EL.PA",
    "qty": 1,
-   "entry": 220.5102,
-   "entry_date": "2024-10-23",
-   "stop": 213.41,
-   "target": 234.71,
-   "risk_per_share": 7.1,
-   "cost": 222.89,
+   "entry": 218.5092,
+   "entry_date": "2024-10-22",
+   "stop": 211.84,
+   "target": 231.85,
+   "risk_per_share": 6.6714,
+   "cost": 220.88,
    "entry_fee": 1.5,
-   "entry_tax": 0.88,
-   "held": 5,
-   "signal_date": "2024-10-22",
-   "exit": 213.3033,
+   "entry_tax": 0.87,
+   "held": 6,
+   "signal_date": "2024-10-21",
+   "exit": 211.7341,
    "exit_date": "2024-10-30",
    "reason": "stop",
    "exit_fee": 1.5,
-   "pnl": -11.09,
-   "r": -1.562,
-   "pnl_pct": -4.97
+   "pnl": -10.65,
+   "r": -1.596,
+   "pnl_pct": -4.82
   },
   {
    "symbol": "AC.PA",
    "qty": 5,
-   "entry": 42.2811,
-   "entry_date": "2024-10-24",
-   "stop": 40.73,
-   "target": 45.39,
-   "risk_per_share": 1.5542,
-   "cost": 213.75,
+   "entry": 42.1511,
+   "entry_date": "2024-10-23",
+   "stop": 40.6,
+   "target": 45.25,
+   "risk_per_share": 1.5472,
+   "cost": 213.1,
    "entry_fee": 1.5,
-   "entry_tax": 0.85,
-   "held": 4,
-   "signal_date": "2024-10-23",
-   "exit": 40.7096,
+   "entry_tax": 0.84,
+   "held": 5,
+   "signal_date": "2024-10-22",
+   "exit": 40.5797,
    "exit_date": "2024-10-30",
    "reason": "stop",
    "exit_fee": 1.5,
    "pnl": -11.7,
-   "r": -1.506,
-   "pnl_pct": -5.47
+   "r": -1.513,
+   "pnl_pct": -5.49
   },
   {
    "symbol": "HO.PA",
@@ -6335,24 +6314,24 @@
   },
   {
    "symbol": "FGR.PA",
-   "qty": 2,
+   "qty": 1,
    "entry": 96.6083,
    "entry_date": "2025-02-28",
    "stop": 93.03,
    "target": 103.77,
    "risk_per_share": 3.58,
-   "cost": 195.49,
+   "cost": 98.49,
    "entry_fee": 1.5,
-   "entry_tax": 0.77,
+   "entry_tax": 0.39,
    "held": 3,
    "signal_date": "2025-02-27",
    "exit": 103.7181,
    "exit_date": "2025-03-05",
    "reason": "target",
    "exit_fee": 1.5,
-   "pnl": 10.45,
-   "r": 1.459,
-   "pnl_pct": 5.34
+   "pnl": 3.73,
+   "r": 1.041,
+   "pnl_pct": 3.79
   },
   {
    "symbol": "FGR.PA",
@@ -6377,13 +6356,13 @@
   },
   {
    "symbol": "ENX.PA",
-   "qty": 2,
+   "qty": 1,
    "entry": 120.06,
    "entry_date": "2025-02-20",
    "stop": 116.42,
    "target": 127.35,
    "risk_per_share": 3.6428,
-   "cost": 241.62,
+   "cost": 121.56,
    "entry_fee": 1.5,
    "entry_tax": 0.0,
    "held": 17,
@@ -6392,30 +6371,30 @@
    "exit_date": "2025-03-17",
    "reason": "target",
    "exit_fee": 1.5,
-   "pnl": 11.45,
-   "r": 1.572,
-   "pnl_pct": 4.74
+   "pnl": 4.23,
+   "r": 1.16,
+   "pnl_pct": 3.48
   },
   {
    "symbol": "ACA.PA",
-   "qty": 15,
+   "qty": 14,
    "entry": 15.9079,
    "entry_date": "2025-02-27",
    "stop": 15.5,
    "target": 16.72,
    "risk_per_share": 0.4058,
-   "cost": 241.07,
+   "cost": 225.1,
    "entry_fee": 1.5,
-   "entry_tax": 0.95,
+   "entry_tax": 0.89,
    "held": 13,
    "signal_date": "2025-02-26",
    "exit": 16.7116,
    "exit_date": "2025-03-18",
    "reason": "target",
    "exit_fee": 1.5,
-   "pnl": 8.1,
-   "r": 1.331,
-   "pnl_pct": 3.36
+   "pnl": 7.36,
+   "r": 1.296,
+   "pnl_pct": 3.27
   },
   {
    "symbol": "BNP.PA",
@@ -6461,45 +6440,45 @@
   },
   {
    "symbol": "ORA.PA",
-   "qty": 20,
+   "qty": 18,
    "entry": 12.4612,
    "entry_date": "2025-04-04",
    "stop": 12.15,
    "target": 13.09,
    "risk_per_share": 0.3158,
-   "cost": 251.72,
+   "cost": 226.7,
    "entry_fee": 1.5,
-   "entry_tax": 1.0,
+   "entry_tax": 0.9,
    "held": 0,
    "signal_date": "2025-04-03",
    "exit": 12.1439,
    "exit_date": "2025-04-04",
    "reason": "stop",
    "exit_fee": 1.5,
-   "pnl": -10.34,
-   "r": -1.637,
-   "pnl_pct": -4.11
+   "pnl": -9.61,
+   "r": -1.69,
+   "pnl_pct": -4.24
   },
   {
    "symbol": "VIE.PA",
-   "qty": 6,
+   "qty": 5,
    "entry": 31.3657,
    "entry_date": "2025-03-18",
    "stop": 30.16,
    "target": 33.78,
    "risk_per_share": 1.2058,
-   "cost": 190.45,
+   "cost": 158.96,
    "entry_fee": 1.5,
-   "entry_tax": 0.75,
+   "entry_tax": 0.63,
    "held": 14,
    "signal_date": "2025-03-17",
    "exit": 27.5862,
    "exit_date": "2025-04-07",
    "reason": "stop (gap)",
    "exit_fee": 1.5,
-   "pnl": -26.43,
-   "r": -3.654,
-   "pnl_pct": -13.88
+   "pnl": -22.53,
+   "r": -3.737,
+   "pnl_pct": -14.17
   },
   {
    "symbol": "BN.PA",
@@ -6545,66 +6524,66 @@
   },
   {
    "symbol": "ORA.PA",
-   "qty": 11,
+   "qty": 10,
    "entry": 12.4712,
    "entry_date": "2025-04-17",
    "stop": 11.88,
    "target": 13.66,
    "risk_per_share": 0.5928,
-   "cost": 139.23,
+   "cost": 126.71,
    "entry_fee": 1.5,
-   "entry_tax": 0.55,
+   "entry_tax": 0.5,
    "held": 20,
    "signal_date": "2025-04-16",
    "exit": 13.2734,
    "exit_date": "2025-05-20",
    "reason": "time",
    "exit_fee": 1.5,
-   "pnl": 5.28,
-   "r": 0.809,
-   "pnl_pct": 3.79
+   "pnl": 4.52,
+   "r": 0.763,
+   "pnl_pct": 3.57
   },
   {
    "symbol": "CA.PA",
-   "qty": 15,
+   "qty": 14,
    "entry": 14.6973,
    "entry_date": "2025-05-21",
    "stop": 14.25,
    "target": 15.59,
    "risk_per_share": 0.4486,
-   "cost": 222.84,
+   "cost": 208.09,
    "entry_fee": 1.5,
-   "entry_tax": 0.88,
+   "entry_tax": 0.82,
    "held": 6,
    "signal_date": "2025-05-20",
    "exit": 14.2429,
    "exit_date": "2025-05-29",
    "reason": "stop",
    "exit_fee": 1.5,
-   "pnl": -10.7,
-   "r": -1.59,
-   "pnl_pct": -4.8
+   "pnl": -10.19,
+   "r": -1.622,
+   "pnl_pct": -4.9
   },
   {
    "symbol": "ORA.PA",
-   "qty": 16,
+   "qty": 15,
    "entry": 13.2566,
    "entry_date": "2025-05-21",
    "stop": 12.85,
    "target": 14.08,
    "risk_per_share": 0.4114,
-   "cost": 214.45,
+   "cost": 201.14,
    "entry_fee": 1.5,
-   "entry_tax": 0.85,
+   "entry_tax": 0.8,
    "held": 9,
    "signal_date": "2025-05-20",
    "exit": 12.7936,
    "exit_date": "2025-06-03",
    "reason": "stop (gap)",
    "exit_fee": 1.5,
-   "pnl": -11.25,
-   "r": -1.709,
-   "pnl_pct": -5.25
+   "pnl": -10.74,
+   "r": -1.74,
+   "pnl_pct": -5.34
   },
   {
    "symbol": "ML.PA",
@@ -6629,45 +6608,45 @@
   },
   {
    "symbol": "CS.PA",
-   "qty": 5,
+   "qty": 4,
    "entry": 42.3912,
    "entry_date": "2025-06-04",
    "stop": 41.31,
    "target": 44.55,
    "risk_per_share": 1.0786,
-   "cost": 214.3,
+   "cost": 171.74,
    "entry_fee": 1.5,
-   "entry_tax": 0.85,
+   "entry_tax": 0.68,
    "held": 7,
    "signal_date": "2025-06-03",
    "exit": 41.2793,
    "exit_date": "2025-06-13",
    "reason": "stop (gap)",
    "exit_fee": 1.5,
-   "pnl": -9.4,
-   "r": -1.744,
-   "pnl_pct": -4.39
+   "pnl": -8.12,
+   "r": -1.883,
+   "pnl_pct": -4.73
   },
   {
    "symbol": "ENGI.PA",
-   "qty": 11,
+   "qty": 10,
    "entry": 19.8199,
    "entry_date": "2025-06-16",
    "stop": 19.34,
    "target": 20.78,
    "risk_per_share": 0.4796,
-   "cost": 220.39,
+   "cost": 200.49,
    "entry_fee": 1.5,
-   "entry_tax": 0.87,
+   "entry_tax": 0.79,
    "held": 1,
    "signal_date": "2025-06-13",
    "exit": 19.3303,
    "exit_date": "2025-06-17",
    "reason": "stop",
    "exit_fee": 1.5,
-   "pnl": -9.26,
-   "r": -1.755,
-   "pnl_pct": -4.2
+   "pnl": -8.69,
+   "r": -1.811,
+   "pnl_pct": -4.33
   },
   {
    "symbol": "URW.PA",
@@ -6692,34 +6671,34 @@
   },
   {
    "symbol": "TTE.PA",
-   "qty": 3,
+   "qty": 2,
    "entry": 55.8379,
    "entry_date": "2025-06-18",
    "stop": 53.79,
    "target": 59.94,
    "risk_per_share": 2.05,
-   "cost": 169.68,
+   "cost": 113.62,
    "entry_fee": 1.5,
-   "entry_tax": 0.67,
+   "entry_tax": 0.45,
    "held": 4,
    "signal_date": "2025-06-17",
    "exit": 51.2743,
    "exit_date": "2025-06-24",
    "reason": "stop (gap)",
    "exit_fee": 1.5,
-   "pnl": -17.36,
-   "r": -2.822,
-   "pnl_pct": -10.23
+   "pnl": -12.57,
+   "r": -3.066,
+   "pnl_pct": -11.06
   },
   {
    "symbol": "STMPA.PA",
-   "qty": 4,
+   "qty": 3,
    "entry": 24.8974,
    "entry_date": "2025-06-05",
    "stop": 23.28,
    "target": 28.14,
    "risk_per_share": 1.6192,
-   "cost": 101.09,
+   "cost": 76.19,
    "entry_fee": 1.5,
    "entry_tax": 0.0,
    "held": 20,
@@ -6728,9 +6707,9 @@
    "exit_date": "2025-07-03",
    "reason": "time",
    "exit_fee": 1.5,
-   "pnl": 7.16,
-   "r": 1.105,
-   "pnl_pct": 7.08
+   "pnl": 4.62,
+   "r": 0.951,
+   "pnl_pct": 6.06
   },
   {
    "symbol": "LR.PA",
@@ -6818,24 +6797,24 @@
   },
   {
    "symbol": "CA.PA",
-   "qty": 13,
+   "qty": 12,
    "entry": 13.0465,
    "entry_date": "2025-07-28",
    "stop": 12.59,
    "target": 13.95,
    "risk_per_share": 0.4542,
-   "cost": 171.78,
+   "cost": 158.68,
    "entry_fee": 1.5,
-   "entry_tax": 0.68,
+   "entry_tax": 0.63,
    "held": 2,
    "signal_date": "2025-07-25",
    "exit": 12.5837,
    "exit_date": "2025-07-30",
    "reason": "stop",
    "exit_fee": 1.5,
-   "pnl": -9.69,
-   "r": -1.641,
-   "pnl_pct": -5.64
+   "pnl": -9.18,
+   "r": -1.683,
+   "pnl_pct": -5.78
   },
   {
    "symbol": "AC.PA",
@@ -7028,13 +7007,13 @@
   },
   {
    "symbol": "STLAP.PA",
-   "qty": 8,
+   "qty": 7,
    "entry": 9.2406,
    "entry_date": "2025-10-07",
    "stop": 8.55,
    "target": 10.62,
    "risk_per_share": 0.6882,
-   "cost": 75.42,
+   "cost": 66.18,
    "entry_fee": 1.5,
    "entry_tax": 0.0,
    "held": 5,
@@ -7043,30 +7022,30 @@
    "exit_date": "2025-10-14",
    "reason": "stop",
    "exit_fee": 1.5,
-   "pnl": -8.55,
-   "r": -1.554,
-   "pnl_pct": -11.34
+   "pnl": -7.86,
+   "r": -1.632,
+   "pnl_pct": -11.88
   },
   {
    "symbol": "RNO.PA",
-   "qty": 3,
+   "qty": 2,
    "entry": 35.0175,
    "entry_date": "2025-09-17",
    "stop": 33.25,
    "target": 38.55,
    "risk_per_share": 1.7642,
-   "cost": 106.97,
+   "cost": 71.82,
    "entry_fee": 1.5,
-   "entry_tax": 0.42,
+   "entry_tax": 0.28,
    "held": 20,
    "signal_date": "2025-09-16",
    "exit": 33.4333,
    "exit_date": "2025-10-15",
    "reason": "time",
    "exit_fee": 1.5,
-   "pnl": -8.17,
-   "r": -1.544,
-   "pnl_pct": -7.64
+   "pnl": -6.45,
+   "r": -1.829,
+   "pnl_pct": -8.99
   },
   {
    "symbol": "STMPA.PA",
@@ -7153,46 +7132,25 @@
    "pnl_pct": -8.92
   },
   {
-   "symbol": "LR.PA",
-   "qty": 1,
-   "entry": 148.074,
-   "entry_date": "2025-11-04",
-   "stop": 142.97,
-   "target": 158.27,
-   "risk_per_share": 5.1,
-   "cost": 150.17,
-   "entry_fee": 1.5,
-   "entry_tax": 0.59,
-   "held": 2,
-   "signal_date": "2025-11-03",
-   "exit": 130.6846,
-   "exit_date": "2025-11-06",
-   "reason": "stop (gap)",
-   "exit_fee": 1.5,
-   "pnl": -20.99,
-   "r": -4.115,
-   "pnl_pct": -13.97
-  },
-  {
    "symbol": "BVI.PA",
-   "qty": 6,
+   "qty": 5,
    "entry": 28.7344,
    "entry_date": "2025-11-05",
    "stop": 27.98,
    "target": 30.25,
    "risk_per_share": 0.7572,
-   "cost": 174.6,
+   "cost": 145.75,
    "entry_fee": 1.5,
-   "entry_tax": 0.69,
+   "entry_tax": 0.57,
    "held": 2,
    "signal_date": "2025-11-04",
    "exit": 27.966,
    "exit_date": "2025-11-07",
    "reason": "stop",
    "exit_fee": 1.5,
-   "pnl": -8.3,
-   "r": -1.828,
-   "pnl_pct": -4.76
+   "pnl": -7.42,
+   "r": -1.96,
+   "pnl_pct": -5.09
   },
   {
    "symbol": "ENGI.PA",
@@ -7364,24 +7322,24 @@
   },
   {
    "symbol": "CA.PA",
-   "qty": 12,
+   "qty": 11,
    "entry": 14.1271,
    "entry_date": "2025-12-12",
    "stop": 13.73,
    "target": 14.93,
    "risk_per_share": 0.4,
-   "cost": 171.7,
+   "cost": 157.52,
    "entry_fee": 1.5,
-   "entry_tax": 0.68,
+   "entry_tax": 0.62,
    "held": 20,
    "signal_date": "2025-12-11",
    "exit": 13.7931,
    "exit_date": "2026-01-14",
    "reason": "time",
    "exit_fee": 1.5,
-   "pnl": -7.68,
-   "r": -1.601,
-   "pnl_pct": -4.47
+   "pnl": -7.3,
+   "r": -1.658,
+   "pnl_pct": -4.63
   },
   {
    "symbol": "ERF.PA",
@@ -8372,24 +8330,24 @@
   },
   {
    "symbol": "VIE.PA",
-   "qty": 3,
+   "qty": 2,
    "entry": 32.5663,
    "entry_date": "2026-10-16",
    "stop": 31.42,
    "target": 34.85,
    "risk_per_share": 1.1442,
-   "cost": 99.59,
+   "cost": 66.89,
    "entry_fee": 1.5,
-   "entry_tax": 0.39,
+   "entry_tax": 0.26,
    "held": 20,
    "signal_date": "2026-10-15",
    "exit": 34.8326,
    "exit_date": "2026-11-13",
    "reason": "target",
    "exit_fee": 1.5,
-   "pnl": 3.41,
-   "r": 0.993,
-   "pnl_pct": 3.42
+   "pnl": 1.28,
+   "r": 0.557,
+   "pnl_pct": 1.91
   },
   {
    "symbol": "BN.PA",
@@ -8444,15 +8402,15 @@
    "cost": 87.04,
    "entry_fee": 1.5,
    "entry_tax": 0.34,
-   "held": 15,
+   "held": 18,
    "signal_date": "2026-11-05",
-   "exit": 43.1084,
-   "exit_date": "2026-11-27",
-   "reason": "end of test",
+   "exit": 45.5372,
+   "exit_date": "2026-12-02",
+   "reason": "target",
    "exit_fee": 1.5,
-   "pnl": -2.32,
-   "r": -0.786,
-   "pnl_pct": -2.67
+   "pnl": 2.53,
+   "r": 0.858,
+   "pnl_pct": 2.91
   },
   {
    "symbol": "BVI.PA",
@@ -8465,15 +8423,57 @@
    "cost": 65.39,
    "entry_fee": 1.5,
    "entry_tax": 0.25,
-   "held": 1,
+   "held": 6,
    "signal_date": "2026-11-25",
-   "exit": 32.004,
-   "exit_date": "2026-11-27",
+   "exit": 32.7436,
+   "exit_date": "2026-12-04",
    "reason": "end of test",
    "exit_fee": 1.5,
-   "pnl": -2.88,
-   "r": -1.101,
-   "pnl_pct": -4.41
+   "pnl": -1.4,
+   "r": -0.536,
+   "pnl_pct": -2.15
+  },
+  {
+   "symbol": "VIE.PA",
+   "qty": 3,
+   "entry": 35.0175,
+   "entry_date": "2026-11-30",
+   "stop": 34.16,
+   "target": 36.74,
+   "risk_per_share": 0.86,
+   "cost": 106.97,
+   "entry_fee": 1.5,
+   "entry_tax": 0.42,
+   "held": 4,
+   "signal_date": "2026-11-27",
+   "exit": 35.6921,
+   "exit_date": "2026-12-04",
+   "reason": "end of test",
+   "exit_fee": 1.5,
+   "pnl": -1.39,
+   "r": -0.54,
+   "pnl_pct": -1.3
+  },
+  {
+   "symbol": "ENGI.PA",
+   "qty": 4,
+   "entry": 26.1931,
+   "entry_date": "2026-12-03",
+   "stop": 25.34,
+   "target": 27.89,
+   "risk_per_share": 0.85,
+   "cost": 106.69,
+   "entry_fee": 1.5,
+   "entry_tax": 0.42,
+   "held": 1,
+   "signal_date": "2026-12-02",
+   "exit": 26.3068,
+   "exit_date": "2026-12-04",
+   "reason": "end of test",
+   "exit_fee": 1.5,
+   "pnl": -2.96,
+   "r": -0.871,
+   "pnl_pct": -2.78
   }
  ],
  "symbols": 41,

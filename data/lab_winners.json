@@ -1,15 +1,15 @@
 {
- "generated_utc": "2026-11-29T16:02:49Z",
+ "generated_utc": "2026-12-06T16:12:03Z",
  "winners": [
   "rsi2_us_en10_to2",
   "dual_momentum_lo6",
   "dca_world_em",
-  "dca_sp500",
   "dca_world",
+  "dca_sp500",
   "trend_sp500_sm200",
   "trend_world_sm200",
-  "high52_us_ex100_to2",
   "high52_cac_ex50_to2",
+  "high52_us_ex100_to2",
   "momentum_cac_lo6_to1",
   "momentum_us_lo3_to1",
   "rsi2_cac_en5_to2"
