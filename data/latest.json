@@ -1,6 +1,6 @@
 {
- "as_of": "2026-12-03",
- "generated_utc": "2026-12-04T23:32:46Z",
+ "as_of": "2026-12-07",
+ "generated_utc": "2026-12-08T05:27:22Z",
  "config": {
   "universe": "universe.txt",
   "benchmark": "^FCHI",
@@ -143,8 +143,8 @@
   "profit_factor": 0.0,
   "total_pnl": -25.69,
   "costs": 7.87,
-  "equity": 995.53,
-  "return_pct": -0.45,
+  "equity": 995.7,
+  "return_pct": -0.43,
   "max_drawdown_pct": -3.5
  },
  "positions": [
@@ -159,8 +159,8 @@
    "cost": 226.61,
    "entry_fee": 1.5,
    "entry_tax": 0.9,
-   "held": 15,
-   "last": 26.23,
+   "held": 16,
+   "last": 26.32,
    "signal_date": "2026-11-09"
   },
   {
@@ -174,8 +174,8 @@
    "cost": 192.36,
    "entry_fee": 1.5,
    "entry_tax": 0.76,
-   "held": 5,
-   "last": 100.44,
+   "held": 6,
+   "last": 99.63,
    "signal_date": "2026-11-24"
   },
   {
@@ -189,8 +189,8 @@
    "cost": 225.1,
    "entry_fee": 1.5,
    "entry_tax": 0.89,
-   "held": 4,
-   "last": 32.62,
+   "held": 5,
+   "last": 32.76,
    "signal_date": "2026-11-25"
   }
  ],
@@ -351,6 +351,18 @@
   {
    "d": "2026-12-03",
    "equity": 995.53,
+   "cash": 330.24,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-12-04",
+   "equity": 995.7,
+   "cash": 330.24,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-12-07",
+   "equity": 995.7,
    "cash": 330.24,
    "contributed": 1000
   }
