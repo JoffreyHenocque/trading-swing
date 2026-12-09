@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-08T05:28:55Z",
+ "generated_utc": "2026-12-09T02:11:02Z",
  "start": "2026-11-17",
  "monthly_eur": 75,
  "note": "Réglages gelés au 16/11/2026 : ne pas les changer, sinon le test en direct ne vaut plus rien.",
@@ -11,7 +11,7 @@
    "setting": "RSI sous 10, nb actions 2",
    "start": "2026-11-17",
    "status": "en cours",
-   "as_of": "2026-12-07",
+   "as_of": "2026-12-08",
    "contributed": 150.0,
    "value": 149.96,
    "gain_pct": -0.03,
@@ -92,6 +92,11 @@
      "d": "2026-12-07",
      "value": 149.96,
      "contributed": 150.0
+    },
+    {
+     "d": "2026-12-08",
+     "value": 149.96,
+     "contributed": 150.0
     }
    ]
   },
@@ -102,7 +107,7 @@
    "setting": "période (mois) 6",
    "start": "2026-11-17",
    "status": "en cours",
-   "as_of": "2026-12-04",
+   "as_of": "2026-12-07",
    "contributed": 150.0,
    "value": 150.0,
    "gain_pct": 0.0,
@@ -183,6 +188,11 @@
      "d": "2026-12-04",
      "value": 150.0,
      "contributed": 150.0
+    },
+    {
+     "d": "2026-12-07",
+     "value": 150.0,
+     "contributed": 150.0
     }
    ]
   },
@@ -193,10 +203,10 @@
    "setting": "",
    "start": "2026-11-17",
    "status": "en cours",
-   "as_of": "2026-12-04",
+   "as_of": "2026-12-07",
    "contributed": 150.0,
-   "value": 151.03,
-   "gain_pct": 0.68,
+   "value": 148.86,
+   "gain_pct": -0.76,
    "cash": 0.0,
    "holdings": {
     "CW8.PA": 0.2146
@@ -297,6 +307,11 @@
      "d": "2026-12-04",
      "value": 151.03,
      "contributed": 150.0
+    },
+    {
+     "d": "2026-12-07",
+     "value": 148.86,
+     "contributed": 150.0
     }
    ]
   },
@@ -307,10 +322,10 @@
    "setting": "",
    "start": "2026-11-17",
    "status": "en cours",
-   "as_of": "2026-12-04",
+   "as_of": "2026-12-07",
    "contributed": 150.0,
-   "value": 151.0,
-   "gain_pct": 0.67,
+   "value": 148.64,
+   "gain_pct": -0.9,
    "cash": 0.0,
    "holdings": {
     "CW8.PA": 0.1824,
@@ -431,6 +446,11 @@
     {
      "d": "2026-12-04",
      "value": 151.0,
+     "contributed": 150.0
+    },
+    {
+     "d": "2026-12-07",
+     "value": 148.64,
      "contributed": 150.0
     }
    ]
