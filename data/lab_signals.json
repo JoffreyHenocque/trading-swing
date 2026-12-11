@@ -1,19 +1,22 @@
 {
- "generated_utc": "2026-12-10T06:29:27Z",
+ "generated_utc": "2026-12-11T08:16:10Z",
  "signals": [
   {
    "id": "rsi2_us_en10_to2",
    "family": "rsi2_us",
    "label": "Retour à la moyenne (RSI 2), actions US",
    "setting": "RSI sous 10, nb actions 2",
-   "as_of": "2026-12-09",
+   "as_of": "2026-12-10",
    "holds_now": [
     "HD"
    ],
    "target": [
-    "HD"
+    "HD",
+    "JNJ"
    ],
-   "buy": [],
+   "buy": [
+    "JNJ"
+   ],
    "sell": [],
    "next_check": "daily"
   },
@@ -22,7 +25,7 @@
    "family": "dual_momentum",
    "label": "Dual momentum sur 6 ETF",
    "setting": "période (mois) 6",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "holds_now": [
     "MEUD.PA"
    ],
@@ -38,7 +41,7 @@
    "family": "dca_world_em",
    "label": "Versement mensuel 85 % Monde + 15 % émergents",
    "setting": "",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "holds_now": [
     "CW8.PA",
     "PAEEM.PA"
@@ -56,7 +59,7 @@
    "family": "dca_world",
    "label": "Versement mensuel ETF Monde (référence)",
    "setting": "",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "holds_now": [
     "CW8.PA"
    ],
@@ -72,7 +75,7 @@
    "family": "dca_sp500",
    "label": "Versement mensuel ETF S&P 500",
    "setting": "",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "holds_now": [
     "ESE.PA"
    ],
@@ -88,7 +91,7 @@
    "family": "trend_sp500",
    "label": "ETF S&P 500 + filtre de tendance",
    "setting": "moyenne (jours) 200",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "holds_now": [
     "ESE.PA"
    ],
@@ -104,7 +107,7 @@
    "family": "trend_world",
    "label": "ETF Monde + filtre de tendance",
    "setting": "moyenne (jours) 200",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "holds_now": [
     "CW8.PA"
    ],
@@ -120,7 +123,7 @@
    "family": "high52_cac",
    "label": "Plus haut annuel, CAC 40",
    "setting": "sortie sous moyenne 50, nb actions 2",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "holds_now": [
     "ERF.PA"
    ],
@@ -139,7 +142,7 @@
    "family": "high52_us",
    "label": "Plus haut annuel, actions US",
    "setting": "sortie sous moyenne 100, nb actions 2",
-   "as_of": "2026-12-09",
+   "as_of": "2026-12-10",
    "holds_now": [
     "KO",
     "CVX"
@@ -157,7 +160,7 @@
    "family": "momentum_cac",
    "label": "Momentum actions CAC 40",
    "setting": "période (mois) 6, nb actions 1",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "holds_now": [
     "ERF.PA"
    ],
@@ -173,7 +176,7 @@
    "family": "momentum_us",
    "label": "Momentum grandes actions US",
    "setting": "période (mois) 3, nb actions 1",
-   "as_of": "2026-12-09",
+   "as_of": "2026-12-10",
    "holds_now": [
     "WMT"
    ],
@@ -193,7 +196,7 @@
    "family": "rsi2_cac",
    "label": "Retour à la moyenne (RSI 2), CAC 40",
    "setting": "RSI sous 5, nb actions 2",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "holds_now": [],
    "target": [],
    "buy": [],
