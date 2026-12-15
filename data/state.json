@@ -12,8 +12,8 @@
    "cost": 226.61,
    "entry_fee": 1.5,
    "entry_tax": 0.9,
-   "held": 16,
-   "last": 26.32,
+   "held": 18,
+   "last": 26.39,
    "signal_date": "2026-11-09"
   },
   {
@@ -27,8 +27,8 @@
    "cost": 192.36,
    "entry_fee": 1.5,
    "entry_tax": 0.76,
-   "held": 6,
-   "last": 99.63,
+   "held": 8,
+   "last": 99.36,
    "signal_date": "2026-11-24"
   },
   {
@@ -42,8 +42,8 @@
    "cost": 225.1,
    "entry_fee": 1.5,
    "entry_tax": 0.89,
-   "held": 5,
-   "last": 32.76,
+   "held": 7,
+   "last": 32.9,
    "signal_date": "2026-11-25"
   }
  ],
@@ -241,8 +241,20 @@
    "equity": 995.7,
    "cash": 330.24,
    "contributed": 1000
+  },
+  {
+   "d": "2026-12-14",
+   "equity": 992.98,
+   "cash": 330.24,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-12-15",
+   "equity": 996.77,
+   "cash": 330.24,
+   "contributed": 1000
   }
  ],
- "last_date": "2026-12-11",
+ "last_date": "2026-12-15",
  "contributed": 1000
 }

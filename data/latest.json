@@ -1,6 +1,6 @@
 {
- "as_of": "2026-12-11",
- "generated_utc": "2026-12-12T08:28:02Z",
+ "as_of": "2026-12-15",
+ "generated_utc": "2026-12-15T13:02:27Z",
  "config": {
   "universe": "universe.txt",
   "benchmark": "^FCHI",
@@ -143,8 +143,8 @@
   "profit_factor": 0.0,
   "total_pnl": -25.69,
   "costs": 7.87,
-  "equity": 995.7,
-  "return_pct": -0.43,
+  "equity": 996.77,
+  "return_pct": -0.32,
   "max_drawdown_pct": -3.5
  },
  "positions": [
@@ -159,8 +159,8 @@
    "cost": 226.61,
    "entry_fee": 1.5,
    "entry_tax": 0.9,
-   "held": 16,
-   "last": 26.32,
+   "held": 18,
+   "last": 26.39,
    "signal_date": "2026-11-09"
   },
   {
@@ -174,8 +174,8 @@
    "cost": 192.36,
    "entry_fee": 1.5,
    "entry_tax": 0.76,
-   "held": 6,
-   "last": 99.63,
+   "held": 8,
+   "last": 99.36,
    "signal_date": "2026-11-24"
   },
   {
@@ -189,13 +189,32 @@
    "cost": 225.1,
    "entry_fee": 1.5,
    "entry_tax": 0.89,
-   "held": 5,
-   "last": 32.76,
+   "held": 7,
+   "last": 32.9,
    "signal_date": "2026-11-25"
   }
  ],
  "pending": [],
- "signals": [],
+ "signals": [
+  {
+   "date": "2026-12-15",
+   "close": 16.43,
+   "prior_high": 16.2,
+   "sma": 14.93,
+   "atr": 0.3041,
+   "strength": 0.756,
+   "symbol": "ORA.PA"
+  },
+  {
+   "date": "2026-12-15",
+   "close": 36.65,
+   "prior_high": 36.4,
+   "sma": 33.8396,
+   "atr": 0.5364,
+   "strength": 0.466,
+   "symbol": "VIE.PA"
+  }
+ ],
  "recent_trades": [
   {
    "symbol": "AC.PA",
@@ -387,6 +406,18 @@
   {
    "d": "2026-12-11",
    "equity": 995.7,
+   "cash": 330.24,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-12-14",
+   "equity": 992.98,
+   "cash": 330.24,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-12-15",
+   "equity": 996.77,
    "cash": 330.24,
    "contributed": 1000
   }
