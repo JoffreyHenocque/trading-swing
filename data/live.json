@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-15T13:04:05Z",
+ "generated_utc": "2026-12-16T07:49:25Z",
  "start": "2026-11-17",
  "monthly_eur": 75,
  "note": "Réglages gelés au 16/11/2026 : ne pas les changer, sinon le test en direct ne vaut plus rien.",
@@ -127,7 +127,7 @@
    "setting": "période (mois) 6",
    "start": "2026-11-17",
    "status": "en cours",
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-14",
    "contributed": 150.0,
    "value": 150.0,
    "gain_pct": 0.0,
@@ -238,11 +238,6 @@
      "d": "2026-12-14",
      "value": 150.0,
      "contributed": 150.0
-    },
-    {
-     "d": "2026-12-15",
-     "value": 150.0,
-     "contributed": 150.0
     }
    ]
   },
@@ -253,10 +248,10 @@
    "setting": "",
    "start": "2026-11-17",
    "status": "en cours",
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-14",
    "contributed": 150.0,
-   "value": 146.56,
-   "gain_pct": -2.29,
+   "value": 147.14,
+   "gain_pct": -1.91,
    "cash": 0.0,
    "holdings": {
     "CW8.PA": 0.2146
@@ -387,11 +382,6 @@
      "d": "2026-12-14",
      "value": 147.14,
      "contributed": 150.0
-    },
-    {
-     "d": "2026-12-15",
-     "value": 146.56,
-     "contributed": 150.0
     }
    ]
   },
@@ -402,10 +392,10 @@
    "setting": "",
    "start": "2026-11-17",
    "status": "en cours",
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-14",
    "contributed": 150.0,
-   "value": 146.23,
-   "gain_pct": -2.51,
+   "value": 147.06,
+   "gain_pct": -1.96,
    "cash": 0.0,
    "holdings": {
     "CW8.PA": 0.1824,
@@ -556,11 +546,6 @@
     {
      "d": "2026-12-14",
      "value": 147.06,
-     "contributed": 150.0
-    },
-    {
-     "d": "2026-12-15",
-     "value": 146.23,
      "contributed": 150.0
     }
    ]
