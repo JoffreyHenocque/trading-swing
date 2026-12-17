@@ -1,21 +1,6 @@
 {
- "cash": 330.24,
+ "cash": 560.64,
  "positions": [
-  {
-   "symbol": "ENGI.PA",
-   "qty": 9,
-   "entry": 24.9124,
-   "entry_date": "2026-11-10",
-   "stop": 23.8,
-   "target": 27.13,
-   "risk_per_share": 1.11,
-   "cost": 226.61,
-   "entry_fee": 1.5,
-   "entry_tax": 0.9,
-   "held": 18,
-   "last": 26.39,
-   "signal_date": "2026-11-09"
-  },
   {
    "symbol": "SAN.PA",
    "qty": 2,
@@ -27,8 +12,8 @@
    "cost": 192.36,
    "entry_fee": 1.5,
    "entry_tax": 0.76,
-   "held": 8,
-   "last": 99.36,
+   "held": 10,
+   "last": 96.44,
    "signal_date": "2026-11-24"
   },
   {
@@ -42,12 +27,29 @@
    "cost": 225.1,
    "entry_fee": 1.5,
    "entry_tax": 0.89,
-   "held": 7,
-   "last": 32.9,
+   "held": 9,
+   "last": 32.28,
    "signal_date": "2026-11-25"
   }
  ],
- "pending": [],
+ "pending": [
+  {
+   "symbol": "STMPA.PA",
+   "qty": 2,
+   "signal": {
+    "date": "2026-12-17",
+    "close": 42.845,
+    "prior_high": 41.23,
+    "sma": 40.2726,
+    "atr": 1.8539,
+    "strength": 0.871,
+    "symbol": "STMPA.PA"
+   },
+   "risk_per_share": 3.7078,
+   "created": "2026-12-17",
+   "age": 0
+  }
+ ],
  "trades": [
   {
    "symbol": "AC.PA",
@@ -90,6 +92,27 @@
    "pnl": -14.1,
    "r": -1.451,
    "pnl_pct": -4.47
+  },
+  {
+   "symbol": "ENGI.PA",
+   "qty": 9,
+   "entry": 24.9124,
+   "entry_date": "2026-11-10",
+   "stop": 23.8,
+   "target": 27.13,
+   "risk_per_share": 1.11,
+   "cost": 226.61,
+   "entry_fee": 1.5,
+   "entry_tax": 0.9,
+   "held": 20,
+   "signal_date": "2026-11-09",
+   "exit": 25.7671,
+   "exit_date": "2026-12-17",
+   "reason": "time",
+   "exit_fee": 1.5,
+   "pnl": 3.79,
+   "r": 0.38,
+   "pnl_pct": 1.67
   }
  ],
  "equity": [
@@ -253,8 +276,20 @@
    "equity": 996.77,
    "cash": 330.24,
    "contributed": 1000
+  },
+  {
+   "d": "2026-12-16",
+   "equity": 985.49,
+   "cash": 330.24,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-12-17",
+   "equity": 979.48,
+   "cash": 560.64,
+   "contributed": 1000
   }
  ],
- "last_date": "2026-12-15",
+ "last_date": "2026-12-17",
  "contributed": 1000
 }

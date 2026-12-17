@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-16T23:17:41Z",
+ "generated_utc": "2026-12-17T20:49:53Z",
  "start": "2026-11-17",
  "monthly_eur": 75,
  "note": "Réglages gelés au 16/11/2026 : ne pas les changer, sinon le test en direct ne vaut plus rien.",
@@ -11,7 +11,7 @@
    "setting": "RSI sous 10, nb actions 2",
    "start": "2026-11-17",
    "status": "en cours",
-   "as_of": "2026-12-16",
+   "as_of": "2026-12-17",
    "contributed": 150.0,
    "value": 149.96,
    "gain_pct": -0.03,
@@ -127,6 +127,11 @@
      "d": "2026-12-16",
      "value": 149.96,
      "contributed": 150.0
+    },
+    {
+     "d": "2026-12-17",
+     "value": 149.96,
+     "contributed": 150.0
     }
    ]
   },
@@ -137,7 +142,7 @@
    "setting": "période (mois) 6",
    "start": "2026-11-17",
    "status": "en cours",
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-17",
    "contributed": 150.0,
    "value": 150.0,
    "gain_pct": 0.0,
@@ -253,6 +258,16 @@
      "d": "2026-12-15",
      "value": 150.0,
      "contributed": 150.0
+    },
+    {
+     "d": "2026-12-16",
+     "value": 150.0,
+     "contributed": 150.0
+    },
+    {
+     "d": "2026-12-17",
+     "value": 150.0,
+     "contributed": 150.0
     }
    ]
   },
@@ -263,10 +278,10 @@
    "setting": "",
    "start": "2026-11-17",
    "status": "en cours",
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-17",
    "contributed": 150.0,
-   "value": 145.02,
-   "gain_pct": -3.32,
+   "value": 148.87,
+   "gain_pct": -0.75,
    "cash": 0.0,
    "holdings": {
     "CW8.PA": 0.2146
@@ -274,7 +289,7 @@
    "orders": 2,
    "fees": 0.0,
    "taxes": 0.0,
-   "max_drawdown_pct": -4.96,
+   "max_drawdown_pct": -5.23,
    "trades": [
     {
      "d": "2026-11-18",
@@ -402,6 +417,16 @@
      "d": "2026-12-15",
      "value": 145.02,
      "contributed": 150.0
+    },
+    {
+     "d": "2026-12-16",
+     "value": 144.61,
+     "contributed": 150.0
+    },
+    {
+     "d": "2026-12-17",
+     "value": 148.87,
+     "contributed": 150.0
     }
    ]
   },
@@ -412,10 +437,10 @@
    "setting": "",
    "start": "2026-11-17",
    "status": "en cours",
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-17",
    "contributed": 150.0,
-   "value": 144.8,
-   "gain_pct": -3.47,
+   "value": 149.03,
+   "gain_pct": -0.65,
    "cash": 0.0,
    "holdings": {
     "CW8.PA": 0.1824,
@@ -424,7 +449,7 @@
    "orders": 4,
    "fees": 0.0,
    "taxes": 0.0,
-   "max_drawdown_pct": -5.28,
+   "max_drawdown_pct": -5.42,
    "trades": [
     {
      "d": "2026-11-18",
@@ -571,6 +596,16 @@
     {
      "d": "2026-12-15",
      "value": 144.8,
+     "contributed": 150.0
+    },
+    {
+     "d": "2026-12-16",
+     "value": 144.58,
+     "contributed": 150.0
+    },
+    {
+     "d": "2026-12-17",
+     "value": 149.03,
      "contributed": 150.0
     }
    ]
