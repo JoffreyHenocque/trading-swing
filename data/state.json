@@ -1,5 +1,5 @@
 {
- "cash": 560.64,
+ "cash": 474.36,
  "positions": [
   {
    "symbol": "SAN.PA",
@@ -12,8 +12,8 @@
    "cost": 192.36,
    "entry_fee": 1.5,
    "entry_tax": 0.76,
-   "held": 10,
-   "last": 96.44,
+   "held": 11,
+   "last": 96.92,
    "signal_date": "2026-11-24"
   },
   {
@@ -27,29 +27,27 @@
    "cost": 225.1,
    "entry_fee": 1.5,
    "entry_tax": 0.89,
-   "held": 9,
-   "last": 32.28,
+   "held": 10,
+   "last": 32.13,
    "signal_date": "2026-11-25"
-  }
- ],
- "pending": [
+  },
   {
    "symbol": "STMPA.PA",
    "qty": 2,
-   "signal": {
-    "date": "2026-12-17",
-    "close": 42.845,
-    "prior_high": 41.23,
-    "sma": 40.2726,
-    "atr": 1.8539,
-    "strength": 0.871,
-    "symbol": "STMPA.PA"
-   },
+   "entry": 42.3912,
+   "entry_date": "2026-12-18",
+   "stop": 38.68,
+   "target": 49.81,
    "risk_per_share": 3.7078,
-   "created": "2026-12-17",
-   "age": 0
+   "cost": 86.28,
+   "entry_fee": 1.5,
+   "entry_tax": 0.0,
+   "held": 0,
+   "last": 43.4,
+   "signal_date": "2026-12-17"
   }
  ],
+ "pending": [],
  "trades": [
   {
    "symbol": "AC.PA",
@@ -288,8 +286,14 @@
    "equity": 979.48,
    "cash": 560.64,
    "contributed": 1000
+  },
+  {
+   "d": "2026-12-18",
+   "equity": 979.91,
+   "cash": 474.36,
+   "contributed": 1000
   }
  ],
- "last_date": "2026-12-17",
+ "last_date": "2026-12-18",
  "contributed": 1000
 }
