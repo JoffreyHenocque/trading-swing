@@ -1,25 +1,22 @@
 {
- "generated_utc": "2026-12-20T13:06:52Z",
+ "generated_utc": "2026-12-21T23:17:53Z",
  "signals": [
   {
    "id": "rsi2_us_en10_to2",
    "family": "rsi2_us",
    "label": "Retour à la moyenne (RSI 2), actions US",
    "setting": "RSI sous 10, nb actions 2",
-   "as_of": "2026-12-18",
+   "as_of": "2026-12-21",
    "holds_now": [
-    "HD",
-    "JNJ"
-   ],
-   "target": [
     "JNJ",
     "LLY"
    ],
-   "buy": [
+   "target": [
     "LLY"
    ],
+   "buy": [],
    "sell": [
-    "HD"
+    "JNJ"
    ],
    "next_check": "daily"
   },
@@ -168,17 +165,16 @@
    "family": "high52_us",
    "label": "Plus haut annuel, actions US",
    "setting": "sortie sous moyenne 100, nb actions 2",
-   "as_of": "2026-12-18",
+   "as_of": "2026-12-21",
    "holds_now": [
-    "ABBV"
+    "ABBV",
+    "CSCO"
    ],
    "target": [
     "ABBV",
     "CSCO"
    ],
-   "buy": [
-    "CSCO"
-   ],
+   "buy": [],
    "sell": [],
    "next_check": "weekly"
   },
@@ -187,15 +183,15 @@
    "family": "momentum_us",
    "label": "Momentum grandes actions US",
    "setting": "période (mois) 3, nb actions 1",
-   "as_of": "2026-12-18",
+   "as_of": "2026-12-21",
    "holds_now": [
     "WMT"
    ],
    "target": [
-    "PG"
+    "CSCO"
    ],
    "buy": [
-    "PG"
+    "CSCO"
    ],
    "sell": [
     "WMT"

@@ -1,6 +1,6 @@
 {
  "as_of": "2026-12-18",
- "generated_utc": "2026-12-18T20:49:22Z",
+ "generated_utc": "2026-12-21T23:16:18Z",
  "config": {
   "universe": "universe.txt",
   "benchmark": "^FCHI",
@@ -195,35 +195,7 @@
   }
  ],
  "pending": [],
- "signals": [
-  {
-   "date": "2026-12-18",
-   "close": 46.84,
-   "prior_high": 45.98,
-   "sma": 42.9918,
-   "atr": 0.8136,
-   "strength": 1.057,
-   "symbol": "EN.PA"
-  },
-  {
-   "date": "2026-12-18",
-   "close": 16.88,
-   "prior_high": 16.71,
-   "sma": 15.0864,
-   "atr": 0.3125,
-   "strength": 0.544,
-   "symbol": "ORA.PA"
-  },
-  {
-   "date": "2026-12-18",
-   "close": 135.85,
-   "prior_high": 135.05,
-   "sma": 131.458,
-   "atr": 3.5661,
-   "strength": 0.224,
-   "symbol": "LR.PA"
-  }
- ],
+ "signals": [],
  "recent_trades": [
   {
    "symbol": "AC.PA",
@@ -470,8 +442,6 @@
    "contributed": 1000
   }
  ],
- "log": [
-  "2026-12-18 open STMPA.PA 2 @ 42.39, stop 38.68, target 49.81 (fee 1.50, tax 0.00)"
- ],
+ "log": [],
  "data_errors": []
 }
