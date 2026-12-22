@@ -1,6 +1,6 @@
 {
- "as_of": "2026-12-18",
- "generated_utc": "2026-12-21T23:16:18Z",
+ "as_of": "2026-12-22",
+ "generated_utc": "2026-12-22T21:42:10Z",
  "config": {
   "universe": "universe.txt",
   "benchmark": "^FCHI",
@@ -143,8 +143,8 @@
   "profit_factor": 0.15,
   "total_pnl": -21.9,
   "costs": 11.77,
-  "equity": 979.91,
-  "return_pct": -2.01,
+  "equity": 983.71,
+  "return_pct": -1.63,
   "max_drawdown_pct": -3.5
  },
  "positions": [
@@ -159,8 +159,8 @@
    "cost": 192.36,
    "entry_fee": 1.5,
    "entry_tax": 0.76,
-   "held": 11,
-   "last": 96.92,
+   "held": 13,
+   "last": 99.3,
    "signal_date": "2026-11-24"
   },
   {
@@ -174,8 +174,8 @@
    "cost": 225.1,
    "entry_fee": 1.5,
    "entry_tax": 0.89,
-   "held": 10,
-   "last": 32.13,
+   "held": 12,
+   "last": 32.46,
    "signal_date": "2026-11-25"
   },
   {
@@ -189,13 +189,68 @@
    "cost": 86.28,
    "entry_fee": 1.5,
    "entry_tax": 0.0,
-   "held": 0,
-   "last": 43.4,
+   "held": 2,
+   "last": 41.765,
    "signal_date": "2026-12-17"
   }
  ],
  "pending": [],
- "signals": [],
+ "signals": [
+  {
+   "date": "2026-12-22",
+   "close": 47.81,
+   "prior_high": 47.04,
+   "sma": 43.2706,
+   "atr": 0.7793,
+   "strength": 0.988,
+   "symbol": "EN.PA"
+  },
+  {
+   "date": "2026-12-22",
+   "close": 48.04,
+   "prior_high": 47.57,
+   "sma": 45.12,
+   "atr": 0.7536,
+   "strength": 0.624,
+   "symbol": "CS.PA"
+  },
+  {
+   "date": "2026-12-22",
+   "close": 17.035,
+   "prior_high": 16.88,
+   "sma": 15.2109,
+   "atr": 0.3139,
+   "strength": 0.494,
+   "symbol": "ORA.PA"
+  },
+  {
+   "date": "2026-12-22",
+   "close": 93.58,
+   "prior_high": 93.04,
+   "sma": 87.1984,
+   "atr": 1.4971,
+   "strength": 0.361,
+   "symbol": "ERF.PA"
+  },
+  {
+   "date": "2026-12-22",
+   "close": 280.3,
+   "prior_high": 278.0,
+   "sma": 241.192,
+   "atr": 7.5036,
+   "strength": 0.307,
+   "symbol": "HO.PA"
+  },
+  {
+   "date": "2026-12-22",
+   "close": 207.4,
+   "prior_high": 207.25,
+   "sma": 198.1492,
+   "atr": 4.83,
+   "strength": 0.031,
+   "symbol": "AIR.PA"
+  }
+ ],
  "recent_trades": [
   {
    "symbol": "AC.PA",
@@ -438,6 +493,18 @@
   {
    "d": "2026-12-18",
    "equity": 979.91,
+   "cash": 474.36,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-12-21",
+   "equity": 982.65,
+   "cash": 474.36,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-12-22",
+   "equity": 983.71,
    "cash": 474.36,
    "contributed": 1000
   }
