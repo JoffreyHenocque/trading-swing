@@ -1,6 +1,6 @@
 {
- "as_of": "2026-12-22",
- "generated_utc": "2026-12-22T21:42:10Z",
+ "as_of": "2026-12-23",
+ "generated_utc": "2026-12-23T21:36:32Z",
  "config": {
   "universe": "universe.txt",
   "benchmark": "^FCHI",
@@ -143,8 +143,8 @@
   "profit_factor": 0.15,
   "total_pnl": -21.9,
   "costs": 11.77,
-  "equity": 983.71,
-  "return_pct": -1.63,
+  "equity": 988.07,
+  "return_pct": -1.19,
   "max_drawdown_pct": -3.5
  },
  "positions": [
@@ -159,8 +159,8 @@
    "cost": 192.36,
    "entry_fee": 1.5,
    "entry_tax": 0.76,
-   "held": 13,
-   "last": 99.3,
+   "held": 14,
+   "last": 100.66,
    "signal_date": "2026-11-24"
   },
   {
@@ -174,8 +174,8 @@
    "cost": 225.1,
    "entry_fee": 1.5,
    "entry_tax": 0.89,
-   "held": 12,
-   "last": 32.46,
+   "held": 13,
+   "last": 32.65,
    "signal_date": "2026-11-25"
   },
   {
@@ -189,66 +189,129 @@
    "cost": 86.28,
    "entry_fee": 1.5,
    "entry_tax": 0.0,
-   "held": 2,
-   "last": 41.765,
+   "held": 3,
+   "last": 41.92,
    "signal_date": "2026-12-17"
   }
  ],
  "pending": [],
  "signals": [
   {
-   "date": "2026-12-22",
-   "close": 47.81,
-   "prior_high": 47.04,
-   "sma": 43.2706,
-   "atr": 0.7793,
-   "strength": 0.988,
-   "symbol": "EN.PA"
-  },
-  {
-   "date": "2026-12-22",
-   "close": 48.04,
-   "prior_high": 47.57,
-   "sma": 45.12,
-   "atr": 0.7536,
-   "strength": 0.624,
-   "symbol": "CS.PA"
-  },
-  {
-   "date": "2026-12-22",
-   "close": 17.035,
-   "prior_high": 16.88,
-   "sma": 15.2109,
-   "atr": 0.3139,
-   "strength": 0.494,
+   "date": "2026-12-23",
+   "close": 17.245,
+   "prior_high": 17.035,
+   "sma": 15.2755,
+   "atr": 0.3032,
+   "strength": 0.693,
    "symbol": "ORA.PA"
   },
   {
-   "date": "2026-12-22",
-   "close": 93.58,
-   "prior_high": 93.04,
-   "sma": 87.1984,
-   "atr": 1.4971,
-   "strength": 0.361,
-   "symbol": "ERF.PA"
+   "date": "2026-12-23",
+   "close": 48.5,
+   "prior_high": 48.04,
+   "sma": 45.241,
+   "atr": 0.7171,
+   "strength": 0.641,
+   "symbol": "CS.PA"
   },
   {
-   "date": "2026-12-22",
-   "close": 280.3,
-   "prior_high": 278.0,
-   "sma": 241.192,
-   "atr": 7.5036,
-   "strength": 0.307,
+   "date": "2026-12-23",
+   "close": 210.35,
+   "prior_high": 207.4,
+   "sma": 198.5518,
+   "atr": 4.7436,
+   "strength": 0.622,
+   "symbol": "AIR.PA"
+  },
+  {
+   "date": "2026-12-23",
+   "close": 48.27,
+   "prior_high": 47.81,
+   "sma": 43.4308,
+   "atr": 0.7864,
+   "strength": 0.585,
+   "symbol": "EN.PA"
+  },
+  {
+   "date": "2026-12-23",
+   "close": 328.9,
+   "prior_high": 325.4,
+   "sma": 303.912,
+   "atr": 7.6321,
+   "strength": 0.459,
+   "symbol": "SAF.PA"
+  },
+  {
+   "date": "2026-12-23",
+   "close": 283.2,
+   "prior_high": 280.3,
+   "sma": 242.362,
+   "atr": 6.5821,
+   "strength": 0.441,
    "symbol": "HO.PA"
   },
   {
-   "date": "2026-12-22",
-   "close": 207.4,
-   "prior_high": 207.25,
-   "sma": 198.1492,
-   "atr": 4.83,
-   "strength": 0.031,
-   "symbol": "AIR.PA"
+   "date": "2026-12-23",
+   "close": 96.06,
+   "prior_high": 95.5,
+   "sma": 92.7864,
+   "atr": 1.2693,
+   "strength": 0.441,
+   "symbol": "URW.PA"
+  },
+  {
+   "date": "2026-12-23",
+   "close": 137.2,
+   "prior_high": 136.0,
+   "sma": 131.381,
+   "atr": 3.1875,
+   "strength": 0.376,
+   "symbol": "LR.PA"
+  },
+  {
+   "date": "2026-12-23",
+   "close": 94.14,
+   "prior_high": 93.58,
+   "sma": 87.524,
+   "atr": 1.5186,
+   "strength": 0.369,
+   "symbol": "ERF.PA"
+  },
+  {
+   "date": "2026-12-23",
+   "close": 180.0,
+   "prior_high": 178.9,
+   "sma": 172.256,
+   "atr": 3.05,
+   "strength": 0.361,
+   "symbol": "ENX.PA"
+  },
+  {
+   "date": "2026-12-23",
+   "close": 95.3,
+   "prior_high": 94.79,
+   "sma": 91.0158,
+   "atr": 1.8593,
+   "strength": 0.274,
+   "symbol": "BNP.PA"
+  },
+  {
+   "date": "2026-12-23",
+   "close": 32.94,
+   "prior_high": 32.83,
+   "sma": 32.3144,
+   "atr": 0.5225,
+   "strength": 0.211,
+   "symbol": "ML.PA"
+  },
+  {
+   "date": "2026-12-23",
+   "close": 26.54,
+   "prior_high": 26.51,
+   "sma": 24.7556,
+   "atr": 0.3829,
+   "strength": 0.078,
+   "symbol": "ENGI.PA"
   }
  ],
  "recent_trades": [
@@ -505,6 +568,12 @@
   {
    "d": "2026-12-22",
    "equity": 983.71,
+   "cash": 474.36,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-12-23",
+   "equity": 988.07,
    "cash": 474.36,
    "contributed": 1000
   }
