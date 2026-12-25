@@ -1,6 +1,6 @@
 {
  "as_of": "2026-12-24",
- "generated_utc": "2026-12-24T21:33:59Z",
+ "generated_utc": "2026-12-25T21:37:33Z",
  "config": {
   "universe": "universe.txt",
   "benchmark": "^FCHI",
@@ -195,98 +195,7 @@
   }
  ],
  "pending": [],
- "signals": [
-  {
-   "date": "2026-12-24",
-   "close": 33.14,
-   "prior_high": 32.94,
-   "sma": 32.2954,
-   "atr": 0.4979,
-   "strength": 0.402,
-   "symbol": "ML.PA"
-  },
-  {
-   "date": "2026-12-24",
-   "close": 48.55,
-   "prior_high": 48.27,
-   "sma": 43.583,
-   "atr": 0.7707,
-   "strength": 0.363,
-   "symbol": "EN.PA"
-  },
-  {
-   "date": "2026-12-24",
-   "close": 48.73,
-   "prior_high": 48.5,
-   "sma": 45.3586,
-   "atr": 0.6929,
-   "strength": 0.332,
-   "symbol": "CS.PA"
-  },
-  {
-   "date": "2026-12-24",
-   "close": 331.2,
-   "prior_high": 328.9,
-   "sma": 304.196,
-   "atr": 7.2964,
-   "strength": 0.315,
-   "symbol": "SAF.PA"
-  },
-  {
-   "date": "2026-12-24",
-   "close": 138.05,
-   "prior_high": 137.2,
-   "sma": 131.468,
-   "atr": 2.8839,
-   "strength": 0.295,
-   "symbol": "LR.PA"
-  },
-  {
-   "date": "2026-12-24",
-   "close": 26.61,
-   "prior_high": 26.54,
-   "sma": 24.8236,
-   "atr": 0.3714,
-   "strength": 0.188,
-   "symbol": "ENGI.PA"
-  },
-  {
-   "date": "2026-12-24",
-   "close": 95.51,
-   "prior_high": 95.3,
-   "sma": 91.1472,
-   "atr": 1.8236,
-   "strength": 0.115,
-   "symbol": "BNP.PA"
-  },
-  {
-   "date": "2026-12-24",
-   "close": 69.98,
-   "prior_high": 69.8,
-   "sma": 64.9344,
-   "atr": 1.9318,
-   "strength": 0.093,
-   "symbol": "GLE.PA"
-  },
-  {
-   "date": "2026-12-24",
-   "close": 96.16,
-   "prior_high": 96.06,
-   "sma": 92.9164,
-   "atr": 1.2236,
-   "strength": 0.082,
-   "symbol": "URW.PA"
-  },
-  {
-   "date": "2026-12-24",
-   "close": 17.255,
-   "prior_high": 17.245,
-   "sma": 15.3318,
-   "atr": 0.2971,
-   "strength": 0.034,
-   "symbol": "ORA.PA"
-  }
- ],
+ "signals": [],
  "recent_trades": [
   {
    "symbol": "AC.PA",
