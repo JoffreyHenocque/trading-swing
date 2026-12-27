@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-25T21:38:58Z",
+ "generated_utc": "2026-12-27T14:18:50Z",
  "signals": [
   {
    "id": "rsi2_us_en10_to2",
@@ -34,6 +34,22 @@
    "next_check": "monthly"
   },
   {
+   "id": "dca_sp500",
+   "family": "dca_sp500",
+   "label": "Versement mensuel ETF S&P 500",
+   "setting": "",
+   "as_of": "2026-12-24",
+   "holds_now": [
+    "ESE.PA"
+   ],
+   "target": [
+    "ESE.PA"
+   ],
+   "buy": [],
+   "sell": [],
+   "next_check": "monthly"
+  },
+  {
    "id": "dca_world_em",
    "family": "dca_world_em",
    "label": "Versement mensuel 85 % Monde + 15 % émergents",
@@ -46,22 +62,6 @@
    "target": [
     "CW8.PA",
     "PAEEM.PA"
-   ],
-   "buy": [],
-   "sell": [],
-   "next_check": "monthly"
-  },
-  {
-   "id": "dca_sp500",
-   "family": "dca_sp500",
-   "label": "Versement mensuel ETF S&P 500",
-   "setting": "",
-   "as_of": "2026-12-24",
-   "holds_now": [
-    "ESE.PA"
-   ],
-   "target": [
-    "ESE.PA"
    ],
    "buy": [],
    "sell": [],
