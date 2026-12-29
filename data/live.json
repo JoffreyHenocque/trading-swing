@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-27T14:18:50Z",
+ "generated_utc": "2026-12-29T00:49:57Z",
  "start": "2026-11-17",
  "monthly_eur": 75,
  "note": "Réglages gelés au 16/11/2026 : ne pas les changer, sinon le test en direct ne vaut plus rien.",
@@ -11,7 +11,7 @@
    "setting": "RSI sous 10, nb actions 2",
    "start": "2026-11-17",
    "status": "en cours",
-   "as_of": "2026-12-24",
+   "as_of": "2026-12-28",
    "contributed": 150.0,
    "value": 149.96,
    "gain_pct": -0.03,
@@ -157,6 +157,11 @@
      "d": "2026-12-24",
      "value": 149.96,
      "contributed": 150.0
+    },
+    {
+     "d": "2026-12-28",
+     "value": 149.96,
+     "contributed": 150.0
     }
    ]
   },
@@ -167,7 +172,7 @@
    "setting": "période (mois) 6",
    "start": "2026-11-17",
    "status": "en cours",
-   "as_of": "2026-12-24",
+   "as_of": "2026-12-28",
    "contributed": 150.0,
    "value": 150.0,
    "gain_pct": 0.0,
@@ -313,6 +318,11 @@
      "d": "2026-12-24",
      "value": 150.0,
      "contributed": 150.0
+    },
+    {
+     "d": "2026-12-28",
+     "value": 150.0,
+     "contributed": 150.0
     }
    ]
   },
@@ -323,10 +333,10 @@
    "setting": "",
    "start": "2026-11-17",
    "status": "en cours",
-   "as_of": "2026-12-24",
+   "as_of": "2026-12-28",
    "contributed": 150.0,
-   "value": 153.88,
-   "gain_pct": 2.59,
+   "value": 154.27,
+   "gain_pct": 2.84,
    "cash": 0.0,
    "holdings": {
     "CW8.PA": 0.2146
@@ -475,7 +485,7 @@
     },
     {
      "d": "2026-12-21",
-     "value": 152.26,
+     "value": 152.14,
      "contributed": 150.0
     },
     {
@@ -492,6 +502,11 @@
      "d": "2026-12-24",
      "value": 153.88,
      "contributed": 150.0
+    },
+    {
+     "d": "2026-12-28",
+     "value": 154.27,
+     "contributed": 150.0
     }
    ]
   },
@@ -502,10 +517,10 @@
    "setting": "",
    "start": "2026-11-17",
    "status": "en cours",
-   "as_of": "2026-12-24",
+   "as_of": "2026-12-28",
    "contributed": 150.0,
-   "value": 153.19,
-   "gain_pct": 2.13,
+   "value": 153.34,
+   "gain_pct": 2.23,
    "cash": 0.0,
    "holdings": {
     "CW8.PA": 0.1824,
@@ -675,7 +690,7 @@
     },
     {
      "d": "2026-12-21",
-     "value": 151.94,
+     "value": 151.8,
      "contributed": 150.0
     },
     {
@@ -691,6 +706,11 @@
     {
      "d": "2026-12-24",
      "value": 153.19,
+     "contributed": 150.0
+    },
+    {
+     "d": "2026-12-28",
+     "value": 153.34,
      "contributed": 150.0
     }
    ]

@@ -1,6 +1,6 @@
 {
- "as_of": "2026-12-24",
- "generated_utc": "2026-12-25T21:37:33Z",
+ "as_of": "2026-12-28",
+ "generated_utc": "2026-12-29T00:48:31Z",
  "config": {
   "universe": "universe.txt",
   "benchmark": "^FCHI",
@@ -461,6 +461,12 @@
   },
   {
    "d": "2026-12-24",
+   "equity": 990.44,
+   "cash": 474.36,
+   "contributed": 1000
+  },
+  {
+   "d": "2026-12-28",
    "equity": 990.44,
    "cash": 474.36,
    "contributed": 1000
