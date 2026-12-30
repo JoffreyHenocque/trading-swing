@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-29T22:27:36Z",
+ "generated_utc": "2026-12-30T23:27:03Z",
  "start": "2026-11-17",
  "monthly_eur": 75,
  "note": "Réglages gelés au 16/11/2026 : ne pas les changer, sinon le test en direct ne vaut plus rien.",
@@ -11,7 +11,7 @@
    "setting": "RSI sous 10, nb actions 2",
    "start": "2026-11-17",
    "status": "en cours",
-   "as_of": "2026-12-29",
+   "as_of": "2026-12-30",
    "contributed": 150.0,
    "value": 149.96,
    "gain_pct": -0.03,
@@ -165,6 +165,11 @@
     },
     {
      "d": "2026-12-29",
+     "value": 149.96,
+     "contributed": 150.0
+    },
+    {
+     "d": "2026-12-30",
      "value": 149.96,
      "contributed": 150.0
     }
