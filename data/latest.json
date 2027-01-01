@@ -1,6 +1,6 @@
 {
  "as_of": "2026-12-31",
- "generated_utc": "2026-12-31T22:15:25Z",
+ "generated_utc": "2027-01-01T22:28:24Z",
  "config": {
   "universe": "universe.txt",
   "benchmark": "^FCHI",
@@ -195,35 +195,7 @@
   }
  ],
  "pending": [],
- "signals": [
-  {
-   "date": "2026-12-31",
-   "close": 288.7,
-   "prior_high": 288.1,
-   "sma": 247.946,
-   "atr": 4.9286,
-   "strength": 0.122,
-   "symbol": "HO.PA"
-  },
-  {
-   "date": "2026-12-31",
-   "close": 17.29,
-   "prior_high": 17.275,
-   "sma": 15.5689,
-   "atr": 0.2446,
-   "strength": 0.061,
-   "symbol": "ORA.PA"
-  },
-  {
-   "date": "2026-12-31",
-   "close": 94.68,
-   "prior_high": 94.62,
-   "sma": 89.042,
-   "atr": 1.0986,
-   "strength": 0.055,
-   "symbol": "ERF.PA"
-  }
- ],
+ "signals": [],
  "recent_trades": [
   {
    "symbol": "AC.PA",
